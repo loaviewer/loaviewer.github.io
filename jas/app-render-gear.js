@@ -135,8 +135,8 @@ function formatBraceletOpts(body, itemGrade) {
     }
   }
   var html = "";
-  var boxStyle = "display:inline-flex;align-items:center;gap:4px;padding:3px 6px;border:1px solid rgba(255,255,255,.12);border-radius:5px;background:rgba(255,255,255,.04);font-size:11px;white-space:nowrap;flex:0 0 auto;";
-  var wrapStyle = "display:flex;flex-wrap:nowrap;gap:4px;margin-bottom:6px;white-space:nowrap;";
+  var boxStyle = "display:inline-flex;align-items:center;gap:4px;padding:2px 6px;border:1px solid rgba(255,255,255,.12);border-radius:5px;background:rgba(255,255,255,.04);font-size:11px;white-space:nowrap;max-width:100%;";
+  var wrapStyle = "display:flex;flex-wrap:wrap;gap:4px;margin-bottom:6px;";
   var statBoxes = [];
   var brCm = window.brColorMap(body);
   for (var a = 0; a < combatStatItems.length; a++) {
@@ -155,7 +155,7 @@ function formatBraceletOpts(body, itemGrade) {
     var opt = specialItems[c];
     var grade = opt[itemGrade] || opt["고대"] || opt["유물"] || "";
     var g = getGradeColorClass(grade);
-    var badgeStyle = "display:inline-block;min-width:20px;padding:1px 5px;border-radius:3px;font-size:10px;font-weight:800;text-align:center;background:" + g.color + "22;color:#fff;border:1px solid " + g.color + "66;";
+    var badgeStyle = "display:inline-flex;align-items:center;justify-content:center;width:18px;min-width:18px;height:18px;padding:0;border-radius:4px;font-size:10px;font-weight:800;line-height:1;box-sizing:border-box;background:" + g.color + ";color:#fff;border:1px solid " + g.color + ";";
     var badgeHtml = grade ? '<span style="' + badgeStyle + '">' + grade + '</span>' : '<span style="' + badgeStyle + '">-</span>';
     var displayName = opt.initial || "특수 옵션";
     displayName = displayName.replace(/(재사용\s*쿨\s*\+?[0-9.]+%)\s*감소/, "$1 증가");   // 쿨타임 증가 옵션 문구 보정
@@ -169,7 +169,7 @@ function formatBraceletOpts(body, itemGrade) {
           paint(displayName.slice(cdm.index + cdm[0].length), g.color);
       } else displayName = paint(displayName, g.color);
     })();
-    html += '<span class="line">' + badgeHtml + ' <span class="opt-name" style="color:#e7ecf6;">' + displayName + '</span></span>';
+    html += '<div class="line" style="margin:1px 0;">' + badgeHtml + ' <span class="opt-name" style="color:#e7ecf6;">' + displayName + '</span></div>';
   }
   return html;
 }
@@ -282,6 +282,91 @@ function makeEmptySlotIcon(type, idx) {
   return wrap;
 }
 
+
+/** 정보탭용 심볼 (이관 탭과 비슷한 뱃지) */
+function infoBdg(txt, color) {
+  var c = color || "#9aa3b5";
+  var s = document.createElement("span");
+  s.className = "info-bdg";
+  s.style.cssText = "display:inline-flex;align-items:center;height:18px;padding:0 7px;border-radius:5px;font-size:10px;font-weight:800;line-height:1;color:" + c +
+    ";background:" + c + "18;border:1px solid " + c + "55;white-space:nowrap;margin:0;";
+  s.textContent = txt;
+  return s;
+}
+function parseEqUpgrade(item) {
+  var name = String((item && item.Name) || "").replace(/<[^>]+>/g, "");
+  var m = /\+(\d+)/.exec(name);
+  return m ? parseInt(m[1], 10) : 0;
+}
+function parseEqItemLevel(item, tip) {
+  tip = tip || parseTip(item && item.Tooltip);
+  var blob = "";
+  if (tip) {
+    try { blob = JSON.stringify(tip); } catch (e) { blob = ""; }
+  }
+  blob += " " + String((item && item.Tooltip) || "");
+  // 아이템 레벨만 (품질·티어 숫자와 구분)
+  var m = /아이템\s*레벨\s*([0-9]{3,4}(?:\.[0-9]+)?)/.exec(blob.replace(/<[^>]+>/g, " "));
+  if (m) return Math.floor(parseFloat(m[1]));
+  if (tip) {
+    for (var k of Object.keys(tip)) {
+      var v = tip[k];
+      if (v && v.type === "ItemTitle" && v.value) {
+        var l2 = String(v.value.leftStr2 || "").replace(/<[^>]+>/g, " ");
+        var m2 = /(?:레벨|Lv\.?)\s*([0-9]{3,4})/.exec(l2);
+        if (m2) return parseInt(m2[1], 10);
+        // leftStr2 가 순수 큰 숫자인 경우만
+        var m3 = /^\s*([0-9]{3,4}(?:\.[0-9]+)?)\s*$/.exec(l2);
+        if (m3) return Math.floor(parseFloat(m3[1]));
+      }
+    }
+  }
+  return 0;
+}
+function parseEqTier(item, tip) {
+  tip = tip || parseTip(item && item.Tooltip);
+  var blob = "";
+  if (tip) {
+    for (var k of Object.keys(tip)) {
+      var v = tip[k];
+      if (v && v.type === "ItemTitle" && v.value) blob += " " + (v.value.leftStr0 || "") + " " + (v.value.leftStr2 || "");
+    }
+  }
+  blob += " " + String((item && item.Tooltip) || "") + " " + String((item && item.Name) || "");
+  var m = /티어\s*([0-9])/.exec(blob);
+  if (m) return parseInt(m[1], 10);
+  // 고대/유물 4티어 추정 (현재 엔드)
+  if ((item && item.Grade) === "고대" || (item && item.Grade) === "유물") return 4;
+  if ((item && item.Grade) === "전설") return 3;
+  return 0;
+}
+function slotDisplayName(type) {
+  var map = {
+    "투구": "투구", "어깨": "견갑", "상의": "상의", "하의": "하의", "장갑": "장갑",
+    "무기": "무기", "완갑": "완갑", "보주": "보주",
+    "목걸이": "목걸이", "귀걸이": "귀걸이", "반지": "반지",
+    "어빌리티 스톤": "스톤", "팔찌": "팔찌"
+  };
+  return map[type] || type || "";
+}
+function buildInfoSymRow(item, tip, g) {
+  tip = tip || parseTip(item && item.Tooltip);
+  g = g || gradeStyle(item.Grade);
+  var row = document.createElement("div");
+  row.className = "info-sym";
+  row.style.cssText = "display:flex;flex-wrap:wrap;align-items:center;gap:3px;";
+  if (item.Grade) row.appendChild(infoBdg(item.Grade, g.c));
+  var il = parseEqItemLevel(item, tip);
+  if (il > 0) row.appendChild(infoBdg(String(il), g.c));
+  var tier = parseEqTier(item, tip);
+  if (tier > 0) row.appendChild(infoBdg(tier + "티어", "#9aa3b5"));
+  var up = parseEqUpgrade(item);
+  if (up > 0 && /무기|투구|어깨|상의|하의|장갑|완갑/.test(item.Type || "")) {
+    // 강화는 이름에 이미 +N 이 있으므로 심볼에는 등급·레벨·티어 우선
+  }
+  return row;
+}
+
 function renderGear(list, avatarList) {
   var eqList = $("eqList"), accList = $("accList");
   if (!eqList || !accList) return;
@@ -349,6 +434,53 @@ function renderGear(list, avatarList) {
     return box;
   }
 
+  // 장비 행 우측 아바타: 전설 우선, 없으면 영웅 (투구/상의/하의/무기)
+  var avatars = avatarList || [];
+  function pickAvatarForEq(eqType) {
+    var typeMap = { "투구": ["머리 아바타", "머리"], "상의": ["상의 아바타", "상의"], "하의": ["하의 아바타", "하의"], "무기": ["무기 아바타", "무기"] };
+    var keys = typeMap[eqType];
+    if (!keys) return null;
+    function match(a, grade) {
+      if (!a || a.Grade !== grade) return false;
+      var t = a.Type || "";
+      return keys.some(function (k) { return t === k || t.indexOf(k) >= 0; });
+    }
+    for (var gi = 0; gi < avatars.length; gi++) if (match(avatars[gi], "전설")) return avatars[gi];
+    for (var gi2 = 0; gi2 < avatars.length; gi2++) if (match(avatars[gi2], "영웅")) return avatars[gi2];
+    return null;
+  }
+  function avatarOptText(av) {
+    if (!av || !av.Tooltip) return "";
+    var tip = parseTip(av.Tooltip);
+    if (!tip) return "";
+    for (var k of Object.keys(tip)) {
+      var v = tip[k];
+      if (v && v.type === "ItemPartBox" && v.value) {
+        var body = strip(v.value.Element_001 || "");
+        if (/\+/.test(body)) return body.replace(/\s+/g, " ");
+      }
+    }
+    return "";
+  }
+  function makeEqAvatarChip(av) {
+    if (!av) return null;
+    var g = gradeStyle(av.Grade);
+    var chip = document.createElement("div");
+    chip.className = "eq-av-chip";
+    chip.style.cssText = "display:flex;flex-direction:row;align-items:center;gap:8px;flex-shrink:0;margin-left:auto;margin-right:6px;flex-wrap:nowrap;";
+    var img = document.createElement("img");
+    img.src = av.Icon || ""; img.alt = ""; img.loading = "lazy";
+    img.width = 48; img.height = 48;
+    img.style.cssText = "width:48px!important;height:48px!important;min-width:48px;min-height:48px;max-width:48px;max-height:48px;object-fit:contain;border-radius:9px;border:1px solid " + (g.c || "#fff") + "66;background:" + (g.bg || "#151922") + ";display:block;box-sizing:border-box;flex:0 0 48px;";
+    var lab = document.createElement("span");
+    lab.className = "eq-av-lab";
+    lab.style.cssText = "color:" + g.c + ";font-size:11px;font-weight:800;white-space:nowrap;line-height:1.2;flex:0 0 auto;";
+    lab.textContent = avatarOptText(av) || (av.Grade || "");
+    chip.append(img, lab);
+    bindTip(chip, buildTipHtml(av.Tooltip, av.Name));
+    return chip;
+  }
+
   for (var i = 0; i < eqAll.length; i++) {
     var eq = eqAll[i];
     if (!eq.Icon) {
@@ -388,17 +520,16 @@ function renderGear(list, avatarList) {
       if (level < 20) hasBorder = false;
     }
     var iconWrap = makeIconWithQuality(eq.Icon, qv, ancientIconBg(eq.Grade, g.bg), g.c + "44", hasBorder);
-    var mid = document.createElement("div"); mid.className = "item-mid";
-    mid.style.marginLeft = "8px";
+    var mid = document.createElement("div"); mid.className = "item-mid eq-mid";
+    mid.style.cssText = "margin-left:10px;display:flex;flex-direction:column;justify-content:center;align-self:center;gap:7px;";
     var nm = document.createElement("div");
     nm.className = "item-nm";
     nm.style.color = g.c;
-    nm.style.marginLeft = "8px";
-    nm.textContent = eq.Name || eq.Type;
-    var sb = document.createElement("div"); sb.className = "item-sb";
-    sb.style.marginLeft = "8px";
-    sb.textContent = eq.Type;
-    mid.append(nm, sb);
+    var upN = parseEqUpgrade(eq);
+    var slotNm = slotDisplayName(eq.Type) || eq.Type;
+    nm.textContent = (upN > 0 ? ("+" + upN + " " + slotNm) : slotNm);
+    var sym = buildInfoSymRow(eq, tip, g);
+    mid.append(nm, sym);
     var orbMeta = null, nir = null;
     if (eq.Type === "보주") {
       nir = parseOrbNirvana(tip, eq.Tooltip);
@@ -408,14 +539,7 @@ function renderGear(list, avatarList) {
         orbMeta.textContent = "시즌" + nir.season + ": " + formatNirvana(nir.value);
       }
     }
-    var tag = document.createElement("span");
-    tag.className = "item-tag";
-    tag.textContent = eq.Grade || "";
-    tag.style.color = g.c;
-    tag.style.borderColor = g.c + "55";
-    tag.style.background = g.bg;
     if (eq.Type === "보주") {
-      // 시즌 태그는 아이콘 위에 표시, 등급 태그/누적 수치는 표시하지 않음
       if (nir) {
         iconWrap.style.position = "relative";
         var seasonTag = document.createElement("span");
@@ -425,13 +549,15 @@ function renderGear(list, avatarList) {
       }
       row.append(iconWrap, mid);
     } else {
-      row.append(iconWrap, mid, tag);
+      row.append(iconWrap, mid);
     }
     if (eq.Type === "보주") {
       row.append(makeSpDivider(), buildSpecialBlock());
-      var orbTip = buildTipHtml(eq.Tooltip, eq.Name);   // 특수 장비 툴팁과 겹치지 않도록 보주 부분에만 연결
+      var orbTip = buildTipHtml(eq.Tooltip, eq.Name);
       bindTip(iconWrap, orbTip); bindTip(mid, orbTip);
     } else {
+      var avChip = makeEqAvatarChip(pickAvatarForEq(eq.Type));
+      if (avChip) row.appendChild(avChip);
       bindTip(row, buildTipHtml(eq.Tooltip, eq.Name));
     }
     eqList.appendChild(row);
@@ -479,8 +605,8 @@ function renderGear(list, avatarList) {
 
     var iconWrap2 = makeIconWithQuality(eq2.Icon, qv2, ancientIconBg(eq2.Grade, g2.bg), g2.c + "44", false, accBorderImg);
     var mid2 = document.createElement("div"); mid2.className = "item-mid";
+    mid2.style.marginLeft = "10px";
     var opts = document.createElement("div"); opts.className = "item-opts";
-    opts.style.marginLeft = "19px";
 
     if (eq2.Type === "팔찌") {
       var br = parts.find(function(p) { return /팔찌\s*효과/.test(p.title); });
@@ -581,13 +707,7 @@ function renderGear(list, avatarList) {
       opts.innerHTML = polish ? formatAccOpts(polish.body) : formatPlainLines(((parts.find(function(p) { return /기본/.test(p.title); })) || {}).body || eq2.Name || eq2.Type);
     }
     mid2.appendChild(opts);
-    var qq = document.createElement("div");
-    qq.className = "item-tag";
-    qq.textContent = eq2.Grade || "";
-    qq.style.color = g2.c;
-    qq.style.borderColor = g2.c + "55";
-    qq.style.background = g2.bg;
-    row2.append(iconWrap2, mid2, qq);
+    row2.append(iconWrap2, mid2);
     bindTip(row2, buildTipHtml(eq2.Tooltip, eq2.Name));
     accList.appendChild(row2);
   }
