@@ -467,7 +467,7 @@ function renderGear(list, avatarList) {
     var g = gradeStyle(av.Grade);
     var chip = document.createElement("div");
     chip.className = "eq-av-chip";
-    chip.style.cssText = "display:flex;flex-direction:row;align-items:center;gap:8px;flex-shrink:0;margin-left:auto;margin-right:6px;flex-wrap:nowrap;";
+    chip.style.cssText = "display:flex;flex-direction:row;align-items:center;align-self:center;gap:8px;flex-shrink:0;margin-left:auto;margin-right:6px;flex-wrap:nowrap;position:relative;top:6px;";
     var img = document.createElement("img");
     img.src = av.Icon || ""; img.alt = ""; img.loading = "lazy";
     img.width = 48; img.height = 48;
