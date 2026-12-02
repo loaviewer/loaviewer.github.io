@@ -1458,3 +1458,105 @@ body.standalone-dps-page:not(.lvs-ready):not([data-no-subhero]) #common-shell { 
 /* 서브히어로 마운트 시 shell이 레이아웃에서 빠지도록 (헤더 sticky 기준) */
 /* shell은 .lvs-top으로 감싼 뒤에만 contents — 그 전에 적용되면 캐릭터/티어 상단이 한 프레임 접힘 */
 .lvs-top > #common-shell:not(:empty){display:contents}
+
+/* ============================================================
+   헤더 메뉴 뱃지 (알약형) + 헤더 레이아웃 보정
+   - 뱃지 표시/색상 설정은 menu-badges-pill.js 에서 관리
+   - 이 영역은 디자인(CSS)만 담당
+   - 반드시 common.css 맨 아래에 두어 위쪽 .gnb-* 규칙을 덮어쓰도록 유지
+   ============================================================ */
+
+/* 헤더 기본 레이아웃 */
+.gnb{position:relative;z-index:1000;background:rgba(5,6,11,.96)!important;border-bottom:1px solid rgba(255,255,255,.08)!important;}
+.gnb-shell{max-width:1160px;margin:0 auto;}
+.gnb-bar{min-height:64px;display:flex;align-items:center;gap:22px;padding:0 20px;}
+.gnb-nav{flex:1;min-width:0;}
+.gnb-nav-list{display:flex;align-items:center;gap:3px;list-style:none;}
+.gnb-nav-item{position:relative;}
+.gnb-link,.gnb-trigger{position:relative;display:inline-flex;align-items:center;gap:6px;height:36px;padding:0 9px;border:0;border-radius:8px;background:transparent;color:#aab5cb;font-size:11px;font-weight:800;white-space:nowrap;cursor:pointer;}
+.gnb-link:hover,.gnb-trigger:hover,.gnb-link.active,.gnb-trigger.active{color:#fff;background:rgba(255,255,255,.06);}
+.gnb-caret{font-size:8px;color:#71809d;}
+.gnb-dropdown{position:absolute;top:43px;left:0;display:none;min-width:180px;padding:7px;border:1px solid rgba(255,255,255,.1);border-radius:10px;background:#111722;box-shadow:0 16px 30px rgba(0,0,0,.45);}
+.gnb-nav-item:hover .gnb-dropdown,.gnb-nav-item:focus-within .gnb-dropdown{display:grid;gap:2px;}
+.gnb-dropdown-link{position:relative;display:block;padding:9px 34px 9px 10px;border-radius:6px;color:#aab5cb;text-decoration:none;font-size:11px;font-weight:700;white-space:nowrap;}
+.gnb-dropdown-link:hover{color:#fff;background:rgba(91,156,245,.12);}
+
+/* 알약형 뱃지: 상단 버튼은 우측 위, 하위 메뉴는 해당 행 우측 중앙 */
+.loaview-menu-badge{position:absolute;z-index:20;display:inline-flex;align-items:center;justify-content:center;white-space:nowrap;height:16px;padding:0 5px;border-radius:999px;color:#fff!important;font-size:8px!important;line-height:1!important;font-weight:900!important;letter-spacing:.1px;pointer-events:none;box-shadow:0 2px 5px rgba(0,0,0,.55);}
+.gnb-link>.loaview-menu-badge,.gnb-trigger>.loaview-menu-badge{right:1px;top:-7px;}
+.gnb-dropdown-link>.loaview-menu-badge{right:8px;top:50%;transform:translateY(-50%);}
+.gnb-drawer-link{position:relative;}
+.gnb-drawer-link>.loaview-menu-badge{right:10px;top:50%;transform:translateY(-50%);}
+
+@media(max-width:900px){
+  .gnb-bar{gap:12px;}
+  .gnb-nav-list{overflow:hidden;}
+  .gnb-link,.gnb-trigger{padding:0 6px;font-size:10px;}
+  .gnb-cta-group{display:none;}
+}
+@media(max-width:600px){
+  .gnb-bar{padding:0 12px;min-height:58px;}
+  .gnb-brand-sub{display:none;}
+  .gnb-nav-list{gap:0;}
+  .gnb-link,.gnb-trigger{font-size:9px;height:32px;padding:0 4px;}
+  .gnb-caret{font-size:7px;}
+  .gnb-dropdown{top:38px;left:-4px;}
+}
+
+/* ============================================================
+   메가 드롭다운 (B안: 헤더 폭에 맞춘 패널)
+   - 상단 메뉴 간격 동일 / 하위 메뉴는 각자 상단 제목 아래 정렬
+   - 패널: 상단 금·보라 헤어라인, 칸 사이 세로 구분선, 칸별 포인트 라인, 좌측 ALL MENU 영역
+   ============================================================ */
+@media(min-width:761px){
+:root{--mega-h:252px;--nav-gap:clamp(12px,1.8vw,22px)}
+.gnb-nav{align-self:stretch;display:flex;align-items:center;min-width:0}
+.gnb-nav-list{height:100%;gap:var(--nav-gap);flex-wrap:nowrap}
+.gnb-nav-item{position:static;flex-shrink:0;align-self:stretch;display:flex;align-items:center}
+.gnb-nav-item.has-submenu::after{display:none}
+/* 홈: 처음 디자인처럼 박스로 감쌈 */
+.gnb-link,.gnb-trigger{box-sizing:border-box}
+.gnb-link.active{background:rgba(91,156,245,.11);border:1px solid rgba(91,156,245,.26);color:#fff}
+
+/* 패널 배경 */
+.gnb-nav-list::after{content:"";position:absolute;z-index:1;top:100%;left:0;width:100%;height:var(--mega-h);
+  background:
+    linear-gradient(90deg,transparent,rgba(232,184,75,.45) 30%,rgba(155,126,240,.45) 70%,transparent) top/100% 1px no-repeat,
+    radial-gradient(520px 140px at 18% 0,rgba(91,156,245,.10),transparent 70%),
+    radial-gradient(480px 140px at 85% 0,rgba(155,126,240,.08),transparent 70%),
+    linear-gradient(180deg,#0f1320,#07090f);
+  border:1px solid rgba(255,255,255,.09);border-top:0;border-radius:0 0 14px 14px;
+  box-shadow:0 26px 48px rgba(0,0,0,.55);visibility:hidden;opacity:0;transition:opacity .18s ease}
+.gnb-nav-list:hover::after,.gnb-nav-list:has(:focus-visible)::after{visibility:visible;opacity:1}
+.gnb-bar:has(.gnb-nav-list:hover){border-bottom-left-radius:0;border-bottom-right-radius:0}
+
+/* 좌측 ALL MENU 영역 + 세로 구분선 */
+.gnb-bar::before{content:"ALL MENU";position:absolute;z-index:2;left:20px;top:100%;margin-top:22px;width:150px;height:calc(var(--mega-h) - 44px);box-sizing:border-box;padding:4px 16px 0 2px;border-right:1px solid rgba(255,255,255,.08);font-size:10px;font-weight:900;letter-spacing:.24em;color:#c9a14a;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .18s ease}
+.gnb-bar:has(.gnb-nav-list:hover)::before,.gnb-bar:has(.gnb-nav-list :focus-visible)::before{opacity:1;visibility:visible}
+
+/* 하위 메뉴 칸 */
+.gnb-dropdown{position:absolute;top:100%;left:auto;display:none;width:max-content;min-width:0;margin:0;padding:26px 0 0;border:0;border-radius:0;background:transparent;box-shadow:none;backdrop-filter:none;z-index:2}
+.gnb-nav-list:hover .gnb-dropdown,.gnb-nav-list:has(:focus-visible) .gnb-dropdown{display:grid;gap:2px}
+.gnb-dropdown::after{content:"";position:absolute;top:14px;left:9px;width:18px;height:2px;border-radius:2px;background:linear-gradient(90deg,#e8b84b,rgba(232,184,75,0))}
+.gnb-dropdown::before{content:"";position:absolute;top:22px;left:-1px;width:1px;height:calc(var(--mega-h) - 44px);background:linear-gradient(180deg,rgba(255,255,255,0),rgba(255,255,255,.10) 18%,rgba(255,255,255,.10) 82%,rgba(255,255,255,0))}
+.gnb-nav-item:nth-child(2) .gnb-dropdown::before{display:none}
+
+.gnb-dropdown-link{position:relative;display:flex;align-items:center;gap:4px;min-height:0;padding:8px 9px;border-radius:6px;color:#9aa6bf;font-size:12px;font-weight:700;transition:color .15s ease,background .15s ease,padding-left .15s ease}
+.gnb-dropdown-link::before{content:"";position:absolute;left:0;top:22%;bottom:22%;width:2px;border-radius:2px;background:#e8b84b;opacity:0;transition:opacity .15s ease}
+.gnb-dropdown-link:hover{color:#fff;background:linear-gradient(90deg,rgba(232,184,75,.10),rgba(255,255,255,.02));padding-left:12px}
+.gnb-dropdown-link:hover::before{opacity:1}
+/* 비활성 느낌의 색 (클릭은 가능) */
+.gnb-dropdown-link.is-dim{color:#566078}
+.gnb-dropdown-link.is-dim:hover{color:#8b96ad}
+.gnb-nav-item:hover>.gnb-trigger{color:#fff;background:rgba(255,255,255,.06)}
+.gnb-bar{gap:clamp(10px,1.6vw,22px)}
+}
+/* 줄바꿈 방지: 폭이 좁아지면 오른쪽 버튼을 먼저 줄임 */
+@media(max-width:1400px){.gnb-cta{padding:0 11px;font-size:11.5px;gap:5px}.gnb-cta-group{gap:6px}}
+@media(max-width:1260px){.gnb-cta{padding:0 9px;font-size:11px}.gnb-link,.gnb-trigger{padding:0 7px}.gnb-dropdown-link{font-size:11.5px}}
+@media(max-width:1120px){.gnb-cta-group{display:none}}
+/* 하위 메뉴 뱃지: 글자 오른쪽 위에 붙임(칸 폭에 영향 없음 → 구분선/옆 칸과 겹치지 않음) */
+.gnb-dropdown-link>.loaview-menu-badge{top:-7px;right:-10px;transform:none;height:14px;padding:0 4px;font-size:7.5px!important}
+
+/* 모바일 메뉴(드로어): 익스트림 흐린 색, 클릭은 가능 */
+.gnb-drawer-link.is-dim{color:#566078}
