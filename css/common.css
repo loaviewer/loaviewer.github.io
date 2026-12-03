@@ -16,7 +16,8 @@ html, body {
 
 .common-topbar{display:none;}
 
-#common-shell{min-height:64px;}
+#common-shell{min-height:73px;}  /* 헤더 실제 높이(73px)와 맞춰서, 헤더가 생길 때 아래 내용이 밀리지 않게 함 */
+@media(max-width:600px){#common-shell{min-height:67px;}}
 
 /* =============================================
    GNB (상단 메뉴바)
@@ -1589,3 +1590,35 @@ body.standalone-dps-page:not(.lvs-ready):not([data-no-subhero]) #common-shell { 
 .ig-char-loading{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;min-height:240px;color:#8b96ad;font-size:13px;font-weight:700}
 .ig-spin{width:34px;height:34px;border-radius:50%;border:3px solid rgba(255,255,255,.12);border-top-color:#8b7cff;animation:ig-spin .8s linear infinite}
 @keyframes ig-spin{to{transform:rotate(360deg)}}
+
+/* ============================================================
+   헤더 미리 그리기 (첫 화면부터 헤더 틀이 보이게)
+   - 헤더는 JS 가 만들기 때문에, 그 전까지 #common-shell 이 비어 있는 동안에도
+     어두운 띠와 둥근 막대를 같은 위치·크기로 먼저 그려 둡니다.
+   - JS 가 헤더를 채우면(:empty 가 풀리면) 이 틀은 자동으로 사라지고 진짜 헤더로 바뀝니다.
+   ============================================================ */
+@media(min-width:761px){
+  #common-shell:empty{position:relative}
+  #common-shell:empty::before{content:"";position:absolute;z-index:3000;top:0;left:0;right:0;height:73px;box-sizing:border-box;background:rgba(5,6,11,.96);border-bottom:1px solid rgba(255,255,255,.08);pointer-events:none}
+  #common-shell:empty::after{content:"";position:absolute;z-index:3001;top:8px;left:50%;width:min(1120px,calc(100% - 40px));height:64px;transform:translateX(-50%);box-sizing:border-box;border-radius:14px;border:1px solid rgba(255,255,255,.05);background:rgba(8,10,17,.82);box-shadow:0 10px 36px rgba(0,0,0,.35);-webkit-backdrop-filter:blur(18px) saturate(1.4);backdrop-filter:blur(18px) saturate(1.4);pointer-events:none}
+}
+
+/* ============================================================
+   메인 조회 영역: 처음부터 최종 모양으로 표시
+   - 메인에서는 JS 가 검색창을 감싸고 "최근 검색" 버튼(220px)을 붙이면서
+     조회 영역 폭을 640px → 880px 로 넓힙니다. 그래서 첫 화면에서 검색창이
+     갑자기 옆으로 늘어나고 줄어드는 것처럼 보였습니다.
+   - JS 가 하기 전에도 같은 폭(880px)과 버튼 자리를 미리 잡고, 버튼 모양의 틀을 먼저 그려 둡니다.
+   - JS 가 실제 버튼을 붙이면(검색창이 한 줄 묶음 안으로 들어가면) 이 틀은 자동으로 사라집니다.
+   ============================================================ */
+.lv-hero .lv-hero-in{max-width:880px}
+.lv-hero-in>#lvSearch{position:relative;margin-right:232px}
+.lv-hero-in>#lvSearch::after{content:"최근 검색";position:absolute;top:-1px;left:calc(100% + 13px);width:220px;height:52px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;padding-right:19px;border-radius:14px;background:rgba(13,16,25,.78);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.14);color:#9aa3b5;font-family:inherit;font-size:13px;font-weight:400;line-height:1;pointer-events:none}
+.lv-hero-in>#lvSearch::before{content:"";position:absolute;z-index:1;top:22px;left:calc(100% + 13px + 136px);width:0;height:0;border-left:4px solid transparent;border-right:4px solid transparent;border-top:6px solid #9aa3b5;pointer-events:none}
+@media(max-width:760px){
+  .lv-hero-in:has(>#lvSearch){padding-bottom:64px}
+  .lv-hero-in>#lvSearch{margin-right:0}
+  .lv-hero-in>#lvSearch::after{left:-1px;top:calc(100% + 13px);width:calc(100% + 2px)}
+  .lv-hero-in>#lvSearch::before{left:calc(50% + 26px);top:calc(100% + 36px)}
+}
+
