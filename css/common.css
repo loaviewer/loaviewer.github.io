@@ -1575,3 +1575,17 @@ body.standalone-dps-page:not(.lvs-ready):not([data-no-subhero]) #common-shell { 
 
 /* 모바일 메뉴(드로어): 익스트림 흐린 색, 클릭은 가능 */
 .gnb-drawer-link.is-dim{color:#566078}
+
+/* ============================================================
+   [복구] 캐릭터 조회 탭 "인기" 뱃지 + 조회 로딩 (ig-popular-badge.js 가 사용)
+   - 이전 common.css 에 있던 규칙이 새 파일에 빠져서 다시 추가한 것입니다.
+   - 캡처(탭 옆 금색 알약)를 보고 복원한 값이라, 이전 파일에 원본 규칙이 있다면
+     이 블록을 원본으로 교체해도 됩니다.
+   ============================================================ */
+.ig-pop-badge{position:absolute;top:2px;right:-4px;z-index:5;display:inline-flex;align-items:center;justify-content:center;height:14px;padding:0 5px;border-radius:999px;background:linear-gradient(180deg,#8a6a2a,#5c4519);border:1px solid rgba(232,184,75,.65);color:#ffe9a8;font-size:9px;font-weight:900;line-height:1;letter-spacing:0;white-space:nowrap;pointer-events:none;box-shadow:0 2px 5px rgba(0,0,0,.45)}
+@media(max-width:760px){.ig-pop-badge{top:0;right:-2px;height:13px;padding:0 4px;font-size:8px}}
+
+.ig-char-loading-host{position:relative;min-height:240px}
+.ig-char-loading{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;min-height:240px;color:#8b96ad;font-size:13px;font-weight:700}
+.ig-spin{width:34px;height:34px;border-radius:50%;border:3px solid rgba(255,255,255,.12);border-top-color:#8b7cff;animation:ig-spin .8s linear infinite}
+@keyframes ig-spin{to{transform:rotate(360deg)}}
