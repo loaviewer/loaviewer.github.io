@@ -6,9 +6,7 @@
   --container-width: 1160px;
 }
 
-/* 헤더 동기 삽입 전 첫 페인트 억제 — common.js 최상단 크롬 삽입 후 html.lv-chrome-ready */
-html.lv-pending-chrome body{visibility:hidden;}
-html.lv-chrome-ready body{visibility:visible;}
+/* 광고(GPT)는 body visibility:hidden 중 display 되면 안 뜨므로, 전체 숨김 게이트는 사용하지 않음 */
 
 
 html, body {
