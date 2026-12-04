@@ -648,57 +648,7 @@ body.standalone-rank-page .qm-row {
     }
 }
 
-/* =============================================
-   공통 오로라 배경 (전체 화면 꽉 차게 복원 + 정적 최적화)
-   ============================================= */
-.common-aurora {
-    display: none;
-    position: fixed;
-    inset: 0;                    
-    z-index: -99999 !important;
-    pointer-events: none;
-    overflow: hidden;
-    background: linear-gradient(180deg, #05060b 0%, #06070f 30%, #07080f 55%, #05060b 100%);
-}
-.common-aurora::before,
-.common-aurora::after {
-    content: "";
-    position: absolute;
-    inset: -8%;
-    pointer-events: none;
-    will-change: auto;
-}
-.common-aurora::before {
-    background:
-        radial-gradient(700px 900px at 82% 4%, rgba(155, 126, 240, .14), transparent 60%),
-        radial-gradient(900px 700px at 8% 30%, rgba(91, 156, 245, .10), transparent 62%);
-}
-.common-aurora::after {
-    background:
-        radial-gradient(800px 900px at 78% 62%, rgba(232, 184, 75, .08), transparent 58%),
-        radial-gradient(1000px 800px at 15% 92%, rgba(155, 126, 240, .11), transparent 60%);
-}
 
-@keyframes commonAuroraFloat1 {
-    0% {
-        transform: translate3d(0, 0, 0) scale(1);
-        opacity: 0.92;
-    }
-    100% {
-        transform: translate3d(14px, -10px, 0) scale(1.02);
-        opacity: 1;
-    }
-}
-@keyframes commonAuroraFloat2 {
-    0% {
-        transform: translate3d(0, 0, 0) scale(1);
-        opacity: 0.88;
-    }
-    100% {
-        transform: translate3d(-12px, 12px, 0) scale(1.015);
-        opacity: 0.98;
-    }
-}
 
 /* =============================================
    아크그리드 전용: 헤더 아래 이중 구분선 제거
@@ -1634,4 +1584,22 @@ body.standalone-dps-page:not(.lvs-ready):not([data-no-subhero]) #common-shell { 
   .lv-hero-in>#lvSearch::after{left:-1px;top:calc(100% + 13px);width:calc(100% + 2px)}
   .lv-hero-in>#lvSearch::before{left:calc(50% + 26px);top:calc(100% + 36px)}
 }
+
+/* ============================================================
+   모바일(760px 이하): 상단 막대 오른쪽에 "토너먼트 참여" 버튼 표시
+   - 기존에는 모바일에서 버튼 묶음(.gnb-cta-group)을 숨겼습니다.
+   - 햄버거 + 로고는 왼쪽, 버튼은 오른쪽 끝에 붙습니다.
+   ============================================================ */
+@media(max-width:760px){
+  .gnb-cta-group{display:flex;margin-left:auto;flex-shrink:0;padding-right:12px}
+  .gnb-cta{height:32px;padding:0 12px;font-size:12px;gap:5px}
+}
+@media(max-width:360px){
+  .gnb-cta-group{padding-right:8px}
+  .gnb-cta{padding:0 9px;font-size:11px}
+}
+
+/* 모바일 메뉴(드로어)의 뱃지: 글자와 겹치지 않게 칸의 오른쪽 위 모서리에 붙임 (PC 상단 메뉴 뱃지와 같은 방식) */
+.gnb-drawer-link:has(.loaview-menu-badge){overflow:visible}
+.gnb-drawer-link>.loaview-menu-badge{top:-7px;right:-4px;transform:none}
 
