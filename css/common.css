@@ -1444,7 +1444,7 @@ body.standalone-dps-page:not(.lvs-ready):not([data-no-subhero]) #common-shell { 
 }
 
 #tourney-ad-wrapper{
-  width:100%!important;max-width:728px!important;height:90px!important;min-height:90px!important;
+  width:100%!important;max-width:970px!important;height:90px!important;min-height:90px!important;
   margin-left:auto!important;margin-right:auto!important;overflow:visible!important;box-sizing:border-box;
 }
 #tourney-ad-wrapper .loaview-center-ad{width:100%}
