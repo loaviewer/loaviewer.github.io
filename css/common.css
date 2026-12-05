@@ -1154,7 +1154,7 @@ body.lvs-topad-page .lvs-gptslot {
         @media (max-width:760px){.lvs-search-row{flex-direction:column}.lvs-search-row #recent{flex-basis:auto}}
 
         /* 검색창 아래 광고 자리 (박스 밖, 메인과 동일). 광고 유무와 상관없이 크기 고정 */
-        .lvs-adslot{width:100%;max-width:728px;height:90px;min-height:90px;margin:26px auto 48px;margin-top:26px!important;box-sizing:border-box;
+        .lvs-adslot{width:100%;max-width:728px;height:90px;min-height:90px;margin:26px auto 22px;margin-top:26px!important;box-sizing:border-box;
           display:flex;justify-content:center;align-items:center}
         .lvs-adslot > *{width:100%;margin:0!important;min-height:0!important}
         /* 광고 자리 안쪽 어떤 구조(#tourney-ad-wrapper / .simple-top-ad-wrap / .ad-slot-responsive)가 들어오든 내용이 위아래 가운데에 오도록 통일 */
