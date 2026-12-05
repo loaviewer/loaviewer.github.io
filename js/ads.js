@@ -402,14 +402,23 @@
       log('footer gap', Math.round(gap) + 'px →', CFG.footerGap + 'px');
     }
   }
-  var gapT = 0, gapLast = 0;
-  function scheduleGapTrim(delay) {
-    clearTimeout(gapT);
-    gapT = setTimeout(function () {
-      var n = Date.now();
-      if (n - gapLast < 2500) return scheduleGapTrim(2500 - (n - gapLast));
-      gapLast = n; trimFooterGap();
-    }, delay || 600);
+  var gapT = 0, gapLast = 0, gapRO = null;
+  function scheduleGapTrim(delay) {                             // 연속 호출돼도 타이머를 밀지 않음 (예전에는 DOM이 계속 바뀌면 보정이 계속 뒤로 밀렸음)
+    if (gapT) return;
+    var wait = Math.max(delay || 0, gapLast + 1000 - Date.now(), 0);
+    gapT = setTimeout(function () { gapT = 0; gapLast = Date.now(); trimFooterGap(); }, wait);
+  }
+  function watchFooterGap(box) {                                // 본문이 늘어나면(직업 선택 등) 같은 프레임 안에서 바로 다시 계산 → 광고가 본문을 덮지 않음
+    if (gapRO || !('ResizeObserver' in window)) return;
+    var prev = box.previousElementSibling || box.parentNode;
+    if (!prev) return;
+    var lastH = prev.getBoundingClientRect().height;
+    gapRO = new ResizeObserver(function () {
+      var h = prev.getBoundingClientRect().height;
+      if (Math.abs(h - lastH) < 2) return;
+      lastH = h; trimFooterGap();
+    });
+    gapRO.observe(prev);
   }
 
   function ensureFooter() {
@@ -422,8 +431,9 @@
     if (anchor && anchor.parentNode) anchor.parentNode.insertBefore(box, anchor);
     else (document.querySelector('.app') || document.body).appendChild(box);
     var pc = box.querySelector('.lv-fa-pc');
+    trimFooterGap();                                            // 광고를 요청·표시하기 전에 먼저 간격을 맞춤 (보인 뒤에 움직이지 않도록)
+    watchFooterGap(box);
     if (footerIO) footerIO.observe(pc); else fillFooter(pc);
-    scheduleGapTrim(500);
   }
 
   function fillFooter(pc) {
@@ -495,7 +505,7 @@
     clearTimeout(moT);
     moT = setTimeout(function () {
       ensureTopContainers(); scan(); sweep(); layoutRails();
-      scheduleGapTrim(800);
+      scheduleGapTrim(0);
     }, 150);
   }
 

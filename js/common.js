@@ -1813,7 +1813,7 @@ if (document.readyState === "loading") {
     var cs = document.currentScript || document.querySelector('script[src*="/js/common.js"]');
     var base = (cs && cs.src) ? cs.src : (location.origin + "/js/common.js");
     var el = document.createElement("script");
-    el.src = new URL("ads.js", base).href + "?v=20261206d";
+    el.src = new URL("ads.js", base).href + "?v=20261206e";
     el.async = true;
     (document.head || document.documentElement).appendChild(el);
   } catch (e) {}
