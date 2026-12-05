@@ -1,10 +1,22 @@
+/* ========================================
+   아크패시브 전용 CSS
+   (아크그리드 색상 팔레트/톤 재사용)
+   ======================================== */
 
+/* 탭(진화/깨달음/도약)마다 콘텐츠 높이가 달라서
+   세로 스크롤바가 생겼다 없어졌다 하면서 전체 레이아웃이
+   좌우로 밀리는 현상(이른바 "IU 강제 밀림") 방지.
+   스크롤바가 실제로 필요없을 때도 그 자리를 항상 비워둬서
+   폭이 절대 변하지 않도록 고정한다. */
 html:has(body.standalone-arc-passive-page) {
-   
+    /* scrollbar-gutter는 overflow가 visible이 아닐 때만 동작한다.
+       common.css가 overflow-y를 따로 지정하지 않아 기본값(visible)이었던 게
+       지난 수정이 무시된 원인이었음 -> 여기서 auto로 명시. */
     overflow-y: auto;
     scrollbar-gutter: stable;
 }
-
+/* scrollbar-gutter 미지원 구형 브라우저 대비 폴백:
+   스크롤바를 항상 강제로 표시해서 유무에 따른 폭 변화 자체를 없앤다 */
 @supports not (scrollbar-gutter: stable) {
     html:has(body.standalone-arc-passive-page) {
         overflow-y: scroll;
@@ -19,13 +31,17 @@ html:has(body.standalone-arc-passive-page) {
     position: relative;
 }
 
-
+/* ========================================
+   아크패시브 전용 페이지 상단 라인 정리 (아크그리드와 동일)
+   ======================================== */
 body.standalone-dps-page #arkPassiveApp {
     margin-top: -6px;
     border-top: none;
 }
 
-
+/* ========================================
+   상단 히어로 (아크그리드 hero-arc-grid와 동일한 톤/구조로 통일)
+   ======================================== */
 .hero-arc-passive {
     position: relative;
     overflow: hidden;
@@ -1836,4 +1852,14 @@ body.standalone-dps-page #arkPassiveApp {
     body.standalone-arc-passive-page #tourney-ad-wrapper {
         margin-bottom: 48px !important;
     }
+}
+
+/* ========================================
+   하단 광고 위 불필요한 빈 공간 제거
+   index.css 의 .main-col{min-height:900px} / .workspace{min-height:100vh} 가
+   직업을 고르기 전(내용이 짧을 때)에도 페이지를 억지로 늘려서 푸터 광고 위에 큰 빈칸이 생김 → 이 페이지에서는 해제
+   ======================================== */
+body.standalone-arc-passive-page .workspace,
+body.standalone-arc-passive-page .main-col {
+    min-height: 0 !important;
 }

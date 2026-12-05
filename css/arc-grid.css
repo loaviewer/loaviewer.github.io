@@ -1,4 +1,8 @@
+/* ========================================
+   아크그리드 전용 CSS
+   ======================================== */
 
+/* 전체 컨테이너 */
 #arcGridApp {
     color: #cbd5e1;
     padding: 6px 0px 0px 8px;
@@ -8,7 +12,13 @@
 }
 
 
+/* ========================================
+   직업 선택은 아래 "클래스 선택 카드"(.arc-class-select)로 대체됨
+   ======================================== */
 
+/* ========================================
+   직업 선택 - 컴팩트 클래스 선택 카드 (아크패시브와 동일한 패턴)
+   ======================================== */
 .arc-class-select {
     position: relative;
     display: flex;
@@ -77,7 +87,7 @@
     font-weight: 700;
 }
 
-
+/* ★ "선택 가능한 버튼"임을 명확히 인지시키는 원형 화살표 배지 */
 .arc-class-chev {
     position: absolute;
     right: 12px;
@@ -103,7 +113,7 @@
     border-color: #38bdf8;
 }
 
-
+/* ★ 클릭 오버레이: 박스 전체를 완전히 뒤덮어서 어디를 눌러도 열리게 함 */
 .arc-class-select-native {
     position: absolute;
     inset: 0;
@@ -130,7 +140,8 @@
     letter-spacing: 1px;
     text-transform: uppercase;
     padding: 10px 14px 6px;
- 
+    /* ★ border는 optgroup/option 둘 다 Chrome이 무시해서, 대신 확실히 먹히는
+       text-decoration(밑줄)으로 대분류 이름 아래에 구분선 효과를 줌 */
     text-decoration: underline;
     text-decoration-color: rgba(91, 168, 214, .35);
     text-underline-offset: 5px;
@@ -151,7 +162,8 @@
     font-weight: 700;
 }
 
-
+/* ★ 맨 위 placeholder("직업을 선택하세요")는 아직 아무것도 안 골랐을 때도
+   항상 "선택됨" 취급되어 강한 파란 배경이 붙어 튀어 보이므로, 톤을 낮춤 */
 .arc-class-select-native option[value=""] {
     color: #6f7d99;
     font-weight: 600;
@@ -164,7 +176,9 @@
     color: #8fb4d6;
 }
 
-
+/* ========================================
+   각인 스타일 선택 전 미리보기 자리("1직각" / "2직각")
+   ======================================== */
 .style-tab-placeholder {
     width: 100%;
     height: 100%;
@@ -186,7 +200,9 @@
 
 
 
-
+/* ========================================
+   직업 헤더 + 각인 탭
+   ======================================== */
 #classHeaderPanel {
     background:
         linear-gradient(180deg, rgba(255,255,255,0.03) 0%, rgba(255,255,255,0) 100%),
@@ -196,13 +212,13 @@
     padding: 16px;
     margin-bottom: 24px;
     display: grid;
-    grid-template-columns: 400px 1fr;
+    grid-template-columns: 400px 1fr; /* ★ 클래스 선택 폭 고정(초기 폭의 약 1.5배). 직업명 길이와 무관하게 항상 400px, 나머지는 우측 스타일탭이 채움 */
     gap: 12px;
     align-items: stretch;
     box-shadow: inset 0 1px 0 rgba(255,255,255,0.03);
 }
 
-
+/* #selectedJobTitle은 이제 .arc-class-label(클래스 선택 카드 안의 텍스트)로 사용됨 */
 
 
 #styleToggleTabs {
@@ -1616,9 +1632,20 @@ body.standalone-dps-page #arcGridApp {
     white-space: nowrap;
 }
 
+
+
 @media (min-width: 769px) {
     body.standalone-arc-grid-page #tourney-ad-wrapper {
         margin-bottom: 48px !important;
     }
 }
 
+/* ========================================
+   하단 광고 위 불필요한 빈 공간 제거
+   index.css 의 .main-col{min-height:900px} / .workspace{min-height:100vh} 가
+   내용이 짧을 때도 페이지를 억지로 늘려서 푸터 광고 위에 큰 빈칸이 생김 → 이 페이지에서는 해제
+   ======================================== */
+body.standalone-arc-grid-page .workspace,
+body.standalone-arc-grid-page .main-col {
+    min-height: 0 !important;
+}
