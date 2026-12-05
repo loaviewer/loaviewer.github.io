@@ -1,1 +1,543 @@
-(function(_0x20a054,_0x3d7c26){var _0x235d8c=_0x1c1f,_0x1fcc08=_0x20a054();while(!![]){try{var _0x4d5002=-parseInt(_0x235d8c(0x24e))/0x1+-parseInt(_0x235d8c(0x237))/0x2*(parseInt(_0x235d8c(0x259))/0x3)+-parseInt(_0x235d8c(0x1f1))/0x4*(parseInt(_0x235d8c(0x1fc))/0x5)+-parseInt(_0x235d8c(0x207))/0x6+-parseInt(_0x235d8c(0x1d7))/0x7+-parseInt(_0x235d8c(0x1b2))/0x8*(-parseInt(_0x235d8c(0x215))/0x9)+-parseInt(_0x235d8c(0x1f6))/0xa*(-parseInt(_0x235d8c(0x232))/0xb);if(_0x4d5002===_0x3d7c26)break;else _0x1fcc08['push'](_0x1fcc08['shift']());}catch(_0x3965c2){_0x1fcc08['push'](_0x1fcc08['shift']());}}}(_0xf048,0x461be),(function(){'use strict';var _0x1f7048=_0x1c1f;if(window[_0x1f7048(0x22a)])return;window[_0x1f7048(0x22a)]=!![];if(/[?&]ads=off\b/[_0x1f7048(0x1ec)](location[_0x1f7048(0x242)]))return;var _0x1ffd39={'net':_0x1f7048(0x229),'client':_0x1f7048(0x1eb),'footerSlot':_0x1f7048(0x23a),'footerGap':0x28,'cap':0xc,'typeCap':0x24,'settleMin':0x64,'settleMax':0x12c,'mobileMax':0x2f8,'railMinH':0x280,'slots':{'top':{'path':_0x1f7048(0x1cf),'refreshSec':0x28,'pos':_0x1f7048(0x1e5),'sizes':[[0x3ca,0x5a],[0x2d8,0x5a],[0x140,0x64],[0x140,0x32]],'mapping':[[0x3f2,[[0x3ca,0x5a],[0x2d8,0x5a]]],[0x2f8,[[0x2d8,0x5a]]],[0x0,[[0x140,0x64],[0x140,0x32]]]]},'char-top':{'path':'loaview_top_refresh','refreshSec':0x28,'pos':_0x1f7048(0x23d),'sizes':[[0x3ca,0xfa],[0x3ca,0x5a],[0x2d8,0x5a],[0x140,0x64],[0x140,0x32]],'mapping':[[0x3f2,[[0x3ca,0xfa],[0x3ca,0x5a],[0x2d8,0x5a]]],[0x2f8,[[0x2d8,0x5a]]],[0x0,[[0x140,0x64],[0x140,0x32]]]]},'bottom':{'path':'loaview_top1107_refresh','refreshSec':0x28,'pos':_0x1f7048(0x210),'lazy':!![],'mobileOnly':!![],'sizes':[[0x140,0x64],[0x140,0x32]],'mapping':[[0x0,[[0x140,0x64],[0x140,0x32]]]]},'left':{'path':'loaview_side_left','refreshSec':0x23,'pos':_0x1f7048(0x264),'rail':_0x1f7048(0x264),'sizes':[[0x12c,0x258],[0xa0,0x258],[0x78,0x258]]},'right':{'path':_0x1f7048(0x212),'refreshSec':0x23,'pos':_0x1f7048(0x1c2),'rail':'right','sizes':[[0x12c,0x258],[0xa0,0x258],[0x78,0x258]]}}},_0x19d354=/[?&]addebug=1\b/[_0x1f7048(0x1ec)](location['search'])||_0x24e0fc(_0x1f7048(0x1c5))==='1',_0x5159a3={'ready':![],'gptReady':![],'slots':[],'seq':0x0,'queue':[],'flushT':0x0,'typeUsed':{},'adsense':![],'last':0x0},_0x31528d=null,_0x4661d5=null,_0x590af6=null;function _0x24e0fc(_0x2048ec){var _0x4bfb1d=_0x1f7048;try{return localStorage[_0x4bfb1d(0x25a)](_0x2048ec);}catch(_0x109573){return null;}}function _0xcae37(){var _0x1cee4f=_0x1f7048;if(_0x19d354)try{console['info'][_0x1cee4f(0x1bd)](console,['[lvads]'][_0x1cee4f(0x1ca)]([][_0x1cee4f(0x1fb)]['call'](arguments)));}catch(_0x53e50e){}}function _0x3cac3a(){var _0x51eae5=_0x1f7048;return window[_0x51eae5(0x1cc)]('(max-width:'+_0x1ffd39[_0x51eae5(0x1e7)]+_0x51eae5(0x206))[_0x51eae5(0x216)];}function _0x19f1e6(){var _0x2b3141=_0x1f7048;return window[_0x2b3141(0x20b)]&&performance[_0x2b3141(0x1f8)]?performance[_0x2b3141(0x1f8)]():Date[_0x2b3141(0x1f8)]();}function _0x1058d9(_0x3aea95,_0x57ba78){var _0x4758b1=_0x1f7048,_0x5a3380=document[_0x4758b1(0x21d)](_0x4758b1(0x263));_0x5a3380['async']=!![],_0x5a3380['src']=_0x3aea95;for(var _0xa91fb6 in _0x57ba78||{})_0x5a3380[_0x4758b1(0x238)](_0xa91fb6,_0x57ba78[_0xa91fb6]);return(document['head']||document[_0x4758b1(0x22c)])[_0x4758b1(0x25c)](_0x5a3380),_0x5a3380;}function _0x3009a2(){var _0x105995=_0x1f7048;if(document[_0x105995(0x24d)](_0x105995(0x1de)))return;var _0x42cdf7=document['createElement'](_0x105995(0x1a7));_0x42cdf7['id']=_0x105995(0x1de),_0x42cdf7[_0x105995(0x1f5)]=_0x105995(0x205)+_0x105995(0x26a)+_0x105995(0x1dc)+_0x105995(0x1ab)+_0x105995(0x1f2)+_0x1ffd39[_0x105995(0x1e7)]+_0x105995(0x260),document[_0x105995(0x1c7)][_0x105995(0x25c)](_0x42cdf7);}function _0xcf1266(){var _0xfc8927=_0x1f7048;window['googletag']=window[_0xfc8927(0x26b)]||{'cmd':[]},!document[_0xfc8927(0x270)](_0xfc8927(0x22d))&&_0x1058d9(_0xfc8927(0x27b)),googletag['cmd']['push'](function(){var _0x406485=_0xfc8927,_0x376aca=googletag[_0x406485(0x1ae)]();_0x376aca[_0x406485(0x1b3)](),_0x376aca[_0x406485(0x21e)](_0x406485(0x226),_0xc14bf5),_0x376aca['addEventListener'](_0x406485(0x276),function(_0x1740fb){var _0x3e777f=_0x406485;_0xcae37('requested',_0x1740fb['slot'][_0x3e777f(0x1d5)]());}),googletag[_0x406485(0x1b8)](),_0x5159a3['gptReady']=!![],_0x5159a3[_0x406485(0x25b)][_0x406485(0x1d4)](_0x3cb2c0);});}function _0x2d8396(_0x46edab){var _0x510f26=_0x1f7048,_0x44eb36=googletag['sizeMapping']();return _0x46edab['forEach'](function(_0x377faa){var _0x5c9a5e=_0x1c1f;_0x44eb36[_0x5c9a5e(0x1c3)]([_0x377faa[0x0],0x0],_0x377faa[0x1]);}),_0x44eb36[_0x510f26(0x218)]();}function _0x1209fc(_0x5ca5cc){var _0x24ba01=_0x1f7048;return googletag[_0x24ba01(0x20f)]()[_0x24ba01(0x1c3)]([0x0,0x0],[[_0x5ca5cc,0x258]])[_0x24ba01(0x218)]();}function _0x148e2d(_0x2bf04a){var _0x4002f7=_0x1f7048;for(var _0x474ce6=0x0;_0x474ce6<_0x5159a3[_0x4002f7(0x25b)][_0x4002f7(0x1c8)];_0x474ce6++)if(_0x5159a3['slots'][_0x474ce6][_0x4002f7(0x1c9)]===_0x2bf04a)return _0x5159a3[_0x4002f7(0x25b)][_0x474ce6];return null;}function _0xc14bf5(_0x4ba4ac){var _0x260363=_0x1f7048,_0x581f6f=_0x148e2d(_0x4ba4ac[_0x260363(0x1d0)]);if(!_0x581f6f)return;_0x581f6f[_0x260363(0x254)]=!![],_0x581f6f[_0x260363(0x281)]=0x0,_0x581f6f[_0x260363(0x1c4)]=!!_0x4ba4ac['isEmpty'],_0x581f6f[_0x260363(0x25e)]=_0x4ba4ac['size'],_0xcae37('rendered',_0x581f6f[_0x260363(0x24c)],_0x581f6f['empty']?_0x260363(0x248):_0x4ba4ac['size']);}function _0x481eea(_0x4447ac){var _0x22b5ad=_0x1f7048,_0x4743e8=_0x4447ac[_0x22b5ad(0x241)];googletag['cmd']['push'](function(){var _0x5e9452=_0x22b5ad;if(_0x4447ac['dead'])return;var _0x10ed9a=null;try{_0x10ed9a=googletag[_0x5e9452(0x22f)](_0x1ffd39[_0x5e9452(0x1d9)]+_0x4743e8['path'],_0x4743e8[_0x5e9452(0x252)],_0x4447ac['id']);}catch(_0x408770){}if(!_0x10ed9a){_0x4447ac[_0x5e9452(0x233)]=!![],_0xcae37('defineSlot\x20실패',_0x4447ac[_0x5e9452(0x24c)]);return;}_0x10ed9a['addService'](googletag[_0x5e9452(0x1ae)]()),_0x10ed9a[_0x5e9452(0x1bc)]('pos',_0x4743e8['pos']||_0x4447ac[_0x5e9452(0x24c)]);if(_0x4743e8[_0x5e9452(0x1b1)])_0x10ed9a[_0x5e9452(0x1e2)](_0x1209fc(_0x4447ac['railSize']['w']));else{if(_0x4743e8['mapping'])_0x10ed9a[_0x5e9452(0x1e2)](_0x2d8396(_0x4743e8[_0x5e9452(0x284)]));}_0x4447ac['gpt']=_0x10ed9a,googletag[_0x5e9452(0x1ad)](_0x4447ac['id']),_0x514373(_0x4447ac);});}function _0x1ed33f(_0x4a3a6d){var _0x139237=_0x1f7048;return _0x4a3a6d['count']<_0x1ffd39['cap']&&(_0x5159a3[_0x139237(0x280)][_0x4a3a6d[_0x139237(0x24c)]]||0x0)<_0x1ffd39[_0x139237(0x275)];}function _0x514373(_0x1bab61){var _0x2077a0=_0x1f7048;if(!_0x1ed33f(_0x1bab61))return;if(_0x5159a3[_0x2077a0(0x257)][_0x2077a0(0x219)](_0x1bab61)<0x0)_0x5159a3['queue'][_0x2077a0(0x1c0)](_0x1bab61);if(_0x5159a3['flushT'])return;_0x5159a3[_0x2077a0(0x225)]=setTimeout(_0x5572fb,0x1e);}function _0x5572fb(){var _0x3434b2=_0x1f7048;_0x5159a3['flushT']=0x0;var _0x39c670=_0x5159a3[_0x3434b2(0x257)][_0x3434b2(0x246)](0x0)[_0x3434b2(0x1b5)](function(_0x16414c){var _0x5be5a7=_0x3434b2;return _0x16414c[_0x5be5a7(0x1c9)]&&!_0x16414c[_0x5be5a7(0x239)];});if(!_0x39c670['length'])return;var _0x268457=_0x19f1e6();_0x39c670[_0x3434b2(0x1d4)](function(_0x271e4a){var _0x4a9af6=_0x3434b2;_0x271e4a[_0x4a9af6(0x24a)]++,_0x5159a3['typeUsed'][_0x271e4a[_0x4a9af6(0x24c)]]=(_0x5159a3[_0x4a9af6(0x280)][_0x271e4a[_0x4a9af6(0x24c)]]||0x0)+0x1,_0x271e4a[_0x4a9af6(0x267)]=_0x268457,_0x271e4a['rendered']=![],_0x271e4a['acc']=0x0;}),googletag[_0x3434b2(0x27a)][_0x3434b2(0x1c0)](function(){var _0x407dee=_0x3434b2;googletag[_0x407dee(0x1ae)]()[_0x407dee(0x1d1)](_0x39c670['map'](function(_0x52f4de){var _0xde6e61=_0x407dee;return _0x52f4de[_0xde6e61(0x1c9)];}));}),_0xcae37(_0x3434b2(0x245),_0x39c670['map'](function(_0xf21ee2){var _0x5259f9=_0x3434b2;return _0xf21ee2[_0x5259f9(0x24c)]+'#'+_0xf21ee2[_0x5259f9(0x24a)];})[_0x3434b2(0x269)](','));}function _0x3940b1(_0x30a0ae,_0x25a154){var _0x2ba986=_0x1f7048;if(_0x30a0ae['__lv'])return;var _0x1a17ff=_0x1ffd39[_0x2ba986(0x25b)][_0x25a154];if(!_0x1a17ff)return;while(_0x30a0ae[_0x2ba986(0x1db)])_0x30a0ae['removeChild'](_0x30a0ae['firstChild']);var _0x3d9bd2={'type':_0x25a154,'cfg':_0x1a17ff,'el':_0x30a0ae,'id':_0x2ba986(0x1cd)+ ++_0x5159a3['seq'],'inner':null,'gpt':null,'filled':![],'dead':![],'rendered':![],'visible':![],'near':!_0x1a17ff['lazy'],'acc':0x0,'count':0x0,'interval':(_0x1a17ff[_0x2ba986(0x261)]||0x0)*0x3e8,'reqAt':0x0,'parent':_0x30a0ae[_0x2ba986(0x214)],'moveTries':0x0,'railSize':null,'size':null,'empty':![]};_0x30a0ae[_0x2ba986(0x21f)]=_0x3d9bd2;var _0x28f856=document[_0x2ba986(0x21d)](_0x2ba986(0x253));_0x28f856['id']=_0x3d9bd2['id'],_0x28f856[_0x2ba986(0x20a)]=_0x2ba986(0x24f),_0x30a0ae[_0x2ba986(0x25c)](_0x28f856),_0x3d9bd2[_0x2ba986(0x1b6)]=_0x28f856,_0x28f856[_0x2ba986(0x287)]=_0x3d9bd2,_0x30a0ae[_0x2ba986(0x287)]=_0x3d9bd2,_0x5159a3['slots'][_0x2ba986(0x1c0)](_0x3d9bd2);if(_0x31528d)_0x31528d['observe'](_0x28f856);else _0x3d9bd2['visible']=!![];if(_0x1a17ff['lazy']){if(_0x4661d5)_0x4661d5[_0x2ba986(0x249)](_0x30a0ae);else _0x3d9bd2[_0x2ba986(0x1d3)]=!![];}return _0x401e8e(_0x3d9bd2),_0x3d9bd2;}function _0x401e8e(_0x42d0bc){var _0x2845d7=_0x1f7048;if(_0x42d0bc[_0x2845d7(0x209)]||_0x42d0bc[_0x2845d7(0x239)]||!_0x5159a3[_0x2845d7(0x213)])return;clearTimeout(_0x42d0bc[_0x2845d7(0x251)]),_0x42d0bc[_0x2845d7(0x251)]=setTimeout(function(){_0x3cb2c0(_0x42d0bc);},0x96);}function _0x3cb2c0(_0x20ef3d){var _0x24b189=_0x1f7048;if(_0x20ef3d[_0x24b189(0x209)]||_0x20ef3d[_0x24b189(0x239)]||!_0x5159a3[_0x24b189(0x213)]||!_0x5159a3[_0x24b189(0x26f)])return;if(!_0x20ef3d['el']['isConnected'])return;if(_0x20ef3d[_0x24b189(0x241)]['lazy']&&!_0x20ef3d['near'])return;if(_0x20ef3d[_0x24b189(0x241)][_0x24b189(0x1ee)]&&!_0x3cac3a())return;if(_0x20ef3d['parent']!==_0x20ef3d['el'][_0x24b189(0x214)]&&_0x20ef3d[_0x24b189(0x1f4)]<0x5)return _0x20ef3d[_0x24b189(0x223)]=_0x20ef3d['el'][_0x24b189(0x214)],_0x20ef3d[_0x24b189(0x1f4)]++,_0x401e8e(_0x20ef3d);if(_0x20ef3d[_0x24b189(0x241)]['rail']){var _0x3d0e35=_0x5c98fb(_0x20ef3d);if(!_0x3d0e35)return;_0x20ef3d[_0x24b189(0x286)]=_0x3d0e35;}if(!_0x1ed33f(_0x20ef3d))return;_0x20ef3d['filled']=!![],_0x481eea(_0x20ef3d);}function _0x4832bc(){var _0x2f040b=_0x1f7048;document[_0x2f040b(0x21c)]('[data-lv-ad]')[_0x2f040b(0x1d4)](function(_0x3b123b){var _0x5c5847=_0x2f040b;if(_0x3b123b[_0x5c5847(0x21f)])return;_0x3940b1(_0x3b123b,_0x3b123b[_0x5c5847(0x211)]('data-lv-ad'));});}function _0xff76b6(){var _0x39fc96=_0x1f7048;_0x5159a3[_0x39fc96(0x25b)]=_0x5159a3[_0x39fc96(0x25b)]['filter'](function(_0x50de05){var _0x2c88e7=_0x39fc96;if(_0x50de05['el'][_0x2c88e7(0x25d)])return!![];_0x50de05[_0x2c88e7(0x239)]=!![];try{if(_0x31528d)_0x31528d[_0x2c88e7(0x247)](_0x50de05[_0x2c88e7(0x1b6)]);if(_0x4661d5)_0x4661d5['unobserve'](_0x50de05['el']);}catch(_0x5a347e){}if(_0x50de05[_0x2c88e7(0x1c9)])googletag[_0x2c88e7(0x27a)][_0x2c88e7(0x1c0)](function(){var _0x481ffc=_0x2c88e7;try{googletag['destroySlots']([_0x50de05[_0x481ffc(0x1c9)]]);}catch(_0x205a7d){}});return _0xcae37(_0x2c88e7(0x1fe),_0x50de05['type']),![];});}function _0x135cfa(){var _0x5e7269=_0x1f7048;if(document['body'][_0x5e7269(0x201)][_0x5e7269(0x27e)](_0x5e7269(0x1ea)))return;document[_0x5e7269(0x21c)](_0x5e7269(0x1ef))[_0x5e7269(0x1d4)](function(_0x5b6ba6){var _0x21587f=_0x5e7269;if(_0x5b6ba6[_0x21587f(0x1af)](_0x21587f(0x203)))return;if(_0x5b6ba6[_0x21587f(0x1e8)](_0x21587f(0x230)))return;var _0x6e0b25=_0x5b6ba6['parentElement']&&_0x5b6ba6[_0x21587f(0x222)]['closest'](_0x21587f(0x243));if(_0x6e0b25)return;if(_0x5b6ba6[_0x21587f(0x270)](_0x21587f(0x1f7))){_0x5b6ba6[_0x21587f(0x238)](_0x21587f(0x230),'1');return;}var _0x3c2b81=document[_0x21587f(0x21d)]('div');_0x3c2b81[_0x21587f(0x20a)]=_0x21587f(0x274),_0x3c2b81['setAttribute'](_0x21587f(0x240),_0x21587f(0x1e5)),_0x5b6ba6['appendChild'](_0x3c2b81),_0x5b6ba6[_0x21587f(0x238)](_0x21587f(0x230),'1');});}var _0x54d6b1=0x8,_0x3a1d49=0x10,_0x2b9baa=0x96;function _0x29ef70(){var _0x307c89=_0x1f7048,_0x4a38dd=[_0x307c89(0x1be),'.page',_0x307c89(0x1a8),_0x307c89(0x250),_0x307c89(0x244),_0x307c89(0x1ce)][_0x307c89(0x278)](function(_0x32cb9b){var _0x3702c2=_0x307c89;return document[_0x3702c2(0x270)](_0x32cb9b);})[_0x307c89(0x1b5)](Boolean),_0x3d0599=document[_0x307c89(0x22c)][_0x307c89(0x1e1)];for(var _0x18848f=0x0;_0x18848f<_0x4a38dd[_0x307c89(0x1c8)];_0x18848f++){var _0x54698b=_0x4a38dd[_0x18848f][_0x307c89(0x1e9)]()[_0x307c89(0x1d2)];if(_0x54698b>0xc8&&_0x54698b<_0x3d0599-0x50)return _0x4a38dd[_0x18848f];}return document['querySelector'](_0x307c89(0x250))||document[_0x307c89(0x270)](_0x307c89(0x23e))||document[_0x307c89(0x270)](_0x307c89(0x1be));}function _0x34fdec(_0x145bad){if(_0x145bad>=0x12c+_0x3a1d49)return{'w':0x12c,'h':0x258};if(_0x145bad>=0xa0+0xa)return{'w':0xa0,'h':0x258};if(_0x145bad>=0x78+_0x3a1d49)return{'w':0x78,'h':0x258};return null;}function _0x137a09(_0x46e2b6){var _0x220bd9=_0x1f7048;if(_0x3cac3a()||window[_0x220bd9(0x1e3)]<_0x1ffd39[_0x220bd9(0x1b7)])return null;var _0x1400cd=_0x29ef70();if(!_0x1400cd)return null;var _0xeafe3f=_0x1400cd[_0x220bd9(0x1e9)](),_0x2ac70c=document[_0x220bd9(0x22c)][_0x220bd9(0x1e1)],_0x5d45b6=_0x46e2b6[_0x220bd9(0x241)][_0x220bd9(0x1b1)]===_0x220bd9(0x264)?_0xeafe3f[_0x220bd9(0x264)]-_0x54d6b1:_0x2ac70c-_0xeafe3f['right']-_0x54d6b1,_0x54bd94=_0x34fdec(_0x5d45b6);if(!_0x54bd94)return null;var _0x2de419=Math[_0x220bd9(0x1f0)](_0x3a1d49,Math[_0x220bd9(0x27f)](_0x2b9baa,_0x5d45b6-_0x54bd94['w']));return _0x54bd94['left']=_0x46e2b6[_0x220bd9(0x241)]['rail']==='left'?_0xeafe3f[_0x220bd9(0x264)]-_0x2de419-_0x54bd94['w']:_0xeafe3f[_0x220bd9(0x1c2)]+_0x2de419,_0x54bd94;}function _0x5c98fb(_0x3920eb){var _0x2b09a7=_0x137a09(_0x3920eb);return _0x2b09a7?{'w':_0x2b09a7['w'],'h':_0x2b09a7['h']}:null;}function _0x64112(){var _0x443fb5=_0x1f7048;[_0x443fb5(0x264),_0x443fb5(0x1c2)][_0x443fb5(0x1d4)](function(_0x35b4ec){var _0x37a8dc=_0x443fb5,_0x5dc119=_0x35b4ec===_0x37a8dc(0x264)?_0x37a8dc(0x217):'anchorRailRight';if(document[_0x37a8dc(0x24d)](_0x5dc119))return;var _0x7fce52=document[_0x37a8dc(0x21d)]('div');_0x7fce52['id']=_0x5dc119,_0x7fce52['className']=_0x37a8dc(0x1bf)+_0x35b4ec,_0x7fce52[_0x37a8dc(0x1a7)][_0x37a8dc(0x1ad)]=_0x37a8dc(0x255),_0x7fce52['style'][_0x37a8dc(0x266)]='0',_0x7fce52['setAttribute']('data-lv-ad',_0x35b4ec),document['body'][_0x37a8dc(0x25c)](_0x7fce52);});}function _0x2157ea(){var _0x273d1f=_0x1f7048;_0x5159a3[_0x273d1f(0x25b)][_0x273d1f(0x1d4)](function(_0x2f24b5){var _0x120d3f=_0x273d1f;if(!_0x2f24b5['cfg'][_0x120d3f(0x1b1)]||_0x2f24b5['dead'])return;var _0x4fb100=_0x137a09(_0x2f24b5);if(!_0x4fb100){_0x2f24b5['el'][_0x120d3f(0x1a7)][_0x120d3f(0x1ad)]=_0x120d3f(0x255),_0x2f24b5['el']['style']['opacity']='0',_0x2f24b5[_0x120d3f(0x1a9)]=![];return;}_0x2f24b5['el'][_0x120d3f(0x1a7)][_0x120d3f(0x1d2)]=_0x4fb100['w']+'px',_0x2f24b5['el'][_0x120d3f(0x1a7)][_0x120d3f(0x264)]=_0x4fb100['left']+'px',_0x2f24b5['inner'][_0x120d3f(0x1a7)][_0x120d3f(0x26d)]=_0x4fb100['w']+'px',_0x2f24b5[_0x120d3f(0x1b6)][_0x120d3f(0x1a7)][_0x120d3f(0x1f3)]=_0x4fb100['h']+'px',_0x2f24b5['el'][_0x120d3f(0x1a7)][_0x120d3f(0x1ad)]='block',_0x2f24b5['el'][_0x120d3f(0x1a7)]['opacity']='1';if(!_0x2f24b5[_0x120d3f(0x209)]){_0x401e8e(_0x2f24b5);return;}if(_0x2f24b5[_0x120d3f(0x1c9)]&&(!_0x2f24b5['railSize']||_0x2f24b5[_0x120d3f(0x286)]['w']!==_0x4fb100['w'])){_0x2f24b5[_0x120d3f(0x286)]={'w':_0x4fb100['w'],'h':_0x4fb100['h']},googletag['cmd'][_0x120d3f(0x1c0)](function(){var _0x189c69=_0x120d3f;try{_0x2f24b5['gpt'][_0x189c69(0x1e2)](_0x1209fc(_0x4fb100['w']));}catch(_0x1b1d61){}});if(_0x5159a3[_0x120d3f(0x213)]&&_0x19f1e6()-_0x2f24b5['reqAt']>0x1f40)_0x514373(_0x2f24b5);}});}function _0x5e6d31(){var _0x3e0953=_0x1f7048;if(document[_0x3e0953(0x1b9)]!==_0x3e0953(0x1a9))return![];try{if(!document[_0x3e0953(0x22b)]())return![];}catch(_0x5729eb){}return!![];}function _0x1fe79c(){_0x5159a3['last']=_0x19f1e6(),setInterval(function(){var _0x48b289=_0x1c1f,_0x15b35b=_0x19f1e6(),_0xf25e4f=Math[_0x48b289(0x27f)](_0x15b35b-_0x5159a3[_0x48b289(0x1ed)],0x3e8);_0x5159a3[_0x48b289(0x1ed)]=_0x15b35b;var _0x30b55d=_0x5e6d31();_0x5159a3[_0x48b289(0x25b)][_0x48b289(0x1d4)](function(_0x334e4f){var _0x2154d1=_0x48b289;if(!_0x334e4f['gpt']||_0x334e4f[_0x2154d1(0x239)]||!_0x334e4f[_0x2154d1(0x221)])return;if(!_0x334e4f['rendered']){if(_0x334e4f[_0x2154d1(0x267)]&&_0x15b35b-_0x334e4f['reqAt']>0x3a98)_0x334e4f[_0x2154d1(0x254)]=!![];return;}if(!_0x30b55d||!_0x334e4f[_0x2154d1(0x1a9)])return;if(!_0x1ed33f(_0x334e4f))return;_0x334e4f[_0x2154d1(0x281)]+=_0xf25e4f,_0x334e4f[_0x2154d1(0x281)]>=_0x334e4f[_0x2154d1(0x221)]&&(_0x334e4f[_0x2154d1(0x281)]=0x0,_0x514373(_0x334e4f));});},0x1f4);}function _0x1ce8b0(){var _0x37b324=_0x1f7048;if(_0x5159a3[_0x37b324(0x21b)])return;_0x5159a3[_0x37b324(0x21b)]=!![];if(document[_0x37b324(0x270)](_0x37b324(0x20c)))return;_0x1058d9(_0x37b324(0x279)+_0x1ffd39['client'],{'crossorigin':'anonymous'});}var _0x4c57dc={'IMG':0x1,'SVG':0x1,'CANVAS':0x1,'INPUT':0x1,'BUTTON':0x1,'SELECT':0x1,'TEXTAREA':0x1,'VIDEO':0x1,'IFRAME':0x1};function _0x157aa9(_0x40b02e){var _0x2103b3=_0x1f7048;if(_0x4c57dc[String(_0x40b02e[_0x2103b3(0x268)])[_0x2103b3(0x1ac)]()])return!![];for(var _0x42a419=_0x40b02e[_0x2103b3(0x1db)];_0x42a419;_0x42a419=_0x42a419[_0x2103b3(0x235)])if(_0x42a419[_0x2103b3(0x23c)]===0x3&&/\S/['test'](_0x42a419[_0x2103b3(0x23b)]))return!![];return![];}function _0xe5c4a(_0x82181){var _0x5e5d2a=_0x1f7048;if(parseFloat(_0x82181['borderBottomWidth'])>0x0&&_0x82181['borderBottomStyle']!==_0x5e5d2a(0x255))return!![];var _0x4740dc=_0x82181[_0x5e5d2a(0x20d)];if(_0x4740dc&&_0x4740dc!==_0x5e5d2a(0x1fa)&&!/,\s*0\)$/[_0x5e5d2a(0x1ec)](_0x4740dc))return!![];return!!(_0x82181[_0x5e5d2a(0x1e6)]&&_0x82181[_0x5e5d2a(0x1e6)]!==_0x5e5d2a(0x255));}function _0x50e820(){var _0x2004ce=_0x1f7048;if(_0x1ffd39[_0x2004ce(0x1dd)]<0x0)return;var _0x1384f0=document[_0x2004ce(0x24d)]('lvFooterAds');if(!_0x1384f0||!_0x1384f0[_0x2004ce(0x25d)])return;_0x1384f0[_0x2004ce(0x1a7)][_0x2004ce(0x236)]='';var _0x1c7894=_0x1384f0[_0x2004ce(0x1e9)]()[_0x2004ce(0x1e5)]+window[_0x2004ce(0x1aa)],_0x5be966=[],_0x167be3=[],_0x4145ff=document[_0x2004ce(0x228)]['querySelectorAll']('*');for(var _0x46e831=0x0;_0x46e831<_0x4145ff[_0x2004ce(0x1c8)];_0x46e831++){var _0x1b489c=_0x4145ff[_0x46e831];if(_0x1b489c===_0x1384f0||_0x1384f0['contains'](_0x1b489c)||_0x1b489c[_0x2004ce(0x27e)](_0x1384f0))continue;if(!(_0x1384f0[_0x2004ce(0x1ba)](_0x1b489c)&Node[_0x2004ce(0x256)]))continue;var _0x183fea=_0x1b489c['getBoundingClientRect']();if(_0x183fea['height']<=0x0||_0x183fea[_0x2004ce(0x1d2)]<=0x0)continue;var _0x5c81ab=getComputedStyle(_0x1b489c);if(_0x5c81ab[_0x2004ce(0x262)]===_0x2004ce(0x285)||_0x5c81ab[_0x2004ce(0x283)]===_0x2004ce(0x26e)||_0x5c81ab['opacity']==='0')continue;var _0x13ac45=_0x183fea[_0x2004ce(0x210)]+window['pageYOffset'];if(_0x157aa9(_0x1b489c))_0x5be966['push']({'el':_0x1b489c,'b':_0x13ac45});else{if(_0xe5c4a(_0x5c81ab))_0x167be3[_0x2004ce(0x1c0)]({'el':_0x1b489c,'b':_0x13ac45});}}var _0x5d1a73=0x0;_0x5be966[_0x2004ce(0x1d4)](function(_0x2e0bfb){if(_0x2e0bfb['b']>_0x5d1a73)_0x5d1a73=_0x2e0bfb['b'];}),_0x167be3[_0x2004ce(0x1d4)](function(_0x182e09){var _0x565a7c=_0x2004ce,_0x17ce13=0x0;_0x5be966[_0x565a7c(0x1d4)](function(_0x8a06a5){var _0x3ab5e4=_0x565a7c;if(_0x8a06a5['b']>_0x17ce13&&_0x182e09['el'][_0x3ab5e4(0x27e)](_0x8a06a5['el']))_0x17ce13=_0x8a06a5['b'];});if(!_0x17ce13||_0x182e09['b']-_0x17ce13<=0x30){if(_0x182e09['b']>_0x5d1a73)_0x5d1a73=_0x182e09['b'];}});if(!_0x5d1a73)return;var _0x742c5d=_0x1c7894-_0x5d1a73,_0x137ed2=_0x742c5d-_0x1ffd39[_0x2004ce(0x1dd)];if(_0x137ed2>0x4){var _0x36f969=parseFloat(getComputedStyle(_0x1384f0)[_0x2004ce(0x236)])||0x0;_0x1384f0[_0x2004ce(0x1a7)][_0x2004ce(0x236)]=_0x36f969-_0x137ed2+'px',_0xcae37('footer\x20gap',Math['round'](_0x742c5d)+'px\x20→',_0x1ffd39[_0x2004ce(0x1dd)]+'px');}}var _0x70d35d=0x0,_0x4bf08c=0x0;function _0x51056a(_0x15fbce){clearTimeout(_0x70d35d),_0x70d35d=setTimeout(function(){var _0x410777=_0x1c1f,_0x148f7d=Date[_0x410777(0x1f8)]();if(_0x148f7d-_0x4bf08c<0x9c4)return _0x51056a(0x9c4-(_0x148f7d-_0x4bf08c));_0x4bf08c=_0x148f7d,_0x50e820();},_0x15fbce||0x258);}function _0xd884d9(){var _0x3fd3c7=_0x1f7048;if(document[_0x3fd3c7(0x24d)](_0x3fd3c7(0x1d6)))return;var _0x59e3b4=document[_0x3fd3c7(0x24d)](_0x3fd3c7(0x27c))||document[_0x3fd3c7(0x24d)]('lv-footer'),_0x1f9b66=document['createElement'](_0x3fd3c7(0x253));_0x1f9b66['id']=_0x3fd3c7(0x1d6),_0x1f9b66[_0x3fd3c7(0x20a)]=_0x3fd3c7(0x282),_0x1f9b66[_0x3fd3c7(0x231)]='<div\x20class=\x22lv-fa-pc\x22\x20data-lv-footer=\x221\x22></div><div\x20class=\x22lv-fa-mo\x22\x20data-lv-ad=\x22bottom\x22></div>';if(_0x59e3b4&&_0x59e3b4[_0x3fd3c7(0x214)])_0x59e3b4['parentNode'][_0x3fd3c7(0x1e4)](_0x1f9b66,_0x59e3b4);else(document[_0x3fd3c7(0x270)](_0x3fd3c7(0x1be))||document['body'])['appendChild'](_0x1f9b66);var _0x27bc1d=_0x1f9b66['querySelector'](_0x3fd3c7(0x202));if(_0x590af6)_0x590af6[_0x3fd3c7(0x249)](_0x27bc1d);else _0x5564b1(_0x27bc1d);_0x51056a(0x1f4);}function _0x5564b1(_0x5bb231){var _0x34a946=_0x1f7048;if(_0x5bb231[_0x34a946(0x22e)]||_0x3cac3a())return;_0x5bb231[_0x34a946(0x22e)]=!![];var _0x5357cb=0x0,_0x196a89=document[_0x34a946(0x21d)]('ins');_0x196a89[_0x34a946(0x20a)]='adsbygoogle',_0x196a89[_0x34a946(0x1a7)][_0x34a946(0x1ad)]=_0x34a946(0x204),_0x196a89[_0x34a946(0x238)](_0x34a946(0x27d),_0x1ffd39[_0x34a946(0x220)]),_0x196a89[_0x34a946(0x238)](_0x34a946(0x208),_0x1ffd39[_0x34a946(0x1cb)]),_0x196a89[_0x34a946(0x238)]('data-ad-format','auto'),_0x196a89[_0x34a946(0x238)](_0x34a946(0x258),_0x34a946(0x1b4)),_0x5bb231[_0x34a946(0x25c)](_0x196a89),function _0x24b591(){var _0x3ff199=_0x34a946;if(_0x196a89[_0x3ff199(0x211)](_0x3ff199(0x234)))return;if(_0x196a89[_0x3ff199(0x271)]<=0x0&&++_0x5357cb<0x8)return setTimeout(_0x24b591,0x190);try{(window[_0x3ff199(0x200)]=window[_0x3ff199(0x200)]||[])[_0x3ff199(0x1c0)]({}),_0xcae37(_0x3ff199(0x1d8));}catch(_0x33916d){_0xcae37(_0x3ff199(0x277),_0x33916d&&_0x33916d[_0x3ff199(0x1f9)]);}}();}function _0x3e1566(){var _0x439d8a=_0x1f7048;if(!(_0x439d8a(0x1bb)in window))return;_0x31528d=new IntersectionObserver(function(_0x873b46){var _0x395d2c=_0x439d8a;_0x873b46[_0x395d2c(0x1d4)](function(_0x397c86){var _0x131cbf=_0x395d2c,_0x4fa470=_0x397c86['target'][_0x131cbf(0x287)];if(_0x4fa470)_0x4fa470['visible']=_0x397c86['isIntersecting']&&_0x397c86[_0x131cbf(0x23f)]>=0.5;});},{'threshold':[0x0,0.5,0x1]}),_0x4661d5=new IntersectionObserver(function(_0x3f5163){var _0x575dd6=_0x439d8a;_0x3f5163[_0x575dd6(0x1d4)](function(_0x2c51d7){var _0x2b6933=_0x575dd6,_0x1f085c=_0x2c51d7[_0x2b6933(0x1ff)][_0x2b6933(0x287)];_0x1f085c&&_0x2c51d7[_0x2b6933(0x24b)]&&(_0x1f085c[_0x2b6933(0x1d3)]=!![],_0x401e8e(_0x1f085c));});},{'rootMargin':_0x439d8a(0x1b0)}),_0x590af6=new IntersectionObserver(function(_0x4958ca){var _0x4b45c9=_0x439d8a;_0x4958ca[_0x4b45c9(0x1d4)](function(_0x51aac3){var _0xa667b5=_0x4b45c9;_0x51aac3['isIntersecting']&&!_0x3cac3a()&&(_0x1ce8b0(),_0x5564b1(_0x51aac3['target']),_0x590af6[_0xa667b5(0x247)](_0x51aac3[_0xa667b5(0x1ff)]));});},{'rootMargin':_0x439d8a(0x26c)});}function _0x5d51dc(_0x14d2fa){var _0x590b8=_0x1f7048,_0x197cd1=![];function _0x41c2af(){var _0x3328e2=_0x1c1f;if(_0x197cd1)return;_0x197cd1=!![],setTimeout(_0x14d2fa,_0x1ffd39['settleMin']+Math['random']()*(_0x1ffd39[_0x3328e2(0x21a)]-_0x1ffd39[_0x3328e2(0x227)]));}function _0x2a44a2(){var _0x3dd890=0x0;(function _0x532011(){var _0x56d0cb=_0x1c1f;if(!document[_0x56d0cb(0x22c)][_0x56d0cb(0x201)]['contains'](_0x56d0cb(0x1c6))||++_0x3dd890>0x14)_0x41c2af();else setTimeout(_0x532011,0x64);}());}function _0x4066f8(){var _0x1a89f8=_0x1c1f,_0x4b9769=document[_0x1a89f8(0x273)]&&document[_0x1a89f8(0x273)][_0x1a89f8(0x213)]?document[_0x1a89f8(0x273)][_0x1a89f8(0x213)]:Promise[_0x1a89f8(0x1df)]();Promise[_0x1a89f8(0x1e0)]([_0x4b9769,new Promise(function(_0xe1b313){setTimeout(_0xe1b313,0x5dc);})])[_0x1a89f8(0x25f)](_0x2a44a2,_0x2a44a2);}if(document[_0x590b8(0x1fd)]===_0x590b8(0x1da))_0x4066f8();else window[_0x590b8(0x21e)](_0x590b8(0x265),_0x4066f8);setTimeout(_0x41c2af,0x1b58);}var _0xb2b6b9=0x0;function _0x4e084c(){clearTimeout(_0xb2b6b9),_0xb2b6b9=setTimeout(function(){_0x135cfa(),_0x4832bc(),_0xff76b6(),_0x2157ea(),_0x51056a(0x320);},0x96);}function _0x51a691(){_0x3009a2(),_0x3e1566(),_0xcf1266(),_0x5d51dc(function(){var _0x56f627=_0x1c1f;_0x5159a3['ready']=!![],_0x1ce8b0();if(!_0x3cac3a())_0x64112();_0x135cfa(),_0xd884d9(),_0x4832bc(),_0x2157ea(),_0x5159a3['slots'][_0x56f627(0x1d4)](_0x3cb2c0),_0x1fe79c();try{new MutationObserver(_0x4e084c)[_0x56f627(0x249)](document[_0x56f627(0x228)],{'childList':!![],'subtree':!![]});}catch(_0x175ee6){}var _0x3609d7=0x0;window[_0x56f627(0x21e)](_0x56f627(0x224),function(){clearTimeout(_0x3609d7),_0x3609d7=setTimeout(_0x2157ea,0xc8);});if('ResizeObserver'in window){var _0x1add07=_0x29ef70();if(_0x1add07)new ResizeObserver(function(){clearTimeout(_0x3609d7),_0x3609d7=setTimeout(_0x2157ea,0xc8);})[_0x56f627(0x249)](_0x1add07);}[0x320,0x9c4][_0x56f627(0x1d4)](function(_0x3d4092){setTimeout(_0x2157ea,_0x3d4092);}),[0x5dc,0xfa0][_0x56f627(0x1d4)](function(_0x596444){_0x51056a(_0x596444);}),window[_0x56f627(0x21e)](_0x56f627(0x224),function(){_0x51056a(0x190);}),_0xcae37(_0x56f627(0x213));});}window[_0x1f7048(0x1c1)]={'dump':function(){var _0x113c2a=_0x1f7048;return _0x5159a3[_0x113c2a(0x25b)]['map'](function(_0x8463d){var _0x2306ae=_0x113c2a;return{'type':_0x8463d[_0x2306ae(0x24c)],'id':_0x8463d['id'],'filled':_0x8463d[_0x2306ae(0x209)],'rendered':_0x8463d[_0x2306ae(0x254)],'empty':_0x8463d[_0x2306ae(0x1c4)],'visible':_0x8463d[_0x2306ae(0x1a9)],'count':_0x8463d[_0x2306ae(0x24a)],'acc':Math[_0x2306ae(0x20e)](_0x8463d['acc']/0x3e8)+'s','size':_0x8463d['size'],'rail':_0x8463d[_0x2306ae(0x286)]};});},'refresh':function(_0x4131a0){var _0x6dd48a=_0x1f7048;_0x5159a3[_0x6dd48a(0x25b)][_0x6dd48a(0x1d4)](function(_0x1161f6){var _0x46c0e5=_0x6dd48a;if(_0x1161f6[_0x46c0e5(0x1c9)]&&(!_0x4131a0||_0x1161f6[_0x46c0e5(0x24c)]===_0x4131a0))_0x514373(_0x1161f6);});}};try{_0x51a691();}catch(_0x3a2bb2){_0xcae37(_0x1f7048(0x272),_0x3a2bb2&&_0x3a2bb2[_0x1f7048(0x1f9)]);}}()));function _0x1c1f(_0x48223,_0xe59598){_0x48223=_0x48223-0x1a7;var _0xf048c1=_0xf048();var _0x1c1fbd=_0xf048c1[_0x48223];return _0x1c1fbd;}function _0xf048(){var _0xa2e09f=['.lv-fa-pc','.lvs-gptslot','block','.lv-ad-inner{margin:0\x20auto;display:flex;justify-content:center;align-items:center;max-width:100%}','px)','1209018jJVOYv','data-ad-slot','filled','className','performance','script[src*=\x22adsbygoogle.js\x22]','backgroundColor','round','sizeMapping','bottom','getAttribute','loaview_side2','ready','parentNode','2043VXlrUz','matches','anchorRailLeft','build','indexOf','settleMax','adsense','querySelectorAll','createElement','addEventListener','__lv','client','interval','parentElement','parent','resize','flushT','slotRenderEnded','settleMin','body','/23371069561/','__LV_ADS','hasFocus','documentElement','script[src*=\x22gpt.js\x22]','__done','defineSlot','data-lv-has','innerHTML','407ZrqYgQ','failed','data-adsbygoogle-status','nextSibling','marginTop','100uxEFZm','setAttribute','dead','3822424969','nodeValue','nodeType','char-top','.page','intersectionRatio','data-lv-ad','cfg','search','[data-lv-has]','.content-grid','flush','splice','unobserve','EMPTY','observe','count','isIntersecting','type','getElementById','106107DlQVLE','lv-ad-inner','.gnb-shell','fillT','sizes','div','rendered','none','DOCUMENT_POSITION_PRECEDING','queue','data-full-width-responsive','5433SbVWKm','getItem','slots','appendChild','isConnected','size','then','px){.lv-fa-pc{display:none}.lv-fa-mo{display:flex}.lv-footer-ads{margin-top:20px;padding:0\x208px}}','refreshSec','position','script','left','load','opacity','reqAt','tagName','join','.lv-footer-ads{max-width:1160px;margin:28px\x20auto\x200;padding:0\x2020px;box-sizing:border-box;clear:both}','googletag','600px\x200px','minWidth','hidden','gptReady','querySelector','offsetWidth','boot\x20실패','fonts','loaview-center-ad','typeCap','slotRequested','footer\x20push\x20실패','map','https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=','cmd','https://securepubads.g.doubleclick.net/tag/js/gpt.js','static-footer','data-ad-client','contains','min','typeUsed','acc','lv-footer-ads','visibility','mapping','fixed','railSize','__lvs','style','.home-main-area','visible','pageYOffset','.lv-fa-mo{display:none;min-height:50px;justify-content:center;align-items:center}','toUpperCase','display','pubads','closest','500px\x200px','rail','2696xiBJrt','disableInitialLoad','true','filter','inner','railMinH','enableServices','visibilityState','compareDocumentPosition','IntersectionObserver','setTargeting','apply','.app','anchor-side-rail\x20anchor-side-rail-','push','LVAds','right','addSize','empty','loaview-ad-debug','lv-pending-chrome','head','length','gpt','concat','footerSlot','matchMedia','lv-ad-','main','loaview_top1107_refresh','slot','refresh','width','near','forEach','getSlotElementId','lvFooterAds','1075270IciXHb','footer\x20adsense','net','complete','firstChild','.lv-fa-pc{display:block;min-height:100px;text-align:center}','footerGap','lv-ads-css','resolve','race','clientWidth','defineSizeMapping','innerHeight','insertBefore','top','backgroundImage','mobileMax','hasAttribute','getBoundingClientRect','lvs-topad-page','ca-pub-6403244403995841','test','last','mobileOnly','#tourney-ad-wrapper,\x20.simple-top-ad-wrap,\x20.ad-slot-responsive,\x20.lv-top-slot','max','1140QNHvKW','@media(max-width:','minHeight','moveTries','textContent','282860SqneMu','[data-lv-ad]','now','message','transparent','slice','4985iSgrfo','readyState','removed','target','adsbygoogle','classList'];_0xf048=function(){return _0xa2e09f;};return _0xf048();}
+/*!
+ * ads.js — 로아뷰 광고 통합 관리 (GAM + AdSense)
+ *
+ * 규칙
+ *  - 페이지 로드·폰트·헤더가 끝난 뒤 0.1~0.3초 후 첫 요청 (한 번에 묶어서)
+ *  - GAM 슬롯은 "보이는 시간"만 누적해서 새로고침 (탭 숨김 / 창 포커스 없음 / 50% 미만 노출이면 정지, 돌아오면 이어서)
+ *  - 좌우 레일: 35초 / 상단 수평: 40초 / 캐릭터 상단 대형: 40초 / 모바일 하단: 40초
+ *  - 레일은 본문 옆 여백에 맞는 크기(300/160/120)만 요청, 안 들어가면 요청 자체를 안 함
+ *  - 푸터 위 대형 수평(AdSense 반응형)은 푸터 근처에 왔을 때만 1회 로드, 새로고침 없음
+ *  - HTML에는 <div data-lv-ad="top"> 처럼 자리만 선언 (페이지가 다시 그려져도 자동 인식)
+ *
+ * 디버그: 주소 뒤에 ?addebug=1 (콘솔 로그) / ?ads=off (광고 끄기) / 콘솔에서 LVAds.dump()
+ */
+(function () {
+  'use strict';
+  if (window.__LV_ADS) return;
+  window.__LV_ADS = true;
+  if (/[?&]ads=off\b/.test(location.search)) return;
+
+  /* ===================== 설정 (여기만 수정) ===================== */
+  var CFG = {
+    net: '/23371069561/',                       // GAM 네트워크
+    client: 'ca-pub-6403244403995841',          // AdSense 퍼블리셔
+    footerSlot: '3822424969',                   // 푸터 위 대형 수평 (로아뷰_가로배너_공통)
+    footerGap: 40,                              // 푸터 광고 위 본문과의 간격(px). 페이지마다 다른 아래쪽 여백을 이 값으로 통일 (-1 이면 끔)
+    cap: 12,                                    // 슬롯 1개당 페이지 최대 요청 수 (첫 요청 포함)
+    typeCap: 36,                                // 같은 종류 슬롯이 다시 그려져도 페이지 전체 최대 요청 수
+    settleMin: 100, settleMax: 300,             // 로딩 완료 후 첫 요청까지 대기(ms)
+    mobileMax: 760,                             // 이 폭 이하는 모바일
+    railMinH: 640,                              // 레일은 화면 높이가 이 이상일 때만
+    slots: {
+      // 상단 수평 (모바일 포함)
+      'top': {
+        path: 'loaview_top1107_refresh', refreshSec: 40, pos: 'top',
+        sizes: [[970, 90], [728, 90], [320, 100], [320, 50]],
+        mapping: [[1010, [[970, 90], [728, 90]]], [760, [[728, 90]]], [0, [[320, 100], [320, 50]]]]
+      },
+      // 캐릭터 조회·직각 티어 상단 대형
+      'char-top': {
+        path: 'loaview_top_refresh', refreshSec: 40, pos: 'char-top',
+        sizes: [[970, 250], [970, 90], [728, 90], [320, 100], [320, 50]],
+        mapping: [[1010, [[970, 250], [970, 90], [728, 90]]], [760, [[728, 90]]], [0, [[320, 100], [320, 50]]]]
+      },
+      // 모바일 하단 (푸터 위, 가까이 오면 요청)
+      'bottom': {
+        path: 'loaview_top1107_refresh', refreshSec: 40, pos: 'bottom', lazy: true, mobileOnly: true,
+        sizes: [[320, 100], [320, 50]],
+        mapping: [[0, [[320, 100], [320, 50]]]]
+      },
+      // 좌우 레일 (크기는 본문 옆 여백으로 결정)
+      'left':  { path: 'loaview_side_left', refreshSec: 35, pos: 'left',  rail: 'left',  sizes: [[300, 600], [160, 600], [120, 600]] },
+      'right': { path: 'loaview_side2',     refreshSec: 35, pos: 'right', rail: 'right', sizes: [[300, 600], [160, 600], [120, 600]] }
+    }
+  };
+  /* ============================================================== */
+
+  var DEBUG = /[?&]addebug=1\b/.test(location.search) || lsGet('loaview-ad-debug') === '1';
+  var S = { ready: false, gptReady: false, slots: [], seq: 0, queue: [], flushT: 0, typeUsed: {}, adsense: false, last: 0 };
+  var visIO = null, lazyIO = null, footerIO = null;
+
+  function lsGet(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
+  function log() { if (DEBUG) try { console.info.apply(console, ['[lvads]'].concat([].slice.call(arguments))); } catch (e) {} }
+  function isMobile() { return window.matchMedia('(max-width:' + CFG.mobileMax + 'px)').matches; }
+  function now() { return (window.performance && performance.now) ? performance.now() : Date.now(); }
+
+  function loadScript(src, attrs) {
+    var s = document.createElement('script');
+    s.async = true; s.src = src;
+    for (var k in (attrs || {})) s.setAttribute(k, attrs[k]);
+    (document.head || document.documentElement).appendChild(s);
+    return s;
+  }
+
+  /* ---------------- CSS ---------------- */
+  function injectCss() {
+    if (document.getElementById('lv-ads-css')) return;
+    var st = document.createElement('style');
+    st.id = 'lv-ads-css';
+    st.textContent =
+      '.lv-ad-inner{margin:0 auto;display:flex;justify-content:center;align-items:center;max-width:100%}' +
+      '.lv-footer-ads{max-width:1160px;margin:28px auto 0;padding:0 20px;box-sizing:border-box;clear:both}' +
+      '.lv-fa-pc{display:block;min-height:100px;text-align:center}' +
+      '.lv-fa-mo{display:none;min-height:50px;justify-content:center;align-items:center}' +
+      '@media(max-width:' + CFG.mobileMax + 'px){.lv-fa-pc{display:none}.lv-fa-mo{display:flex}.lv-footer-ads{margin-top:20px;padding:0 8px}}';
+    document.head.appendChild(st);
+  }
+
+  /* ---------------- GPT ---------------- */
+  function initGpt() {
+    window.googletag = window.googletag || { cmd: [] };
+    if (!document.querySelector('script[src*="gpt.js"]')) {
+      loadScript('https://securepubads.g.doubleclick.net/tag/js/gpt.js');
+    }
+    googletag.cmd.push(function () {
+      var pa = googletag.pubads();
+      pa.disableInitialLoad();                    // 요청 시점은 전부 이 파일이 결정
+      pa.addEventListener('slotRenderEnded', onRender);
+      pa.addEventListener('slotRequested', function (e) { log('requested', e.slot.getSlotElementId()); });
+      googletag.enableServices();
+      S.gptReady = true;
+      S.slots.forEach(tryFill);
+    });
+  }
+
+  function buildMapping(arr) {
+    var m = googletag.sizeMapping();
+    arr.forEach(function (x) { m.addSize([x[0], 0], x[1]); });
+    return m.build();
+  }
+  function railMapping(w) { return googletag.sizeMapping().addSize([0, 0], [[w, 600]]).build(); }
+
+  function findByGpt(g) {
+    for (var i = 0; i < S.slots.length; i++) if (S.slots[i].gpt === g) return S.slots[i];
+    return null;
+  }
+
+  function onRender(e) {
+    var s = findByGpt(e.slot);
+    if (!s) return;
+    s.rendered = true; s.acc = 0; s.empty = !!e.isEmpty; s.size = e.size;
+    log('rendered', s.type, s.empty ? 'EMPTY' : e.size);
+  }
+
+  function createGpt(s) {
+    var c = s.cfg;
+    googletag.cmd.push(function () {
+      if (s.dead) return;
+      var g = null;
+      try { g = googletag.defineSlot(CFG.net + c.path, c.sizes, s.id); } catch (e) {}
+      if (!g) { s.failed = true; log('defineSlot 실패', s.type); return; }
+      g.addService(googletag.pubads());
+      g.setTargeting('pos', c.pos || s.type);
+      if (c.rail) g.defineSizeMapping(railMapping(s.railSize.w));
+      else if (c.mapping) g.defineSizeMapping(buildMapping(c.mapping));
+      s.gpt = g;
+      googletag.display(s.id);                    // 등록만 (initialLoad 비활성)
+      queueRequest(s);
+    });
+  }
+
+  function canRequest(s) {
+    return s.count < CFG.cap && (S.typeUsed[s.type] || 0) < CFG.typeCap;
+  }
+
+  function queueRequest(s) {
+    if (!canRequest(s)) return;
+    if (S.queue.indexOf(s) < 0) S.queue.push(s);
+    if (S.flushT) return;
+    S.flushT = setTimeout(flush, 30);             // 같은 순간에 모인 슬롯은 한 번에 요청
+  }
+
+  function flush() {
+    S.flushT = 0;
+    var list = S.queue.splice(0).filter(function (s) { return s.gpt && !s.dead; });
+    if (!list.length) return;
+    var t = now();
+    list.forEach(function (s) {
+      s.count++; S.typeUsed[s.type] = (S.typeUsed[s.type] || 0) + 1;
+      s.reqAt = t; s.rendered = false; s.acc = 0;
+    });
+    googletag.cmd.push(function () {
+      googletag.pubads().refresh(list.map(function (s) { return s.gpt; }));
+    });
+    log('flush', list.map(function (s) { return s.type + '#' + s.count; }).join(','));
+  }
+
+  /* ---------------- 슬롯 등록 ---------------- */
+  function register(el, type) {
+    if (el.__lv) return;
+    var c = CFG.slots[type];
+    if (!c) return;
+    while (el.firstChild) el.removeChild(el.firstChild);   // 구버전 광고 div 잔재 제거
+    var s = {
+      type: type, cfg: c, el: el, id: 'lv-ad-' + (++S.seq), inner: null, gpt: null,
+      filled: false, dead: false, rendered: false, visible: false, near: !c.lazy,
+      acc: 0, count: 0, interval: (c.refreshSec || 0) * 1000, reqAt: 0,
+      parent: el.parentNode, moveTries: 0, railSize: null, size: null, empty: false
+    };
+    el.__lv = s;
+    var inner = document.createElement('div');
+    inner.id = s.id; inner.className = 'lv-ad-inner';
+    el.appendChild(inner);
+    s.inner = inner;
+    inner.__lvs = s; el.__lvs = s;
+    S.slots.push(s);
+    if (visIO) visIO.observe(inner); else s.visible = true;
+    if (c.lazy) { if (lazyIO) lazyIO.observe(el); else s.near = true; }
+    scheduleFill(s);
+    return s;
+  }
+
+  function scheduleFill(s) {
+    if (s.filled || s.dead || !S.ready) return;
+    clearTimeout(s.fillT);
+    s.fillT = setTimeout(function () { tryFill(s); }, 150);
+  }
+
+  function tryFill(s) {
+    if (s.filled || s.dead || !S.ready || !S.gptReady) return;
+    if (!s.el.isConnected) return;
+    if (s.cfg.lazy && !s.near) return;
+    if (s.cfg.mobileOnly && !isMobile()) return;
+    if (s.parent !== s.el.parentNode && s.moveTries < 5) {      // 자리가 옮겨지는 중이면 잠깐 더 기다림
+      s.parent = s.el.parentNode; s.moveTries++;
+      return scheduleFill(s);
+    }
+    if (s.cfg.rail) {
+      var sz = railSize(s);
+      if (!sz) return;                                           // 들어갈 자리가 없으면 요청하지 않음
+      s.railSize = sz;
+    }
+    if (!canRequest(s)) return;
+    s.filled = true;
+    createGpt(s);
+  }
+
+  function scan() {
+    document.querySelectorAll('[data-lv-ad]').forEach(function (el) {
+      if (el.__lv) return;
+      register(el, el.getAttribute('data-lv-ad'));
+    });
+  }
+
+  function sweep() {
+    S.slots = S.slots.filter(function (s) {
+      if (s.el.isConnected) return true;
+      s.dead = true;
+      try { if (visIO) visIO.unobserve(s.inner); if (lazyIO) lazyIO.unobserve(s.el); } catch (e) {}
+      if (s.gpt) googletag.cmd.push(function () { try { googletag.destroySlots([s.gpt]); } catch (e) {} });
+      log('removed', s.type);
+      return false;
+    });
+  }
+
+  /* 선언이 빠진 상단 광고 자리에 자동으로 container 추가 (common.js가 만든 래퍼 대응) */
+  function ensureTopContainers() {
+    if (document.body.classList.contains('lvs-topad-page')) return;
+    document.querySelectorAll('#tourney-ad-wrapper, .simple-top-ad-wrap, .ad-slot-responsive, .lv-top-slot').forEach(function (w) {
+      if (w.closest('.lvs-gptslot')) return;     // 캐릭터 전용 자리만 제외 (.lvs-top 은 일반 페이지의 헤더 묶음이라 제외하면 안 됨)
+      if (w.hasAttribute('data-lv-has')) return;
+      var up = w.parentElement && w.parentElement.closest('[data-lv-has]');
+      if (up) return;
+      if (w.querySelector('[data-lv-ad]')) { w.setAttribute('data-lv-has', '1'); return; }
+      var d = document.createElement('div');
+      d.className = 'loaview-center-ad';
+      d.setAttribute('data-lv-ad', 'top');
+      w.appendChild(d);
+      w.setAttribute('data-lv-has', '1');
+    });
+  }
+
+  /* ---------------- 좌우 레일 ---------------- */
+  var EDGE = 8, MIN_GAP = 16, MAX_GAP = 150;
+  function contentRef() {
+    var c = ['.app', '.page', '.home-main-area', '.gnb-shell', '.content-grid', 'main']
+      .map(function (q) { return document.querySelector(q); }).filter(Boolean);
+    var vw = document.documentElement.clientWidth;
+    for (var i = 0; i < c.length; i++) {
+      var w = c[i].getBoundingClientRect().width;
+      if (w > 200 && w < vw - 80) return c[i];
+    }
+    return document.querySelector('.gnb-shell') || document.querySelector('.page') || document.querySelector('.app');
+  }
+  function pickRail(margin) {
+    if (margin >= 300 + MIN_GAP) return { w: 300, h: 600 };
+    if (margin >= 160 + 10) return { w: 160, h: 600 };
+    if (margin >= 120 + MIN_GAP) return { w: 120, h: 600 };
+    return null;
+  }
+  function railGeom(s) {
+    if (isMobile() || window.innerHeight < CFG.railMinH) return null;
+    var ref = contentRef(); if (!ref) return null;
+    var r = ref.getBoundingClientRect();
+    var vw = document.documentElement.clientWidth;
+    var margin = s.cfg.rail === 'left' ? r.left - EDGE : vw - r.right - EDGE;
+    var sz = pickRail(margin);
+    if (!sz) return null;
+    var gap = Math.max(MIN_GAP, Math.min(MAX_GAP, margin - sz.w));
+    sz.left = s.cfg.rail === 'left' ? r.left - gap - sz.w : r.right + gap;
+    return sz;
+  }
+  function railSize(s) { var g = railGeom(s); return g ? { w: g.w, h: g.h } : null; }
+
+  function ensureRails() {
+    ['left', 'right'].forEach(function (side) {
+      var id = side === 'left' ? 'anchorRailLeft' : 'anchorRailRight';
+      if (document.getElementById(id)) return;
+      var el = document.createElement('div');
+      el.id = id;
+      el.className = 'anchor-side-rail anchor-side-rail-' + side;
+      el.style.display = 'none'; el.style.opacity = '0';
+      el.setAttribute('data-lv-ad', side);
+      document.body.appendChild(el);
+    });
+  }
+
+  function layoutRails() {
+    S.slots.forEach(function (s) {
+      if (!s.cfg.rail || s.dead) return;
+      var g = railGeom(s);
+      if (!g) { s.el.style.display = 'none'; s.el.style.opacity = '0'; s.visible = false; return; }
+      s.el.style.width = g.w + 'px';
+      s.el.style.left = g.left + 'px';
+      s.inner.style.minWidth = g.w + 'px';
+      s.inner.style.minHeight = g.h + 'px';
+      s.el.style.display = 'block';
+      s.el.style.opacity = '1';
+      if (!s.filled) { scheduleFill(s); return; }
+      if (s.gpt && (!s.railSize || s.railSize.w !== g.w)) {      // 더 작은(또는 큰) 광고로 교체
+        s.railSize = { w: g.w, h: g.h };
+        googletag.cmd.push(function () { try { s.gpt.defineSizeMapping(railMapping(g.w)); } catch (e) {} });
+        if (S.ready && now() - s.reqAt > 8000) queueRequest(s);
+      }
+    });
+  }
+
+  /* ---------------- 새로고침 엔진 (보이는 시간만 누적) ---------------- */
+  function pageActive() {
+    if (document.visibilityState !== 'visible') return false;
+    try { if (!document.hasFocus()) return false; } catch (e) {}
+    return true;
+  }
+  function startTicker() {
+    S.last = now();
+    setInterval(function () {
+      var t = now(), dt = Math.min(t - S.last, 1000);
+      S.last = t;
+      var active = pageActive();
+      S.slots.forEach(function (s) {
+        if (!s.gpt || s.dead || !s.interval) return;
+        if (!s.rendered) {                                        // 응답이 너무 안 오면 15초 뒤 재개
+          if (s.reqAt && t - s.reqAt > 15000) s.rendered = true;
+          return;
+        }
+        if (!active || !s.visible) return;                        // 정지 (누적값은 유지)
+        if (!canRequest(s)) return;
+        s.acc += dt;
+        if (s.acc >= s.interval) { s.acc = 0; queueRequest(s); }
+      });
+    }, 500);
+  }
+
+  /* ---------------- 푸터 위 대형 수평 (AdSense, 새로고침 없음) ---------------- */
+  function loadAdsenseLib() {
+    if (S.adsense) return;
+    S.adsense = true;
+    if (document.querySelector('script[src*="adsbygoogle.js"]')) return;
+    loadScript('https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=' + CFG.client, { crossorigin: 'anonymous' });
+  }
+
+
+  /* ---------------- 푸터 광고 위 간격 통일 ---------------- */
+  // 페이지마다 본문 아래에 남아 있는 여백(옛 하단 고정 광고용 여백 등)이 달라서,
+  // "마지막으로 보이는 내용"의 아래 끝에서 광고까지의 거리가 footerGap 보다 크면 그만큼만 줄임 (늘리지는 않음)
+  var LEAF_TAGS = { IMG: 1, SVG: 1, CANVAS: 1, INPUT: 1, BUTTON: 1, SELECT: 1, TEXTAREA: 1, VIDEO: 1, IFRAME: 1 };
+  function isLeafContent(el) {                                  // 글자·이미지·입력창처럼 "실제로 보이는 내용"
+    if (LEAF_TAGS[String(el.tagName).toUpperCase()]) return true;
+    for (var n = el.firstChild; n; n = n.nextSibling) if (n.nodeType === 3 && /\S/.test(n.nodeValue)) return true;
+    return false;
+  }
+  function isBoxLike(cs) {                                      // 배경·테두리가 있는 상자
+    if (parseFloat(cs.borderBottomWidth) > 0 && cs.borderBottomStyle !== 'none') return true;
+    var bg = cs.backgroundColor;
+    if (bg && bg !== 'transparent' && !/,\s*0\)$/.test(bg)) return true;
+    return !!(cs.backgroundImage && cs.backgroundImage !== 'none');
+  }
+  function trimFooterGap() {
+    if (CFG.footerGap < 0) return;
+    var box = document.getElementById('lvFooterAds');
+    if (!box || !box.isConnected) return;
+    box.style.marginTop = '';                                   // 이전 보정 제거 후 다시 측정
+    var base = box.getBoundingClientRect().top + window.pageYOffset;
+    var leaves = [], boxes = [], all = document.body.querySelectorAll('*'), skip = null;
+    var vw = document.documentElement.scrollWidth;
+    for (var i = 0; i < all.length; i++) {
+      var el = all[i];
+      if (skip && skip.contains(el)) continue;                  // 화면에 고정된 요소(숨은 메뉴 서랍, 배너 등)의 안쪽은 전부 제외
+      if (el === box || box.contains(el) || el.contains(box)) continue;
+      if (!(box.compareDocumentPosition(el) & Node.DOCUMENT_POSITION_PRECEDING)) continue;
+      var r = el.getBoundingClientRect();
+      if (r.height <= 0 || r.width <= 0) continue;
+      if (r.right <= 0 || r.left >= vw) continue;               // 화면 옆으로 밀려나 숨겨진 요소
+      var cs = getComputedStyle(el);
+      if (cs.position === 'fixed' || cs.visibility === 'hidden' || cs.opacity === '0') { if (cs.position === 'fixed') skip = el; continue; }
+      var b = r.bottom + window.pageYOffset;
+      if (isLeafContent(el)) leaves.push({ el: el, b: b });
+      else if (isBoxLike(cs)) boxes.push({ el: el, b: b });
+    }
+    var bottom = 0;
+    leaves.forEach(function (l) { if (l.b > bottom) bottom = l.b; });
+    // 상자는 "안의 내용에 딱 붙어 있을 때"만 내용으로 인정 (내용 아래로 한참 늘어난 빈 배경 래퍼는 무시)
+    boxes.forEach(function (bx) {
+      var inner = 0;
+      leaves.forEach(function (l) { if (l.b > inner && bx.el.contains(l.el)) inner = l.b; });
+      if (!inner || bx.b - inner <= 48) { if (bx.b > bottom) bottom = bx.b; }
+    });
+    if (!bottom) return;
+    var gap = base - bottom, excess = gap - CFG.footerGap;
+    if (excess > 4) {
+      var cur = parseFloat(getComputedStyle(box).marginTop) || 0;
+      box.style.marginTop = (cur - excess) + 'px';
+      log('footer gap', Math.round(gap) + 'px →', CFG.footerGap + 'px');
+    }
+  }
+  var gapT = 0, gapLast = 0;
+  function scheduleGapTrim(delay) {
+    clearTimeout(gapT);
+    gapT = setTimeout(function () {
+      var n = Date.now();
+      if (n - gapLast < 2500) return scheduleGapTrim(2500 - (n - gapLast));
+      gapLast = n; trimFooterGap();
+    }, delay || 600);
+  }
+
+  function ensureFooter() {
+    if (document.getElementById('lvFooterAds')) return;
+    var anchor = document.getElementById('static-footer') || document.getElementById('lv-footer');
+    var box = document.createElement('div');
+    box.id = 'lvFooterAds';
+    box.className = 'lv-footer-ads';
+    box.innerHTML = '<div class="lv-fa-pc" data-lv-footer="1"></div><div class="lv-fa-mo" data-lv-ad="bottom"></div>';
+    if (anchor && anchor.parentNode) anchor.parentNode.insertBefore(box, anchor);
+    else (document.querySelector('.app') || document.body).appendChild(box);
+    var pc = box.querySelector('.lv-fa-pc');
+    if (footerIO) footerIO.observe(pc); else fillFooter(pc);
+    scheduleGapTrim(500);
+  }
+
+  function fillFooter(pc) {
+    if (pc.__done || isMobile()) return;
+    pc.__done = true;
+    var tries = 0;
+    var ins = document.createElement('ins');
+    ins.className = 'adsbygoogle';
+    ins.style.display = 'block';
+    ins.setAttribute('data-ad-client', CFG.client);
+    ins.setAttribute('data-ad-slot', CFG.footerSlot);
+    ins.setAttribute('data-ad-format', 'auto');
+    ins.setAttribute('data-full-width-responsive', 'true');
+    pc.appendChild(ins);
+    (function push() {
+      if (ins.getAttribute('data-adsbygoogle-status')) return;
+      if (ins.offsetWidth <= 0 && ++tries < 8) return setTimeout(push, 400);
+      try { (window.adsbygoogle = window.adsbygoogle || []).push({}); log('footer adsense'); }
+      catch (e) { log('footer push 실패', e && e.message); }
+    })();
+  }
+
+  /* ---------------- 시작 ---------------- */
+  function setupObservers() {
+    if (!('IntersectionObserver' in window)) return;
+    visIO = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        var s = en.target.__lvs;
+        if (s) s.visible = en.isIntersecting && en.intersectionRatio >= 0.5;
+      });
+    }, { threshold: [0, 0.5, 1] });
+    lazyIO = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        var s = en.target.__lvs;
+        if (s && en.isIntersecting) { s.near = true; scheduleFill(s); }
+      });
+    }, { rootMargin: '500px 0px' });
+    footerIO = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting && !isMobile()) { loadAdsenseLib(); fillFooter(en.target); footerIO.unobserve(en.target); }
+      });
+    }, { rootMargin: '600px 0px' });
+  }
+
+  function waitLayout(cb) {
+    var fired = false;
+    function fire() {
+      if (fired) return; fired = true;
+      setTimeout(cb, CFG.settleMin + Math.random() * (CFG.settleMax - CFG.settleMin));
+    }
+    function chrome() {
+      var n = 0;
+      (function chk() {
+        if (!document.documentElement.classList.contains('lv-pending-chrome') || ++n > 20) fire();
+        else setTimeout(chk, 100);
+      })();
+    }
+    function afterLoad() {
+      var fonts = (document.fonts && document.fonts.ready) ? document.fonts.ready : Promise.resolve();
+      Promise.race([fonts, new Promise(function (r) { setTimeout(r, 1500); })]).then(chrome, chrome);
+    }
+    if (document.readyState === 'complete') afterLoad();
+    else window.addEventListener('load', afterLoad);
+    setTimeout(fire, 7000);                                       // 안전장치
+  }
+
+  var moT = 0;
+  function onMutation() {
+    clearTimeout(moT);
+    moT = setTimeout(function () {
+      ensureTopContainers(); scan(); sweep(); layoutRails();
+      scheduleGapTrim(800);
+    }, 150);
+  }
+
+  function boot() {
+    injectCss();
+    setupObservers();
+    initGpt();                                                    // GPT 스크립트는 미리 받아 둠
+    waitLayout(function () {
+      S.ready = true;
+      loadAdsenseLib();                                           // 자동 광고(전면 등) 설정 유지를 위해 기존처럼 전 페이지 로드
+      if (!isMobile()) ensureRails();
+      ensureTopContainers();
+      ensureFooter();
+      scan();
+      layoutRails();
+      S.slots.forEach(tryFill);
+      startTicker();
+      try { new MutationObserver(onMutation).observe(document.body, { childList: true, subtree: true }); } catch (e) {}
+      var rT = 0;
+      window.addEventListener('resize', function () { clearTimeout(rT); rT = setTimeout(layoutRails, 200); });
+      if ('ResizeObserver' in window) {
+        var ref = contentRef();
+        if (ref) new ResizeObserver(function () { clearTimeout(rT); rT = setTimeout(layoutRails, 200); }).observe(ref);
+      }
+      [800, 2500].forEach(function (ms) { setTimeout(layoutRails, ms); });
+      [1500, 4000].forEach(function (ms) { scheduleGapTrim(ms); });
+      window.addEventListener('resize', function () { scheduleGapTrim(400); });   // 폰트·이미지가 늦게 바뀌는 경우
+      log('ready');
+    });
+  }
+
+  window.LVAds = {
+    dump: function () {
+      return S.slots.map(function (s) {
+        return { type: s.type, id: s.id, filled: s.filled, rendered: s.rendered, empty: s.empty, visible: s.visible,
+          count: s.count, acc: Math.round(s.acc / 1000) + 's', size: s.size, rail: s.railSize };
+      });
+    },
+    refresh: function (type) {
+      S.slots.forEach(function (s) { if (s.gpt && (!type || s.type === type)) queueRequest(s); });
+    }
+  };
+
+  try { boot(); } catch (e) { log('boot 실패', e && e.message); }
+})();

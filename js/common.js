@@ -1,1 +1,1914 @@
-function _0x41ff(){const _0x361cf3=['disconnect','참여완료','/rest/v1/sessions','loaviewDisplayCenterTopAd','\x20등급\x20유지중</div>\x0a\x20\x20\x20\x20\x20\x20\x20\x20','img/hero-bg-','lvs-ready','lvr-nm','getItem','lvs-hero-char','grade','스콜라키아','0\x200\x200\x201px\x20rgba(160,130,255,.10)\x20inset,\x200\x200\x2018px\x20rgba(140,110,255,.14)','forEach','/class/','0\x200\x200\x201px\x20rgba(81,207,102,.08)\x20inset,\x200\x200\x2018px\x20rgba(81,207,102,.10)','</span><span\x20class=\x22lvm-stat-v\x22>','class/synergy','gr-b','lvsBannerTick','<span\x20class=\x22lvs-kbd\x22>Ctrl\x20K</span><button\x20type=\x22submit\x22>조회</button></form>','rgba(134,142,150,.30)','borderColor','tourney-top-ad-wrap','info','append','contact','submit','background','backgroundPosition','\x22>시너지표</a>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<a\x20href=\x22','tournament-start-page','insertAdjacentElement','/rest/v1/rpc/get_grade_distribution','lvs-recent-host','\x22\x20class=\x22qm-item\x22><div\x20class=\x22qm-icon\x22>🧛</div><div\x20class=\x22qm-label\x22>정밀\x20계산</div></a>\x0a\x20\x20\x20\x20\x20\x20\x20\x20<a\x20href=\x22','src','parse','prototype','\x22>아크패시브</a>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20</div>\x0a\x20\x20\x20\x20\x20\x20\x20\x20</div>\x0a\x20\x20\x20\x20\x20\x20\x20\x20<div\x20class=\x22gnb-drawer-group\x22>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<div\x20class=\x22gnb-drawer-group-title\x22>편의\x20도구</div>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<div\x20class=\x22gnb-drawer-links-grid\x22>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<a\x20href=\x22','goatcounter','/dps/','1379838wrPQOq','/rank','<div\x20class=\x22lvm-stat\x22><span\x20class=\x22lvm-stat-l\x22>','yinyangshi','observe','guide','\x22>벨가르딘</a>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<a\x20href=\x22','대세를\x20아주\x20잘\x20짚은\x20선택','ads.js','평균\x20이상\x20정도의\x20무난한\x20선택','cssText','/rank/tier','</div>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<div\x20class=\x22stamp-desc\x22>','section.hero,\x20section.lv-hero,\x20.lv-hero','<div\x20class=\x22lvm-chips\x22>','/tools/auction','0\x200\x200\x201px\x20rgba(255,215,0,.10)\x20inset,\x200\x200\x2018px\x20rgba(255,215,0,.10)','toFixed','onload','remove','\x22\x20class=\x22gnb-dropdown-link\x20','script[data-goatcounter],\x20script[src*=\x22gc.zgo.at/count\x22]','rank/tier','tourOpStatus','backgroundRepeat','setProperty','최근\x20검색을\x20모두\x20삭제할까요?\x0a(즐겨찾기는\x20유지됩니다)','backgroundImage','function','--lvs-fade','empty','.main\x20#tourney-ad-wrapper,\x20.main\x20.simple-top-ad-wrap,\x20.main\x20.ad-slot-responsive,\x20.main\x20.lv-top-slot','section,\x20.tournament-hero,\x20.page-hero','.page','backgroundColor','insertAdjacentHTML','\x22\x20class=\x22qm-item\x22><div\x20class=\x22qm-icon\x22>💹</div><div\x20class=\x22qm-label\x22>시세정보</div></a>\x0a\x20\x20\x20\x20\x20\x20\x20\x20<a\x20href=\x22','\x22\x20type=\x22button\x22>편의\x20도구\x20<span\x20class=\x22gnb-caret\x22>▼</span></button>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<div\x20class=\x22gnb-dropdown\x22>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<a\x20href=\x22','style','[stamp]\x20visitor_key\x20없음\x20→\x20참여\x20기록을\x20조회할\x20수\x20없음','\x0a\x20\x20\x20\x20\x20\x20\x20\x20<tr\x20class=\x22','.gnb','/index.html','17241NSlzVU','\x22>지평의\x20성당</a>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<a\x20href=\x22','\x22>우승자\x20분석</a>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<a\x20href=\x22','innerHTML','loaview-recent-hidden','fav','\x0a\x20\x20\x20\x20\x20\x20<div\x20class=\x22stamp-guide-intro\x22>\x0a\x20\x20\x20\x20\x20\x20\x20\x20토너먼트\x20결과에\x20따라\x20도장\x20등급이\x20부여됩니다.<br>\x0a\x20\x20\x20\x20\x20\x20\x20\x20SS\x20~\x20S\x20계열\x20등급은\x20메인\x20도장에\x20영구\x20유지됩니다.\x0a\x20\x20\x20\x20\x20\x20</div>\x0a\x20\x20\x20\x20\x20\x20<div\x20class=\x22stamp-modal-loading\x22>등급표를\x20불러오는\x20중...</div>\x0a\x20\x20\x20\x20','trim','warlord','battle_master_male','\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<div\x20class=\x22stamp-kicker\x22>BEST\x20GRADE</div>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<div\x20class=\x22stamp-title\x22>','nextElementSibling','\x22>티어표\x20(최근)</a>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<a\x20href=\x22','rgba(255,146,43,.30)','\x22\x20class=\x22gnb-cta\x20op\x22>🏆\x20토너먼트\x20참여</a>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20</div>\x0a\x20\x20\x20\x20\x20\x20\x20\x20</div>\x0a\x20\x20\x20\x20\x20\x20</div>\x0a\x20\x20\x20\x20</header>\x0a\x0a\x20\x20\x20\x20<div\x20class=\x22divider\x20common-divider-top\x22><hr\x20class=\x22divider-line\x22></div>\x0a\x0a\x20\x20\x20\x20<div\x20class=\x22gnb-drawer-overlay\x22\x20id=\x22gnbDrawerOverlay\x22></div>\x0a\x20\x20\x20\x20<aside\x20class=\x22gnb-drawer\x22\x20id=\x22gnbDrawer\x22\x20aria-hidden=\x22true\x22\x20inert>\x0a\x20\x20\x20\x20\x20\x20<div\x20class=\x22gnb-drawer-header\x22>\x0a\x20\x20\x20\x20\x20\x20\x20\x20<a\x20href=\x22','\x22>승률\x20변화표</a>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20</div>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20</li>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<li\x20class=\x22gnb-nav-item\x20has-submenu\x22>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<button\x20class=\x22gnb-trigger\x20','\x22\x20class=\x22gnb-link\x20','.p-mini-hero','stampGuideClose','true','<div\x20class=\x22lvm-stats\x22>','아카테스','status','dps/serka','https://khszfukekudyripouifm.supabase.co','key','POST','\x0a\x20\x20\x20\x20\x20\x20\x20\x20<div\x20class=\x22stamp-guide-intro\x22>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20토너먼트\x20결과에\x20따라\x20도장\x20등급이\x20부여됩니다.<br>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20SS\x20~\x20S\x20계열\x20등급은\x20메인\x20도장에\x20영구\x20유지됩니다.\x0a\x20\x20\x20\x20\x20\x20\x20\x20</div>\x0a\x20\x20\x20\x20\x20\x20\x20\x20<div\x20class=\x22stamp-modal-loading\x22>도장\x20정보를\x20불러오지\x20못했어요.</div>\x0a\x20\x20\x20\x20\x20\x20','rgba(255,215,0,.38)','\x0a\x20\x20\x20\x20\x20\x20<table\x20class=\x22grade-guide-table\x22>\x0a\x20\x20\x20\x20\x20\x20\x20\x20<thead>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<tr>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<th>등급</th>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<th>설명</th>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<th>비율</th>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20</tr>\x0a\x20\x20\x20\x20\x20\x20\x20\x20</thead>\x0a\x20\x20\x20\x20\x20\x20\x20\x20<tbody>','getMonth','랭킹보드','dps/belgardin','innerWidth','toggle','\x22>홈</a>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20</li>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<li\x20class=\x22gnb-nav-item\x20has-submenu\x22>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<button\x20class=\x22gnb-trigger\x20','.main','onerror','/dps/serka','<hr\x20class=\x22divider-line\x22>','\x22>승률\x20변화표</a>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20</div>\x0a\x20\x20\x20\x20\x20\x20\x20\x20</div>\x0a\x20\x20\x20\x20\x20\x20\x20\x20<div\x20class=\x22gnb-drawer-group\x22>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<div\x20class=\x22gnb-drawer-group-title\x22>클래스\x20정보</div>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<div\x20class=\x22gnb-drawer-links-grid\x22>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<a\x20href=\x22','padStart','?name=','section','무난하면서도\x20꽤\x20좋은\x20선택','data-no-subhero','[class*=\x22stat-label\x22]','\x22>레벨별\x20보기</a>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<a\x20href=\x22','addEventListener','soul_eater','.app\x20main','margin','privacy','lvr-x','gr-ss','.main.simple-quick-mode','js/inquiry.js','.png','li[data-name]','/tools/market','</div>','.main\x20>\x20section[class$=\x22-hero\x22]','미참여','origin','select','charAt','.tools-page','replace','\x22>가디언\x20토벌</a>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<a\x20href=\x22','afterend','script[data-inquiry-script=\x22true\x22]','즐겨찾기\x20해제','.grade-stamp.op','/character','상위권\x20감각이\x20살아있는\x20선택','&visitor_key=eq.','rank/ranking','.lvr-list','stampGuideOverlay','hash','ctrlKey','베스칼','lvs-topad-gnb-z','레벨별\x20보기','dataset','pathname','\x0a\x20\x20\x20\x20<section\x20class=\x22hero\x22>\x0a\x20\x20\x20\x20\x20\x20<div\x20class=\x22hero-inner\x22>\x0a\x20\x20\x20\x20\x20\x20\x20\x20<div\x20class=\x22hero-left\x22>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<div\x20class=\x22hero-eyebrow\x22>LOA\x20VIEWER</div>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20<div\x20class=\x22hero-title\x22>데이터로\x20보는<br><span\x20class=\x22hl\x22>로스트아크</span></div>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<div\x20class=\x22hero-tags\x22>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<span\x20class=\x22hero-tag\x20blood\x22><span\x20class=\x22tag-dot\x22></span>잔혈컷\x20·\x20DPS</span>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<span\x20class=\x22hero-tag\x20tier\x22><span\x20class=\x22tag-dot\x22></span>직각\x20티어</span>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<span\x20class=\x22hero-tag\x20grid\x22><span\x20class=\x22tag-dot\x22></span>아크그리드</span>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20</div>\x0a\x20\x20\x20\x20\x20\x20\x20\x20</div>\x0a\x20\x20\x20\x20\x20\x20\x20\x20<div\x20class=\x22hero-right\x22>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<button\x20class=\x22stamp-guide-btn\x22\x20id=\x22btnStampGuide\x22\x20type=\x22button\x22>🏅\x20도장\x20안내</button>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<div\x20class=\x22stamp-rack\x22>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<div\x20class=\x22grade-stamp\x20op\x22>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<div\x20class=\x22stamp-kicker\x22>TOURNAMENT</div>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<div\x20class=\x22stamp-title\x22>OP</div>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<div\x20class=\x22stamp-desc\x22>직각\x20토너먼트\x20진입\x20후<br>시즌\x20도장\x20표시</div>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20</div>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<div\x20class=\x22grade-stamp\x20like-stamp\x22>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<div\x20class=\x22stamp-kicker\x22>FAVORITE</div>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<div\x20class=\x22stamp-title\x22>호감</div>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<div\x20class=\x22stamp-desc\x22>호감\x20토너먼트\x20진입\x20후<br>참여\x20도장\x20표시</div>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20</div>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20</div>\x0a\x20\x20\x20\x20\x20\x20\x20\x20</div>\x0a\x20\x20\x20\x20\x20\x20</div>\x0a\x20\x20\x20\x20</section>\x0a\x20\x20\x20\x20<nav\x20class=\x22quickmenu\x22>\x0a\x20\x20\x20\x20\x20\x20<div\x20class=\x22qm-row\x22>\x0a\x20\x20\x20\x20\x20\x20\x20\x20<a\x20href=\x22','/guide','아게오로스','lvs-gptslot','/dps/belgardin','script','star','class/arkPassive','\x22>지평의\x20성당</a>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<a\x20href=\x22','div','rgba(255,120,170,.32)','sort','url(\x22','\x22>우승자\x20분석</a>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<a\x20href=\x22','최근\x20검색\x20기록이\x20없어요','[stamp]\x20sessions\x20조회\x20실패:','하누마탄','.hero.lv-hero','lvs-topad-page','getHours','\x22\x20class=\x22gnb-drawer-link\x20','5llokVv','3615mlQePL','endsWith','.app','json','Bearer\x20','chromeCritical','random','favor','\x0a\x20\x20\x20\x20\x20\x20','lvs-search-row','<div\x20class=\x22lvr-tabs\x22\x20role=\x22tablist\x22><button\x20type=\x22button\x22\x20class=\x22lvr-tab\x20active\x22\x20data-t=\x22recent\x22>최근검색</button><i\x20aria-hidden=\x22true\x22></i><button\x20type=\x22button\x22\x20class=\x22lvr-tab\x22\x20data-t=\x22fav\x22>즐겨찾기</button></div>','target','.p-mini-hero\x20.p-hero-kicker','data-inquiry-script','gr-s','/dps/level','1781505BzChlC','slice','\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<div\x20class=\x22stamp-kicker\x22>TOURNAMENT</div>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<div\x20class=\x22stamp-title\x22>OP</div>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<div\x20class=\x22stamp-desc\x22>직각\x20토너먼트\x20진입\x20후<br>시즌\x20도장\x20표시</div>\x0a\x20\x20\x20\x20\x20\x20\x20\x20','classList','</span><span\x20class=\x22lvm-title\x22>','visibilityState','/dps/raid','active','tools/market','<div\x20class=\x22lvr-list\x22\x20hidden>','rank/history','/index','/about','.lvr-tab,\x20.lvr-clear,\x20[data-act]','/tools/','\x22>레벨별\x20보기</a>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<a\x20href=\x22','map','\x22>아크그리드</a>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<a\x20href=\x22','<form\x20class=\x22lvs-search\x22\x20id=\x22lvsSearch\x22\x20role=\x22search\x22>','로망에\x20모든\x20걸\x20건\x20선택','documentElement','length','loading','lvsRecentHost','rank','.lvr-items','from','tourFavorStatus','<div\x20class=\x22lvs-search-row\x22>','metaKey','드렉탈라스','hawk_eye','loa_tournament_visitor_key','aria-hidden','linear-gradient(180deg,\x20rgba(255,107,107,.12),\x20rgba(255,255,255,.02))','data-chrome-critical','firstElementChild','&order=date_key.desc','rank/class-win','parentNode','dragon_knight','\x22>직각\x20랭킹보드</a>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<a\x20href=\x22','width:100%;max-width:970px;margin-left:auto;margin-right:auto;','destroyer','엘버하스틱','date_key','.lv-hero','divider\x20common-divider-bottom','getElementById','메타와\x20거리가\x20있는\x20선택','\x22>직각\x20랭킹보드</a>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<a\x20href=\x22','tools/auction','click','lvm','.hero','startsWith','lvsBound','\x22>익스트림</a>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20</div>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20</li>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<li\x20class=\x22gnb-nav-item\x20has-submenu\x22>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<button\x20class=\x22gnb-trigger\x20','\x22>시세\x20정보</a>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20</div>\x0a\x20\x20\x20\x20\x20\x20\x20\x20</div>\x0a\x20\x20\x20\x20\x20\x20\x20\x20<div\x20class=\x22gnb-drawer-group\x22>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<div\x20class=\x22gnb-drawer-group-title\x22>도장\x20정보</div>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<div\x20class=\x22gnb-drawer-links-grid\x22>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<button\x20class=\x22gnb-drawer-link\x22\x20id=\x22btnStampGuideMobile\x22\x20type=\x22button\x22>🏅\x20도장\x20안내</button>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20</div>\x0a\x20\x20\x20\x20\x20\x20\x20\x20</div>\x0a\x20\x20\x20\x20\x20\x20</nav>\x0a\x20\x20\x20\x20</aside>\x0a\x0a\x20\x20\x20\x20<!--\x20도장\x20안내\x20통합\x20모달\x20-->\x0a\x20\x20\x20\x20<div\x20class=\x22stamp-modal-overlay\x22\x20id=\x22stampGuideOverlay\x22>\x0a\x20\x20\x20\x20\x20\x20<div\x20class=\x22stamp-modal-combined\x22\x20role=\x22dialog\x22\x20aria-modal=\x22true\x22\x20aria-labelledby=\x22stampGuideTitle\x22>\x0a\x20\x20\x20\x20\x20\x20\x20\x20<div\x20class=\x22stamp-modal-header\x22>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<h3\x20id=\x22stampGuideTitle\x22>🏅\x20도장\x20안내</h3>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<button\x20class=\x22stamp-modal-close\x22\x20id=\x22stampGuideClose\x22\x20type=\x22button\x22\x20aria-label=\x22닫기\x22>✕</button>\x0a\x20\x20\x20\x20\x20\x20\x20\x20</div>\x0a\x20\x20\x20\x20\x20\x20\x20\x20<div\x20class=\x22stamp-modal-body\x22\x20id=\x22stampGuideBody\x22>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<div\x20class=\x22stamp-modal-loading\x22>불러오는\x20중...</div>\x0a\x20\x20\x20\x20\x20\x20\x20\x20</div>\x0a\x20\x20\x20\x20\x20\x20</div>\x0a\x20\x20\x20\x20</div>\x0a\x20\x20','getHgWeekBoss','즐겨찾기를\x20모두\x20삭제할까요?','정석에\x20가까운\x20안정픽','gnbDrawerOverlay','\x22\x20class=\x22qm-item\x22><div\x20class=\x22qm-icon\x22><img\x20src=\x22https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_13_96.png\x22\x20alt=\x22\x22></div><div\x20class=\x22qm-label\x22>아크그리드</div></a>\x0a\x20\x20\x20\x20\x20\x20\x20\x20<a\x20href=\x22','btnStampGuide','\x20/\x20기록=','</tbody>\x0a\x20\x20\x20\x20\x20\x20</table>\x0a\x20\x20\x20\x20\x20\x20<p\x20class=\x22grade-guide-note\x22>\x0a\x20\x20\x20\x20\x20\x20\x20\x20OP\x20토너먼트\x20누적\x20기준\x20·\x20막대는\x20최다\x20등급\x20대비\x20상대\x20비교<br>\x0a\x20\x20\x20\x20\x20\x20\x20\x20SS+\x20~\x20S-\x20획득\x20시\x20메인\x20도장에\x20영구\x20유지됩니다.\x0a\x20\x20\x20\x20\x20\x20</p>\x0a\x20\x20\x20\x20','lvr-star','getDate','act','<div\x20class=\x22lvs-recent-host\x22\x20id=\x22lvsRecentHost\x22></div>','<div\x20class=\x22lvs-gptslot-ad\x22\x20data-lv-ad=\x22char-top\x22></div>','\x22>토너먼트\x20시작</a>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<a\x20href=\x22','\x22>세르카</a>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<a\x20href=\x22','visibilitychange','linear-gradient(180deg,\x20rgba(255,120,170,.12),\x20rgba(255,255,255,.02))','0\x200\x200\x201px\x20rgba(255,107,107,.08)\x20inset,\x200\x200\x2018px\x20rgba(255,107,107,.10)','title','\x22>직각\x20OP승률표</a>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<a\x20href=\x22','lvs-hero\x20lvs-hero-char','<div\x20class=\x22common-aurora\x22></div>','lv-banner','a.gnb-drawer-link:not(.disabled)','772780YcngVH','취향이\x20메타를\x20앞선\x20선택','dps/extreme','name','<span\x20class=\x22lvm-chip\x22>','applyHomeTournamentStamps\x20error:','tourney-ad-wrapper','del','<div\x20class=\x22lvr-foot\x22><button\x20type=\x22button\x22\x20class=\x22lvr-clear\x22>전체삭제</button></div></div>','\x0a\x20\x20\x20\x20<header\x20class=\x22gnb\x22>\x0a\x20\x20\x20\x20\x20\x20<div\x20class=\x22gnb-shell\x22>\x0a\x20\x20\x20\x20\x20\x20\x20\x20<div\x20class=\x22gnb-bar\x22>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<button\x20class=\x22gnb-hamburger\x22\x20id=\x22gnbHamburgerBtn\x22\x20type=\x22button\x22\x20aria-label=\x22메뉴\x20열기\x22\x20aria-expanded=\x22false\x22>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<span></span><span></span><span></span>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20</button>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<div\x20class=\x22gnb-brand\x22>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<a\x20href=\x22','[class*=\x22-pill\x22]','lvs-adslot','nextSibling','\x22>레이드별\x20보기</a>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20</div>\x0a\x20\x20\x20\x20\x20\x20\x20\x20</div>\x0a\x20\x20\x20\x20\x20\x20\x20\x20<div\x20class=\x22gnb-drawer-group\x22>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<div\x20class=\x22gnb-drawer-group-title\x22>잔혈컷\x20정밀계산</div>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<div\x20class=\x22gnb-drawer-links-grid\x22>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<a\x20href=\x22','pageshow','https://cdn-lostark.game.onstove.com/2018/obt/assets/images/common/thumb/emblem_','count','lvs-intro','reaper','character','includes','lv-chrome-ready','filter','loaviewMountRecent','test','persisted','hasAttribute','DOMContentLoaded','toLowerCase','우승권\x20흐름을\x20정확히\x20읽은\x20선택','.lvr-tab','.html','battle_master','.webp','application/json','gr-d','resize','linear-gradient(180deg,\x20rgba(77,171,247,.12),\x20rgba(255,255,255,.02))','/rank/ranking','weather_artist','.auction-page','최상위권\x20바로\x20아래의\x20고수픽','rank/winrate','\x0a\x20\x20<div\x20id=\x22lv-footer\x22\x20style=\x22border-top:\x201px\x20solid\x20rgba(255,255,255,0.05);\x20margin-top:\x2020px;\x20padding-top:\x2015px;\x20padding-bottom:\x2025px;\x20font-size:\x2010px;\x20color:\x20#384967;\x20line-height:\x201.7;\x20text-align:\x20center;\x22>\x0a\x20\x20\x20\x20<div>©\x202026\x20LOA\x20VIEWER\x20·\x20All\x20Rights\x20Reserved.</div>\x0a\x20\x20\x20\x20<div>Not\x20associated\x20with\x20Smilegate\x20RPG\x20&\x20Smilegate\x20Stove.</div>\x0a\x20\x20\x20\x20<div>Data\x20based\x20on\x20Google\x20Sheets\x20·\x20Powered\x20by\x20Supabase\x20·\x20cloudtype\x20·\x20GitHub\x20Pages\x20·\x20GoatCounter</div>\x0a\x20\x20\x20\x20<div\x20style=\x22margin-top:\x206px;\x20font-weight:\x20bold;\x22>\x0a\x20\x20\x20\x20\x20\x20<a\x20href=\x22','lvr-emb','querySelector','<span\x20class=\x22lvm-kicker\x22>','/dps/guardian','arcana','path','className','/class/synergy','tournament_type','</td>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<td\x20class=\x22guide-ratio-cell\x22>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<div\x20class=\x22guide-ratio-wrap\x22>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<span\x20class=\x22guide-ratio-pct\x22>','.simple-hero-desc,\x20.p-hero:not(.p-mini-hero)\x20.p-hero-desc','\x22>시세\x20정보</a>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20</div>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20</li>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20</ul>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20</nav>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<div\x20class=\x22gnb-cta-group\x22>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<a\x20href=\x22','.lvr','rank-sub-page','error','holyknight','gnb-drawer-open','rgba(81,207,102,.32)','find','\x22>경매\x20계산기</a>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<a\x20href=\x22','\x22>아크패시브</a>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20</div>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20</li>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<li\x20class=\x22gnb-nav-item\x20has-submenu\x22>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<button\x20class=\x22gnb-trigger\x20','closest','%\x22></div>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20</div>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20</div>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20</td>\x0a\x20\x20\x20\x20\x20\x20\x20\x20</tr>\x0a\x20\x20\x20\x20\x20\x20','0\x20auto','레이드별\x20보기','티어표','file:','value','gnbHamburgerBtn','loaview-class','\x22>·\x20홈으로</span></a>\x0a\x20\x20\x20\x20\x20\x20\x20\x20<button\x20class=\x22gnb-drawer-close\x22\x20id=\x22gnbDrawerClose\x22\x20type=\x22button\x22\x20aria-label=\x22메뉴\x20닫기\x22>✕</button>\x0a\x20\x20\x20\x20\x20\x20</div>\x0a\x20\x20\x20\x20\x20\x20<nav\x20class=\x22gnb-drawer-nav\x22>\x0a\x20\x20\x20\x20\x20\x20\x20\x20<div\x20class=\x22gnb-drawer-group\x22>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<div\x20class=\x22gnb-drawer-group-title\x22>잔혈컷\x20간편보기</div>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<div\x20class=\x22gnb-drawer-links-grid\x22>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<a\x20href=\x22','async','\x22>가디언\x20토벌</a>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<a\x20href=\x22','<div\x20class=\x22lvs-tag\x22>↓\x20조회\x20시\x20인게임\x20정보\x20·\x20다중\x20치명타\x20·\x20각종\x20스탯\x20효율\x20한눈에\x20확인</div>','contains','즐겨찾기\x20추가','496jONtZT','rgba(255,107,107,.30)','alchemist','margin-top:14px;margin-bottom:16px;','?select=tournament_type,grade,date_key','\x22>경매\x20계산기</a>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<a\x20href=\x22','[class*=\x22hero-desc\x22]','\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<div\x20class=\x22stamp-kicker\x22>FAVORITE</div>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<div\x20class=\x22stamp-title\x22>호감</div>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<div\x20class=\x22stamp-desc\x22>호감\x20토너먼트\x20진입\x20후<br>참여\x20도장\x20표시</div>\x0a\x20\x20\x20\x20\x20\x20\x20\x20','beforebegin','승률\x20그래프','/js/common.js','dps/cathedral','gr-a','&quot;','false','\x22>시너지표</a>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<a\x20href=\x22','infighter','1040inZbQQ','\x22\x20class=\x22gnb-drawer-link\x20is-dim\x20','preventDefault','/class/arkPassive','force_master','\x22>레이드별\x20보기</a>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20</div>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20</li>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<li\x20class=\x22gnb-nav-item\x20has-submenu\x22>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<button\x20class=\x22gnb-trigger\x20','lvSearch','/rank/class-win','mounted','firstChild','HG_BOSSES','rgba(77,171,247,.34)','currentScript','role','textContent','removeAttribute','/privacy','/dps/cathedral','span','devil_hunter','Escape','/class/arc-grid','beforeend','script[src*=\x22/js/common.js\x22]','gnbDrawerClose','script[src*=\x22/js/common.js\x22],script[src*=\x22chrome-critical.js\x22]','lvr-clear','toUpperCase','loaviewTrackChar','dps/level','\x22>직각\x20OP승률표</a>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<a\x20href=\x22','btnStampGuideMobile','blaster','\x22>아크그리드</a>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<a\x20href=\x22','isArray','scouter','[class*=\x22stat-value\x22]','/rank/','<span\x20class=\x22lvm-icon\x22>','dps/raid','169498BbblYV','backgroundSize','\x22\x20class=\x22gnb-drawer-brand\x22><img\x20src=\x22https://loaviewer.github.io/favicon.ico\x22\x20alt=\x22\x22\x20class=\x22gnb-favicon\x22>\x20로아뷰\x20<span\x20class=\x22gnb-drawer-brand-home\x20','lvr-tab','\x22\x20type=\x22button\x22>클래스\x20정보\x20<span\x20class=\x22gnb-caret\x22>▼</span></button>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<div\x20class=\x22gnb-dropdown\x22>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<a\x20href=\x22','\x22\x20type=\x22button\x22>잔혈컷\x20간편보기<span\x20class=\x22gnb-caret\x22>▼</span></button>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<div\x20class=\x22gnb-dropdown\x22>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<a\x20href=\x22','href','\x22>세르카</a>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<a\x20href=\x22','boxShadow','recent','\x22>벨가르딘</a>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<a\x20href=\x22','transparent','조금\x20비껴간\x20선택','.lvs-intro','.tourney-top-ad-wrap,.lv-top-slot,.simple-top-ad-wrap,.ad-slot-responsive,.loaview-center-ad{','divider','appendChild','426411iDKMQi','get','메타를\x20완전히\x20꿰뚫은\x20선택','괜찮지만\x20임팩트는\x20살짝\x20부족','/dps/extreme','concat','elemental_master','open','loaviewMountCenterTopAd','\x0a\x20\x20\x20\x20\x20\x20\x20\x20<div\x20class=\x22stamp-guide-intro\x22>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20토너먼트\x20결과에\x20따라\x20도장\x20등급이\x20부여됩니다.<br>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20SS\x20~\x20S\x20계열\x20등급은\x20메인\x20도장에\x20영구\x20유지됩니다.\x0a\x20\x20\x20\x20\x20\x20\x20\x20</div>\x0a\x20\x20\x20\x20\x20\x20\x20\x20','common-shell','add','0\x200\x200\x201px\x20rgba(255,120,170,.08)\x20inset,\x200\x200\x2018px\x20rgba(255,120,170,.10)','.tournament-hero,\x20.winrate-hero,\x20.tier-hero,\x20.ranking-hero,\x20.history-hero,\x20.classwin-hero,\x20.synergy-hero,\x20.hero-arc-grid,\x20.hero-arc-passive,\x20.market-hero','__loaviewChromeCritical','backgroundAttachment','localhost','replaceState','%</span>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<div\x20class=\x22guide-mini-bar\x22>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<div\x20class=\x22guide-mini-fill\x20','평범하거나\x20애매한\x20선택','class/arc-grid','search','.lvs-top','hidden','insertBefore','match','lvs-top','stringify','querySelectorAll','warn','\x22\x20type=\x22button\x22>잔혈컷\x20정밀계산<span\x20class=\x22gnb-caret\x22>▼</span></button>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<div\x20class=\x22gnb-dropdown\x22>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<a\x20href=\x22','#lvsSearch','[stamp]\x20이\x20visitor_key의\x20참여\x20기록\x20없음','hostname','<div\x20class=\x22lvm-row\x22><div\x20class=\x22lvm-left\x22>','데스칼루다','</span>','dimension_master','split','menu-badges-pill.js','text-align:center;box-sizing:border-box;}','#lvsSearchInput','button','승률표','&lt;','gnbDrawer','\x22>토너먼트\x20시작</a>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<a\x20href=\x22','head','createElement','</span></div>','type','width:100%;max-width:970px;margin:0\x20auto;display:flex;justify-content:center;align-items:center;min-height:50px;','setAttribute','.lvr-btn','getPropertyValue','lvBanner','벨가누스','나쁘진\x20않지만\x20살짝\x20아쉬운\x20선택','lvs-show','SS+','#lvsRecentHost','aria-expanded','standalone-dps-page','max','replaceWith','about','join','linear-gradient(180deg,\x20rgba(134,142,150,.12),\x20rgba(255,255,255,.02))','lvsBgMoved','\x22>티어표\x20(최근)</a>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<a\x20href=\x22','indexOf','loaview-mobile-tag-only','body','.grade-stamp.like-stamp','lv-pending-chrome','keydown','\x22\x20class=\x22gnb-brand-name\x22><img\x20src=\x22https://loaviewer.github.io/favicon.ico\x22\x20alt=\x22\x22\x20class=\x22gnb-favicon\x22>\x20로아뷰<span\x20class=\x22gnb-brand-sub\x22>\x20·\x20LOA\x20VIEWER</span></a>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20</div>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<nav\x20class=\x22gnb-nav\x22>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<ul\x20class=\x22gnb-nav-list\x22>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<li\x20class=\x22gnb-nav-item\x22>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<a\x20href=\x22','devil_hunter_female','/rank/winrate','localeCompare','loaview-recent','none','focus','</td>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<td\x20class=\x22guide-desc-cell\x22>','\x22\x20type=\x22button\x22>직각\x20토너먼트\x20<span\x20class=\x22gnb-caret\x22>▼</span></button>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<div\x20class=\x22gnb-dropdown\x22>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<a\x20href=\x22','currentTarget','getFullYear','call','<input\x20id=\x22lvsSearchInput\x22\x20type=\x22search\x22\x20placeholder=\x22🔍\x20캐릭터명을\x20입력해\x20조회하세요\x22\x20autocomplete=\x22off\x22\x20aria-label=\x22캐릭터\x20조회\x22>','done','<div\x20class=\x22lv-banner-layer\x22></div><div\x20class=\x22lv-banner-layer\x22></div>','no_onload','lvsAdSlot','--lvs-css','<br>OP\x20참여\x20완료</div>\x0a\x20\x20\x20\x20\x20\x20\x20\x20','880px','activeElement','\x22\x20class=\x22gnb-dropdown-link\x20is-dim\x20','클래스\x20분석','now','setItem'];_0x41ff=function(){return _0x361cf3;};return _0x41ff();}const _0x3c8c7e=_0x6b50;(function(_0x3503f9,_0x55ad8d){const _0x2f4c36=_0x6b50,_0x1d3ece=_0x3503f9();while(!![]){try{const _0x23632e=-parseInt(_0x2f4c36(0x2bf))/0x1*(-parseInt(_0x2f4c36(0x189))/0x2)+-parseInt(_0x2f4c36(0x19a))/0x3+-parseInt(_0x2f4c36(0x150))/0x4*(parseInt(_0x2f4c36(0x2c0))/0x5)+parseInt(_0x2f4c36(0x229))/0x6+-parseInt(_0x2f4c36(0x254))/0x7*(parseInt(_0x2f4c36(0x161))/0x8)+parseInt(_0x2f4c36(0x2d0))/0x9+-parseInt(_0x2f4c36(0x100))/0xa;if(_0x23632e===_0x55ad8d)break;else _0x1d3ece['push'](_0x1d3ece['shift']());}catch(_0x18200d){_0x1d3ece['push'](_0x1d3ece['shift']());}}}(_0x41ff,0x364c6),(function(){const _0x362def=_0x6b50;if(window[_0x362def(0x1a8)])return;window[_0x362def(0x1a8)]=!![];var _0x11b690=document['getElementById']('common-shell');if(!_0x11b690)return;var _0x2df4c9=location[_0x362def(0x2a9)]||'/',_0x538e2e=location['hostname']==='127.0.0.1'||location[_0x362def(0x1bb)]==='localhost'||location['protocol']===_0x362def(0x146);function _0xa5861a(_0x320c5d){const _0x342d8d=_0x362def;if(_0x320c5d===_0x342d8d(0x253)||_0x320c5d==='/index')return'/';if(_0x320c5d[_0x342d8d(0x2c1)](_0x342d8d(0x253)))return _0x320c5d['slice'](0x0,-0xa)+'/';if(_0x320c5d[_0x342d8d(0x2c1)](_0x342d8d(0x2db)))return _0x320c5d[_0x342d8d(0x2d1)](0x0,-0x5)+'/';if(_0x320c5d[_0x342d8d(0x2c1)]('.html'))return _0x320c5d[_0x342d8d(0x2d1)](0x0,-0x5);return _0x320c5d;}var _0x272f82=_0x538e2e?_0x2df4c9:_0xa5861a(_0x2df4c9),_0x33dc35=document[_0x362def(0x16d)],_0x4b587d=(function(){const _0x247cc8=_0x362def;var _0x3c96b=_0x33dc35&&_0x33dc35[_0x247cc8(0x223)]||'',_0x2f9291=_0x3c96b['match'](/^(.*)\/js\/(?:common|chrome-critical)\.js(?:\?.*)?$/);if(_0x2f9291)return _0x2f9291[0x1]+'/';var _0x977ad=document[_0x247cc8(0x12d)](_0x247cc8(0x17a));if(_0x977ad&&_0x977ad[_0x247cc8(0x223)]){var _0x3c74a6=_0x977ad[_0x247cc8(0x223)]['match'](/^(.*)\/js\/(?:common|chrome-critical)\.js(?:\?.*)?$/);if(_0x3c74a6)return _0x3c74a6[0x1]+'/';}return location[_0x247cc8(0x293)]?location['origin']+'/':'./';}()),_0x1341ee=_0x538e2e?_0x362def(0x11f):'';function _0x30617a(_0xfe0190){const _0x40092e=_0x362def;if(_0xfe0190==='/')return _0x272f82==='/'||_0x272f82===_0x40092e(0x2db)||_0x272f82===_0x40092e(0x253);return _0x272f82===_0xfe0190||_0x272f82===_0xfe0190+'/'||_0x272f82===_0xfe0190+_0x40092e(0x11f);}var _0x55e59e=_0x272f82[_0x362def(0x1e0)](_0x362def(0x228))!==-0x1,_0x3e07b9=_0x30617a(_0x362def(0x22a)),_0x1cdbcf=_0x272f82[_0x362def(0x1e0)](_0x362def(0xbb))!==-0x1,_0x2f74dc=_0x272f82[_0x362def(0x1e0)](_0x362def(0x20d))!==-0x1,_0x11a9d9=_0x272f82[_0x362def(0x1e0)](_0x362def(0x186))!==-0x1,_0x3c2e4d=!_0x55e59e&&!_0x3e07b9&&!_0x1cdbcf&&_0x30617a('/'),_0x18820e=_0x30617a(_0x362def(0x2cf)),_0x85f079=_0x30617a(_0x362def(0x2d6)),_0x4a6f19=_0x30617a(_0x362def(0x27a)),_0x2bba4c=_0x30617a(_0x362def(0x172)),_0x22e957=_0x30617a(_0x362def(0x2ae)),_0x2472c9=_0x30617a(_0x362def(0x12f)),_0x49c630=_0x30617a('/dps/extreme'),_0x2ab674=_0x30617a(_0x362def(0x133)),_0x1a4101=_0x30617a(_0x362def(0x176)),_0x27be27=_0x30617a(_0x362def(0x164)),_0x4e5ab5=_0x30617a(_0x362def(0x238)),_0x4c0fc4=_0x30617a(_0x362def(0x28f)),_0x561193=_0x30617a(_0x362def(0x126)),_0x348cba=_0x30617a(_0x362def(0x234)),_0x31e4d1=_0x30617a(_0x362def(0x1e8)),_0x4669c0=_0x30617a(_0x362def(0x168)),_0x5f51f8=_0x30617a('/rank/history'),_0x4e03c3=_0x30617a(_0x362def(0x2dc))||_0x30617a(_0x362def(0x2ab))||_0x30617a(_0x362def(0x171)),_0x75929e=_0x18820e||_0x85f079,_0x5ca84d=_0x4a6f19||_0x2bba4c||_0x22e957||_0x2472c9||_0x49c630,_0x1cf987=_0x2ab674||_0x1a4101||_0x27be27,_0x315e19=_0x4e5ab5||_0x4c0fc4,_0x5e8d5f=_0x3e07b9||_0x561193||_0x348cba||_0x31e4d1||_0x4669c0||_0x5f51f8||_0x11a9d9,_0x17df14=_0x538e2e?_0x4b587d+'index.html':_0x4b587d,_0x1e93f4=_0x4b587d+_0x362def(0xc5)+_0x1341ee,_0x495118=_0x4b587d+_0x362def(0x17e)+_0x1341ee,_0x505490=_0x4b587d+'dps/raid'+_0x1341ee,_0x3bbd94=_0x4b587d+_0x362def(0x26b)+_0x1341ee,_0x261efe=_0x4b587d+_0x362def(0x15b)+_0x1341ee,_0x190978=_0x4b587d+_0x362def(0x274)+_0x1341ee,_0x50c706=_0x4b587d+_0x362def(0x102)+_0x1341ee,_0x4c2521=_0x4b587d+'dps/guardian'+_0x1341ee,_0x12f572=_0x4b587d+_0x362def(0xe0)+_0x1341ee,_0xb64b15=_0x4b587d+'tools/market'+_0x1341ee,_0x11b41a=_0x4b587d+_0x362def(0x210)+_0x1341ee,_0x4fb235=_0x4b587d+_0x362def(0x1ae)+_0x1341ee,_0x1677a7=_0x4b587d+_0x362def(0x2b1)+_0x1341ee,_0x3ab4b9=_0x4b587d+_0x362def(0x2a0)+_0x1341ee,_0xd88847=_0x4b587d+_0x362def(0x23f)+_0x1341ee,_0x256194=_0x4b587d+_0x362def(0x12a)+_0x1341ee,_0x107012=_0x4b587d+'rank/class-win'+_0x1341ee,_0x49b2e5=_0x4b587d+'rank/history'+_0x1341ee;!_0x11b690[_0x362def(0x12d)](_0x362def(0x252))&&(_0x11b690['innerHTML']=_0x362def(0xfd)+_0x362def(0x109)[_0x362def(0x19f)](_0x17df14,'\x22\x20class=\x22gnb-brand-name\x22><img\x20src=\x22https://loaviewer.github.io/favicon.ico\x22\x20alt=\x22\x22\x20class=\x22gnb-favicon\x22>\x20로아뷰<span\x20class=\x22gnb-brand-sub\x22>\x20·\x20LOA\x20VIEWER</span></a>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20</div>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<nav\x20class=\x22gnb-nav\x22>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<ul\x20class=\x22gnb-nav-list\x22>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<li\x20class=\x22gnb-nav-item\x22>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<a\x20href=\x22')[_0x362def(0x19f)](_0x17df14,_0x362def(0x264))[_0x362def(0x19f)](_0x3c2e4d||_0x4e03c3?'active':'',_0x362def(0x277))['concat'](_0x75929e?_0x362def(0x2d7):'',_0x362def(0x18e))[_0x362def(0x19f)](_0x495118,_0x362def(0x23d))[_0x362def(0x19f)](_0x18820e?_0x362def(0x2d7):'',_0x362def(0x283))['concat'](_0x505490,_0x362def(0x23d))[_0x362def(0x19f)](_0x85f079?_0x362def(0x2d7):'',_0x362def(0x166))[_0x362def(0x19f)](_0x5ca84d?_0x362def(0x2d7):'',_0x362def(0x1b8))[_0x362def(0x19f)](_0x3bbd94,'\x22\x20class=\x22gnb-dropdown-link\x20')[_0x362def(0x19f)](_0x4a6f19?_0x362def(0x2d7):'','\x22>세르카</a>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<a\x20href=\x22')['concat'](_0x261efe,_0x362def(0x23d))['concat'](_0x2bba4c?_0x362def(0x2d7):'',_0x362def(0x255))[_0x362def(0x19f)](_0x190978,_0x362def(0x23d))[_0x362def(0x19f)](_0x22e957?_0x362def(0x2d7):'',_0x362def(0x193))['concat'](_0x4c2521,_0x362def(0x23d))[_0x362def(0x19f)](_0x2472c9?_0x362def(0x2d7):'',_0x362def(0x14c))[_0x362def(0x19f)](_0x50c706,_0x362def(0x1fb))[_0x362def(0x19f)](_0x49c630?_0x362def(0x2d7):'',_0x362def(0xe6))[_0x362def(0x19f)](_0x5e8d5f?_0x362def(0x2d7):'',_0x362def(0x1ee))[_0x362def(0x19f)](_0x1e93f4,_0x362def(0x23d))[_0x362def(0x19f)](_0x3e07b9?_0x362def(0x2d7):'','\x22>토너먼트\x20시작</a>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<a\x20href=\x22')[_0x362def(0x19f)](_0xd88847,_0x362def(0x23d))[_0x362def(0x19f)](_0x348cba?'active':'',_0x362def(0x1df))[_0x362def(0x19f)](_0x3ab4b9,_0x362def(0x23d))[_0x362def(0x19f)](_0x561193?'active':'',_0x362def(0xdf))['concat'](_0x256194,'\x22\x20class=\x22gnb-dropdown-link\x20')[_0x362def(0x19f)](_0x31e4d1?_0x362def(0x2d7):'',_0x362def(0x17f))['concat'](_0x107012,_0x362def(0x23d))[_0x362def(0x19f)](_0x4669c0?_0x362def(0x2d7):'','\x22>우승자\x20분석</a>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<a\x20href=\x22')[_0x362def(0x19f)](_0x49b2e5,_0x362def(0x23d))[_0x362def(0x19f)](_0x5f51f8?_0x362def(0x2d7):'',_0x362def(0x263))[_0x362def(0x19f)](_0x1cf987?_0x362def(0x2d7):'',_0x362def(0x18d))[_0x362def(0x19f)](_0x11b41a,_0x362def(0x23d))[_0x362def(0x19f)](_0x2ab674?_0x362def(0x2d7):'',_0x362def(0x15f))[_0x362def(0x19f)](_0x4fb235,'\x22\x20class=\x22gnb-dropdown-link\x20')[_0x362def(0x19f)](_0x1a4101?_0x362def(0x2d7):'',_0x362def(0x182))['concat'](_0x1677a7,_0x362def(0x23d))[_0x362def(0x19f)](_0x27be27?_0x362def(0x2d7):'','\x22>아크패시브</a>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20</div>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20</li>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<li\x20class=\x22gnb-nav-item\x20has-submenu\x22>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<button\x20class=\x22gnb-trigger\x20')['concat'](_0x315e19?_0x362def(0x2d7):'',_0x362def(0x24e))[_0x362def(0x19f)](_0x12f572,_0x362def(0x23d))[_0x362def(0x19f)](_0x4e5ab5?_0x362def(0x2d7):'',_0x362def(0x155))[_0x362def(0x19f)](_0xb64b15,_0x362def(0x23d))[_0x362def(0x19f)](_0x4c0fc4?'active':'',_0x362def(0x137))[_0x362def(0x19f)](_0x1e93f4,_0x362def(0x262))[_0x362def(0x19f)](_0x17df14,_0x362def(0x18b))[_0x362def(0x19f)](_0x3c2e4d||_0x4e03c3?_0x362def(0x2d7):'',_0x362def(0x14a))[_0x362def(0x19f)](_0x495118,_0x362def(0x2be))[_0x362def(0x19f)](_0x18820e?'active':'',_0x362def(0xbc))[_0x362def(0x19f)](_0x505490,'\x22\x20class=\x22gnb-drawer-link\x20')[_0x362def(0x19f)](_0x85f079?'active':'',_0x362def(0x10d))[_0x362def(0x19f)](_0x3bbd94,'\x22\x20class=\x22gnb-drawer-link\x20')['concat'](_0x4a6f19?_0x362def(0x2d7):'',_0x362def(0xf6))[_0x362def(0x19f)](_0x261efe,_0x362def(0x2be))['concat'](_0x2bba4c?_0x362def(0x2d7):'',_0x362def(0x2b2))[_0x362def(0x19f)](_0x190978,_0x362def(0x2be))[_0x362def(0x19f)](_0x22e957?_0x362def(0x2d7):'',_0x362def(0x22f))[_0x362def(0x19f)](_0x4c2521,_0x362def(0x2be))[_0x362def(0x19f)](_0x2472c9?_0x362def(0x2d7):'',_0x362def(0x298))[_0x362def(0x19f)](_0x50c706,_0x362def(0x162))[_0x362def(0x19f)](_0x49c630?_0x362def(0x2d7):'','\x22>익스트림</a>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20</div>\x0a\x20\x20\x20\x20\x20\x20\x20\x20</div>\x0a\x20\x20\x20\x20\x20\x20\x20\x0a\x20\x20\x20\x20\x20\x20\x20\x20<div\x20class=\x22gnb-drawer-group\x22>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<div\x20class=\x22gnb-drawer-group-title\x22>직각\x20토너먼트</div>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<div\x20class=\x22gnb-drawer-links-grid\x22>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<a\x20href=\x22')[_0x362def(0x19f)](_0x1e93f4,'\x22\x20class=\x22gnb-drawer-link\x20')[_0x362def(0x19f)](_0x3e07b9?'active':'','\x22>토너먼트\x20시작</a>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<a\x20href=\x22')['concat'](_0xd88847,_0x362def(0x2be))[_0x362def(0x19f)](_0x348cba?'active':'',_0x362def(0x260))[_0x362def(0x19f)](_0x3ab4b9,_0x362def(0x2be))[_0x362def(0x19f)](_0x561193?_0x362def(0x2d7):'','\x22>직각\x20랭킹보드</a>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<a\x20href=\x22')[_0x362def(0x19f)](_0x256194,_0x362def(0x2be))[_0x362def(0x19f)](_0x31e4d1?_0x362def(0x2d7):'',_0x362def(0xfb))['concat'](_0x107012,_0x362def(0x2be))[_0x362def(0x19f)](_0x4669c0?_0x362def(0x2d7):'',_0x362def(0x256))[_0x362def(0x19f)](_0x49b2e5,'\x22\x20class=\x22gnb-drawer-link\x20')['concat'](_0x5f51f8?_0x362def(0x2d7):'','\x22>승률\x20변화표</a>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20</div>\x0a\x20\x20\x20\x20\x20\x20\x20\x20</div>\x0a\x20\x20\x20\x20\x20\x20\x20\x20<div\x20class=\x22gnb-drawer-group\x22>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<div\x20class=\x22gnb-drawer-group-title\x22>클래스\x20정보</div>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<div\x20class=\x22gnb-drawer-links-grid\x22>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<a\x20href=\x22')[_0x362def(0x19f)](_0x11b41a,_0x362def(0x2be))['concat'](_0x2ab674?_0x362def(0x2d7):'',_0x362def(0x21d))[_0x362def(0x19f)](_0x4fb235,_0x362def(0x2be))[_0x362def(0x19f)](_0x1a4101?'active':'',_0x362def(0xbe))['concat'](_0x1677a7,_0x362def(0x2be))[_0x362def(0x19f)](_0x27be27?_0x362def(0x2d7):'',_0x362def(0x226))[_0x362def(0x19f)](_0x12f572,'\x22\x20class=\x22gnb-drawer-link\x20')['concat'](_0x4e5ab5?'active':'',_0x362def(0x13f))[_0x362def(0x19f)](_0xb64b15,_0x362def(0x2be))['concat'](_0x4c0fc4?'active':'',_0x362def(0xe7)));_0x11b690[_0x362def(0x1ce)]('data-chrome-critical','1');var _0x39cefc=_0x3c2e4d||document[_0x362def(0x1e2)][_0x362def(0x11a)](_0x362def(0x281))||document[_0x362def(0x1e2)][_0x362def(0x2d3)]['contains'](_0x362def(0x2bc))||document[_0x362def(0xdd)]('lvSearch')||document[_0x362def(0x12d)](_0x362def(0x2bb));if(!_0x39cefc){if(!document[_0x362def(0xdd)]('lvBanner')){var _0x46773b=document[_0x362def(0x1ca)](_0x362def(0x2b3));_0x46773b['className']=_0x362def(0xfe),_0x46773b['id']=_0x362def(0x1d1),_0x46773b[_0x362def(0x1ce)](_0x362def(0xce),_0x362def(0x267)),_0x46773b[_0x362def(0x257)]=_0x362def(0x1f4),document[_0x362def(0x1e2)]['insertBefore'](_0x46773b,document[_0x362def(0x1e2)][_0x362def(0x16a)]);}if(!document['querySelector']('.lvs-hero')){var _0x292cd7=document[_0x362def(0x1ca)](_0x362def(0x27f));_0x292cd7['className']=_0x362def(0xfc),_0x292cd7[_0x362def(0x1ce)](_0x362def(0xd0),'1'),_0x292cd7[_0x362def(0x257)]=_0x362def(0x14d)+_0x362def(0xc9)+_0x362def(0xbf)+_0x362def(0x1f2)+_0x362def(0x213)+_0x362def(0xf3)+_0x362def(0x290),_0x11b690[_0x362def(0x21f)]('afterend',_0x292cd7);}}window['__loaviewChromeMeta']={'siteRoot':_0x4b587d,'ext':_0x1341ee,'isHome':_0x3c2e4d,'path':_0x272f82};function _0x2ab1c3(){const _0x47fb59=_0x362def;document['documentElement'][_0x47fb59(0x2d3)]['add'](_0x47fb59(0x115)),document['documentElement'][_0x47fb59(0x2d3)][_0x47fb59(0x23c)](_0x47fb59(0x1e4));}document['readyState']===_0x362def(0xc3)?document[_0x362def(0x284)](_0x362def(0x11b),_0x2ab1c3):_0x2ab1c3();}()),(function(){const _0x125000=_0x6b50;try{var _0x30abf0=document['currentScript'];if(!_0x30abf0||!_0x30abf0['src'])return;var _0x4ebfb8=Array[_0x125000(0x225)]['some'][_0x125000(0x1f1)](document['scripts'],function(_0x454f0a){const _0x16fa96=_0x125000;return/menu-badges-pill\.js/['test'](_0x454f0a[_0x16fa96(0x223)]||'');});if(_0x4ebfb8)return;var _0x314e89=document['createElement']('script');_0x314e89['src']=new URL(_0x125000(0x1c1),_0x30abf0['src'])[_0x125000(0x18f)],_0x314e89['defer']=!![],(document[_0x125000(0x1c9)]||document[_0x125000(0xc1)])[_0x125000(0x199)](_0x314e89);}catch(_0x209a75){}}()),(function(){const _0x164d16=_0x6b50;var _0x2fd6de=(location[_0x164d16(0x2a9)]||'/')[_0x164d16(0x297)](/\.html$/i,'')||'/',_0x138413=/^\/(character|stat|skill|arkgrid|arkpassive|expedition|gakgak-tier)$/['test'](_0x2fd6de),_0x442ee9=_0x2fd6de===_0x164d16(0x29d)||_0x2fd6de==='/gakgak-tier';if(!_0x138413)return;window[_0x164d16(0x227)]=window[_0x164d16(0x227)]||{},window['goatcounter'][_0x164d16(0x131)]=function(){const _0x1fb797=_0x164d16;return(location[_0x1fb797(0x2a9)]||'/')[_0x1fb797(0x297)](/\.html$/i,'')||'/';};if(!_0x442ee9)window[_0x164d16(0x227)][_0x164d16(0x1f5)]=!![];window[_0x164d16(0x17d)]=function(_0x474c0b){const _0x41ea48=_0x164d16;_0x474c0b=String(_0x474c0b||'')[_0x41ea48(0x25b)]();if(!_0x474c0b)return;function _0x5d261d(){const _0x40fa81=_0x41ea48;if(!window[_0x40fa81(0x227)]||typeof window[_0x40fa81(0x227)]['count']!==_0x40fa81(0x245))return![];try{window[_0x40fa81(0x227)][_0x40fa81(0x110)]({'path':'캐릭터\x20조회:\x20'+_0x474c0b,'title':_0x474c0b,'event':!![]});}catch(_0x1761c3){}return!![];}if(_0x5d261d())return;var _0x1e0081=0x0,_0xe94639=setInterval(function(){if(_0x5d261d()||++_0x1e0081>0x28)clearInterval(_0xe94639);},0x64);};if(!document[_0x164d16(0x12d)](_0x164d16(0x23e))){var _0x3fe609=document[_0x164d16(0x1ca)](_0x164d16(0x2af));_0x3fe609[_0x164d16(0x2a8)][_0x164d16(0x227)]='https://loaviewer.goatcounter.com/count',_0x3fe609[_0x164d16(0x14b)]=!![],_0x3fe609[_0x164d16(0x223)]='//gc.zgo.at/count.js',(document['head']||document[_0x164d16(0xc1)])['appendChild'](_0x3fe609);}}()));function lvsCssInFile(){const _0x3b86b8=_0x6b50;try{return getComputedStyle(document[_0x3b86b8(0xc1)])[_0x3b86b8(0x1d0)](_0x3b86b8(0x1f7))[_0x3b86b8(0x25b)]()==='1';}catch(_0x140ffd){return![];}}function _0x6b50(_0xd6b3e4,_0x35fe59){_0xd6b3e4=_0xd6b3e4-0xbb;const _0x41ffe3=_0x41ff();let _0x6b50be=_0x41ffe3[_0xd6b3e4];return _0x6b50be;}(function(){const _0x283b31=_0x6b50,_0xc99f49=_0x283b31(0x1ea),_0x145764='loaview-fav',_0x948f17=_0x283b31(0x258),_0x1e303a=_0x283b31(0x149),_0x576dc3=0x14,_0x241b08={'워로드':_0x283b31(0x25c),'버서커':'berserker','디스트로이어':_0x283b31(0xd8),'홀리나이트':_0x283b31(0x13b),'슬레이어':'berserker_female','발키리':'valkyrie','배틀마스터':_0x283b31(0x120),'인파이터':_0x283b31(0x160),'기공사':_0x283b31(0x165),'창술사':'lance_master','스트라이커':_0x283b31(0x25d),'브레이커':'infighter_male','데빌헌터':_0x283b31(0x174),'블래스터':_0x283b31(0x181),'호크아이':_0x283b31(0xcc),'스카우터':_0x283b31(0x184),'건슬링어':_0x283b31(0x1e7),'바드':'bard','서머너':'summoner','아르카나':_0x283b31(0x130),'소서리스':_0x283b31(0x1a0),'블레이드':'blade','데모닉':'demonic','리퍼':_0x283b31(0x112),'소울이터':_0x283b31(0x285),'도화가':_0x283b31(0x22c),'기상술사':_0x283b31(0x127),'환수사':_0x283b31(0x152),'가디언나이트':_0x283b31(0xd5),'차원술사':_0x283b31(0x1bf)},_0x44313c=_0x1bc562=>{const _0x219757=_0x283b31;try{return JSON[_0x219757(0x224)](localStorage['getItem'](_0x1bc562));}catch(_0x2a6880){return null;}},_0x30db43=(_0x239b1d,_0x3096f1)=>{const _0xf79099=_0x283b31;try{localStorage[_0xf79099(0x1fe)](_0x239b1d,JSON['stringify'](_0x3096f1));}catch(_0x4b703c){}},_0x1fc5df=_0x59b820=>{const _0x2a03c8=_0x283b31,_0x55c33c=_0x44313c(_0x59b820);return Array[_0x2a03c8(0x183)](_0x55c33c)?_0x55c33c:[];},_0x2d2fc7=_0x3dc711=>{const _0x124e5c=_0x283b31,_0x46229b=_0x241b08[String(_0x3dc711||'')['replace'](/\s+/g,'')];return _0x46229b?_0x124e5c(0x10f)+_0x46229b+_0x124e5c(0x28d):'';};function _0x15b495(){}window[_0x283b31(0x117)]=function(_0x7c2d98,_0x57e299){const _0x4a4625=_0x283b31;_0x15b495();const _0x2df7a4=document[_0x4a4625(0x1ca)](_0x4a4625(0x2b3));_0x2df7a4[_0x4a4625(0x132)]='lvr',_0x2df7a4[_0x4a4625(0x257)]='<button\x20type=\x22button\x22\x20class=\x22lvr-btn\x22\x20aria-expanded=\x22false\x22>최근\x20검색\x20<span\x20class=\x22lvr-caret\x22>▼</span></button>'+_0x4a4625(0x2d9)+_0x4a4625(0x2ca)+'<ul\x20class=\x22lvr-items\x22\x20role=\x22listbox\x22></ul>'+_0x4a4625(0x108),_0x7c2d98[_0x4a4625(0x199)](_0x2df7a4);const _0x5efebf=_0x2df7a4[_0x4a4625(0x12d)](_0x4a4625(0x1cf)),_0x5ca506=_0x2df7a4[_0x4a4625(0x12d)](_0x4a4625(0x2a1)),_0x57bfac=_0x2df7a4[_0x4a4625(0x12d)](_0x4a4625(0xc6));let _0x382281='recent';function _0x5148c5(){const _0x7a90cf=_0x4a4625,_0x55311c=_0x1fc5df(_0x145764),_0x2fa21d=new Set(_0x1fc5df(_0x948f17)),_0x5201ba=_0x44313c(_0x1e303a)||{};_0x5ca506[_0x7a90cf(0x1b6)](_0x7a90cf(0x11e))['forEach'](_0x3ef678=>_0x3ef678[_0x7a90cf(0x2d3)]['toggle']('active',_0x3ef678[_0x7a90cf(0x2a8)]['t']===_0x382281));let _0x41ba1d;if(_0x382281==='fav')_0x41ba1d=_0x55311c[_0x7a90cf(0x2d1)]();else{const _0x47669a=_0x1fc5df(_0xc99f49)['map'](_0x22fbbf=>_0x22fbbf&&_0x22fbbf['n'])[_0x7a90cf(0x116)](Boolean)['filter'](_0x16fb85=>!_0x2fa21d['has'](_0x16fb85))[_0x7a90cf(0x2d1)](0x0,_0x576dc3);_0x41ba1d=_0x47669a[_0x7a90cf(0x116)](_0x1c4b02=>_0x55311c['includes'](_0x1c4b02))[_0x7a90cf(0x19f)](_0x47669a[_0x7a90cf(0x116)](_0x47a339=>!_0x55311c[_0x7a90cf(0x114)](_0x47a339)));}_0x57bfac[_0x7a90cf(0x16f)]='';if(!_0x41ba1d['length']){const _0x155b2d=document[_0x7a90cf(0x1ca)]('li');_0x155b2d['className']=_0x7a90cf(0x247),_0x155b2d[_0x7a90cf(0x16f)]=_0x382281===_0x7a90cf(0x259)?'즐겨찾기한\x20캐릭터가\x20없어요':_0x7a90cf(0x2b8),_0x57bfac[_0x7a90cf(0x199)](_0x155b2d);return;}_0x41ba1d[_0x7a90cf(0x20c)](_0x344145=>{const _0x2bdef1=_0x7a90cf,_0x27c88f=_0x55311c['includes'](_0x344145),_0x167447=document[_0x2bdef1(0x1ca)]('li');_0x167447['dataset'][_0x2bdef1(0x103)]=_0x344145,_0x167447[_0x2bdef1(0x1ce)](_0x2bdef1(0x16e),'option');const _0x1c0a86=document['createElement'](_0x2bdef1(0x1c4));_0x1c0a86['type']='button',_0x1c0a86[_0x2bdef1(0x132)]=_0x2bdef1(0xf0)+(_0x27c88f?'\x20on':''),_0x1c0a86['textContent']=_0x27c88f?'★':'☆',_0x1c0a86[_0x2bdef1(0xfa)]=_0x27c88f?_0x2bdef1(0x29b):_0x2bdef1(0x14f),_0x1c0a86[_0x2bdef1(0x2a8)]['act']=_0x2bdef1(0x2b0);const _0x2082ce=document[_0x2bdef1(0x1ca)](_0x2bdef1(0x173));_0x2082ce[_0x2bdef1(0x132)]=_0x2bdef1(0x206),_0x2082ce[_0x2bdef1(0x16f)]=_0x344145;const _0xc08b3e=document[_0x2bdef1(0x1ca)](_0x2bdef1(0x1c4));_0xc08b3e[_0x2bdef1(0x1cc)]=_0x2bdef1(0x1c4),_0xc08b3e[_0x2bdef1(0x132)]=_0x2bdef1(0x289),_0xc08b3e['textContent']='✕',_0xc08b3e[_0x2bdef1(0xfa)]='삭제',_0xc08b3e[_0x2bdef1(0x2a8)]['act']=_0x2bdef1(0x107);const _0x48b1e5=_0x2d2fc7(_0x5201ba[_0x344145]);if(_0x48b1e5){const _0x338f17=document[_0x2bdef1(0x1ca)]('i');_0x338f17[_0x2bdef1(0x132)]=_0x2bdef1(0x12c),_0x338f17[_0x2bdef1(0x24f)]['backgroundImage']=_0x2bdef1(0x2b6)+_0x48b1e5+'\x22)',_0x167447[_0x2bdef1(0x218)](_0x1c0a86,_0x338f17,_0x2082ce,_0xc08b3e);}else _0x167447[_0x2bdef1(0x218)](_0x1c0a86,_0x2082ce,_0xc08b3e);_0x57bfac[_0x2bdef1(0x199)](_0x167447);});}const _0x2b2711=_0xb391df=>{const _0x4e9871=_0x4a4625;_0x5ca506[_0x4e9871(0x1b1)]=!_0xb391df,_0x5efebf[_0x4e9871(0x2d3)][_0x4e9871(0x276)](_0x4e9871(0x1a1),_0xb391df),_0x5efebf['setAttribute'](_0x4e9871(0x1d7),String(_0xb391df));if(_0xb391df)_0x5148c5();};return _0x5efebf[_0x4a4625(0x284)]('click',_0x565cf0=>{const _0x2c55cb=_0x4a4625;_0x565cf0['stopPropagation'](),_0x2b2711(_0x5ca506[_0x2c55cb(0x1b1)]);}),document[_0x4a4625(0x284)]('click',_0xb60745=>{const _0x4ce25a=_0x4a4625;if(!_0xb60745[_0x4ce25a(0x2cb)][_0x4ce25a(0x141)](_0x4ce25a(0x138)))_0x2b2711(![]);}),document[_0x4a4625(0x284)](_0x4a4625(0x1e5),_0x3cc313=>{const _0x58ce9c=_0x4a4625;if(_0x3cc313['key']===_0x58ce9c(0x175))_0x2b2711(![]);}),_0x5ca506[_0x4a4625(0x284)](_0x4a4625(0xe1),_0xfd4be7=>{const _0x1935ba=_0x4a4625,_0x196302=_0xfd4be7[_0x1935ba(0x2cb)][_0x1935ba(0x141)](_0x1935ba(0x2dd));if(_0x196302){if(_0x196302[_0x1935ba(0x2d3)]['contains'](_0x1935ba(0x18c))){_0x382281=_0x196302[_0x1935ba(0x2a8)]['t'],_0x5148c5();return;}if(_0x196302[_0x1935ba(0x2d3)][_0x1935ba(0x14e)](_0x1935ba(0x17b))){if(!confirm(_0x382281===_0x1935ba(0x259)?_0x1935ba(0xe9):_0x1935ba(0x243)))return;if(_0x382281===_0x1935ba(0x259))_0x30db43(_0x145764,[]);else _0x30db43(_0x948f17,Array[_0x1935ba(0xc7)](new Set(_0x1fc5df(_0x948f17)[_0x1935ba(0x19f)](_0x1fc5df(_0xc99f49)[_0x1935ba(0xbd)](_0x100c41=>_0x100c41&&_0x100c41['n'])[_0x1935ba(0x116)](Boolean)))));_0x5148c5();return;}const _0x5d149d=_0x196302[_0x1935ba(0x141)]('li[data-name]');if(!_0x5d149d)return;const _0x3305d3=_0x5d149d[_0x1935ba(0x2a8)][_0x1935ba(0x103)],_0x5dcfae=_0x1fc5df(_0x145764);if(_0x196302[_0x1935ba(0x2a8)][_0x1935ba(0xf2)]===_0x1935ba(0x2b0))_0x30db43(_0x145764,_0x5dcfae[_0x1935ba(0x114)](_0x3305d3)?_0x5dcfae[_0x1935ba(0x116)](_0x36c26=>_0x36c26!==_0x3305d3):[_0x3305d3]['concat'](_0x5dcfae));else{if(_0x196302[_0x1935ba(0x2a8)][_0x1935ba(0xf2)]===_0x1935ba(0x107)){if(_0x382281===_0x1935ba(0x259))_0x30db43(_0x145764,_0x5dcfae[_0x1935ba(0x116)](_0x8b5a20=>_0x8b5a20!==_0x3305d3));else _0x30db43(_0x948f17,Array['from'](new Set(_0x1fc5df(_0x948f17)[_0x1935ba(0x19f)](_0x3305d3))));}}_0x5148c5();return;}const _0x500860=_0xfd4be7['target'][_0x1935ba(0x141)](_0x1935ba(0x28e));if(!_0x500860)return;_0x2b2711(![]),_0x57e299(_0x500860['dataset'][_0x1935ba(0x103)]);}),_0x2df7a4;};}()),(function(){const _0x4f9bb1=_0x6b50;function _0x5b6681(){const _0xc20eb8=_0x6b50;if(!document['body']||!document[_0xc20eb8(0x1e2)][_0xc20eb8(0x2d3)][_0xc20eb8(0x14e)](_0xc20eb8(0x2bc)))return;if(document[_0xc20eb8(0x12d)](_0xc20eb8(0x1b0)))return;const _0x172415=document[_0xc20eb8(0xdd)]('common-shell');if(!_0x172415||!_0x172415['parentNode'])return;const _0x1d7ade=document['createElement'](_0xc20eb8(0x2b3));_0x1d7ade['className']=_0xc20eb8(0x2ad),_0x1d7ade[_0xc20eb8(0x257)]=_0xc20eb8(0xf4);const _0xebf9dc=document[_0xc20eb8(0x1ca)](_0xc20eb8(0x2b3));_0xebf9dc[_0xc20eb8(0x132)]=_0xc20eb8(0x1b4),_0x172415['parentNode']['insertBefore'](_0xebf9dc,_0x172415),_0xebf9dc[_0xc20eb8(0x199)](_0x172415),_0xebf9dc[_0xc20eb8(0x199)](_0x1d7ade);}if(document[_0x4f9bb1(0x1e2)])_0x5b6681();else document['addEventListener']('DOMContentLoaded',_0x5b6681);if(document[_0x4f9bb1(0xc1)]&&!document[_0x4f9bb1(0xc1)][_0x4f9bb1(0x2a8)]['lvsTopAdObs']){document[_0x4f9bb1(0xc1)]['dataset']['lvsTopAdObs']='1';const _0x28f2a9=new MutationObserver(()=>{const _0x4e59f8=_0x4f9bb1;if(document[_0x4e59f8(0x12d)](_0x4e59f8(0x1b0))){_0x28f2a9[_0x4e59f8(0x1ff)]();return;}if(document[_0x4e59f8(0x1e2)]&&document[_0x4e59f8(0x1e2)][_0x4e59f8(0x2d3)][_0x4e59f8(0x14e)](_0x4e59f8(0x2bc))&&document[_0x4e59f8(0xdd)](_0x4e59f8(0x1a4))){_0x5b6681();if(document[_0x4e59f8(0x12d)]('.lvs-top'))_0x28f2a9[_0x4e59f8(0x1ff)]();}});_0x28f2a9[_0x4f9bb1(0x22d)](document[_0x4f9bb1(0xc1)],{'childList':!![],'subtree':!![]}),setTimeout(()=>_0x28f2a9[_0x4f9bb1(0x1ff)](),0x1f40);}}());function loaviewInitShellAndChrome(){const _0x1a3279=_0x6b50,_0x1d59fc=document['getElementById'](_0x1a3279(0x1a4));if(!_0x1d59fc)return;const _0x406a83=location[_0x1a3279(0x2a9)],_0x52b03c=location[_0x1a3279(0x1bb)]==='127.0.0.1'||location['hostname']===_0x1a3279(0x1aa);function _0x59e00f(_0x552cc2){const _0x32bbfd=_0x1a3279;if(_0x552cc2==='/index.html'||_0x552cc2===_0x32bbfd(0x2db))return'/';if(_0x552cc2[_0x32bbfd(0x2c1)]('/index.html'))return _0x552cc2[_0x32bbfd(0x2d1)](0x0,-0xa)+'/';if(_0x552cc2[_0x32bbfd(0x2c1)](_0x32bbfd(0x2db)))return _0x552cc2[_0x32bbfd(0x2d1)](0x0,-0x5)+'/';if(_0x552cc2[_0x32bbfd(0x2c1)](_0x32bbfd(0x11f)))return _0x552cc2[_0x32bbfd(0x2d1)](0x0,-0x5);return _0x552cc2;}const _0x354bde=_0x52b03c?_0x406a83:_0x59e00f(_0x406a83);!_0x52b03c&&_0x354bde!==_0x406a83&&history[_0x1a3279(0x1ab)](null,'',_0x354bde+location[_0x1a3279(0x1af)]+location[_0x1a3279(0x2a3)]);const _0x23dace=Array[_0x1a3279(0xc7)](document['scripts'])[_0x1a3279(0x13e)](_0x41a3aa=>_0x41a3aa['src']['includes'](_0x1a3279(0x15a)))||document[_0x1a3279(0x16d)],_0x798f63=_0x23dace&&_0x23dace[_0x1a3279(0x223)][_0x1a3279(0x114)](_0x1a3279(0x15a))?_0x23dace[_0x1a3279(0x223)][_0x1a3279(0x1c0)](_0x1a3279(0x15a))[0x0]+'/':location[_0x1a3279(0x293)]?location[_0x1a3279(0x293)]+'/':'./',_0x3f4441=_0x52b03c?_0x1a3279(0x11f):'';function _0xc94d1b(_0x5dbfbe){const _0x1824ae=_0x1a3279;if(_0x5dbfbe==='/')return _0x354bde==='/'||_0x354bde===_0x1824ae(0x2db)||_0x354bde===_0x1824ae(0x253);return _0x354bde===_0x5dbfbe||_0x354bde===''[_0x1824ae(0x19f)](_0x5dbfbe,'/')||_0x354bde===''['concat'](_0x5dbfbe,_0x1824ae(0x11f));}const _0x1f4ba3=_0x354bde['includes'](_0x1a3279(0x228)),_0x44deb7=_0xc94d1b(_0x1a3279(0x22a)),_0x1137e6=_0x354bde[_0x1a3279(0x114)](_0x1a3279(0xbb)),_0x5944cc=_0x354bde[_0x1a3279(0x114)]('/class/'),_0x4f549d=_0x354bde[_0x1a3279(0x114)](_0x1a3279(0x186)),_0x45cb33=document[_0x1a3279(0x1e2)]['classList'][_0x1a3279(0x14e)](_0x1a3279(0x1d8)),_0x1d6189=!_0x1f4ba3&&!_0x44deb7&&!_0x1137e6&&_0xc94d1b('/'),_0x4d8f91=_0xc94d1b(_0x1a3279(0x2cf)),_0x4cc841=_0xc94d1b(_0x1a3279(0x2d6)),_0x1bbc8f=_0xc94d1b(_0x1a3279(0x27a)),_0x14f2a9=_0xc94d1b(_0x1a3279(0x172)),_0x5862c2=_0xc94d1b('/dps/belgardin'),_0x212e12=_0xc94d1b(_0x1a3279(0x12f)),_0x41d0b9=_0xc94d1b(_0x1a3279(0x19e)),_0x3203bd=_0xc94d1b(_0x1a3279(0x133)),_0xc1c240=_0xc94d1b(_0x1a3279(0x176)),_0x43d8da=_0xc94d1b('/class/arkPassive'),_0x3420b3=_0xc94d1b(_0x1a3279(0x238)),_0x15d005=_0xc94d1b(_0x1a3279(0x28f)),_0x1d375c=_0xc94d1b('/rank/ranking'),_0x398b93=_0xc94d1b('/rank/tier'),_0x4d09e5=_0xc94d1b('/rank/winrate'),_0x53631c=_0xc94d1b(_0x1a3279(0x168)),_0x5cced6=_0xc94d1b('/rank/history'),_0x38e289=_0xc94d1b('/about')||_0xc94d1b(_0x1a3279(0x2ab))||_0xc94d1b('/privacy'),_0x2b2663=_0x4d8f91||_0x4cc841,_0xc7ada5=_0x1bbc8f||_0x14f2a9||_0x5862c2||_0x212e12||_0x41d0b9,_0x2fd56e=_0x3203bd||_0xc1c240||_0x43d8da,_0x27e483=_0x3420b3||_0x15d005,_0x363610=_0x44deb7||_0x1d375c||_0x398b93||_0x4d09e5||_0x53631c||_0x5cced6||_0x4f549d,_0x3b3c1e=_0x52b03c?''[_0x1a3279(0x19f)](_0x798f63,'index.html'):''[_0x1a3279(0x19f)](_0x798f63),_0x373d37=''['concat'](_0x798f63,'rank')[_0x1a3279(0x19f)](_0x3f4441),_0xe9362c=''['concat'](_0x798f63,'dps/level')[_0x1a3279(0x19f)](_0x3f4441),_0x562fb7=''['concat'](_0x798f63,_0x1a3279(0x188))[_0x1a3279(0x19f)](_0x3f4441),_0x19eb64=''[_0x1a3279(0x19f)](_0x798f63,_0x1a3279(0x26b))[_0x1a3279(0x19f)](_0x3f4441),_0x524bd9=''[_0x1a3279(0x19f)](_0x798f63,_0x1a3279(0x15b))[_0x1a3279(0x19f)](_0x3f4441),_0x1f9769=''[_0x1a3279(0x19f)](_0x798f63,'dps/belgardin')[_0x1a3279(0x19f)](_0x3f4441),_0x1d974e=''[_0x1a3279(0x19f)](_0x798f63,'dps/extreme')['concat'](_0x3f4441),_0x116d1c=['루멘칼리고','가르가디스',_0x1a3279(0x20a),'크라티오스',_0x1a3279(0x2ac),_0x1a3279(0xcb),'소나벨',_0x1a3279(0x2a5),'쿤겔라니움',_0x1a3279(0x2ba),_0x1a3279(0x1bd),'이그렉시온',_0x1a3279(0x1d2),_0x1a3279(0x269),_0x1a3279(0xd9)],_0x2f788b=Date['parse']('2026-07-29T10:00:00+09:00'),_0x42b7e0=0xd;function _0x5c6cc0(_0x4646a7){const _0x2416fe=_0x1a3279,_0xf9c7e8=_0x4646a7!=null?_0x4646a7:Date['now'](),_0x42ccdf=Math['floor']((_0xf9c7e8-_0x2f788b)/(0x7*0x18*0x3c*0x3c*0x3e8)),_0x22c262=((_0x42b7e0+_0x42ccdf)%_0x116d1c[_0x2416fe(0xc2)]+_0x116d1c['length'])%_0x116d1c[_0x2416fe(0xc2)];return _0x116d1c[_0x22c262];}const _0x4c3d65=_0x5c6cc0();window[_0x1a3279(0xe8)]=_0x5c6cc0,window[_0x1a3279(0x16b)]=_0x116d1c;const _0x55b904=''[_0x1a3279(0x19f)](_0x798f63,'dps/guardian')[_0x1a3279(0x19f)](_0x3f4441),_0x188f49=''[_0x1a3279(0x19f)](_0x798f63,_0x1a3279(0xe0))['concat'](_0x3f4441),_0x4e5dd8=''['concat'](_0x798f63,_0x1a3279(0x2d8))[_0x1a3279(0x19f)](_0x3f4441),_0x55f394=''[_0x1a3279(0x19f)](_0x798f63,_0x1a3279(0x210))[_0x1a3279(0x19f)](_0x3f4441),_0x2721c2=''[_0x1a3279(0x19f)](_0x798f63,_0x1a3279(0x1ae))[_0x1a3279(0x19f)](_0x3f4441),_0x2f62ac=''[_0x1a3279(0x19f)](_0x798f63,'class/arkPassive')[_0x1a3279(0x19f)](_0x3f4441),_0x1ab754=''[_0x1a3279(0x19f)](_0x798f63,_0x1a3279(0x2a0))[_0x1a3279(0x19f)](_0x3f4441),_0x457fa6=''[_0x1a3279(0x19f)](_0x798f63,_0x1a3279(0x23f))['concat'](_0x3f4441),_0x4784dd=''[_0x1a3279(0x19f)](_0x798f63,_0x1a3279(0x12a))[_0x1a3279(0x19f)](_0x3f4441),_0x43e041=''['concat'](_0x798f63,_0x1a3279(0xd3))[_0x1a3279(0x19f)](_0x3f4441),_0x1899ab=''['concat'](_0x798f63,_0x1a3279(0x2da))[_0x1a3279(0x19f)](_0x3f4441),_0x1c1a45=''[_0x1a3279(0x19f)](_0x798f63,_0x1a3279(0x1db))['concat'](_0x3f4441),_0x30d05b=''['concat'](_0x798f63,_0x1a3279(0x22e))[_0x1a3279(0x19f)](_0x3f4441),_0x29f9b6=''[_0x1a3279(0x19f)](_0x798f63,_0x1a3279(0x288))[_0x1a3279(0x19f)](_0x3f4441),_0x167ac0=_0x1d6189&&!_0x45cb33,_0x52d8df=_0x1a3279(0x26c),_0x1d7ae3='sb_publishable_XjCVKOZRq1aERqzOGj_tHw_eC4uCXEb',_0x5bbd70='2026-04-07',_0x5d1a78=[_0x1a3279(0x1d5),'SS','SS-','S+','S','S-','A+','A','A-','B+','B','B-','C+','C','C-','D+','D','D-','F+','F','F-'],_0x2a6896=new Set([_0x1a3279(0x1d5),'SS','SS-','S+','S','S-']),_0x1a3697={'SS+':_0x1a3279(0x19c),'SS':_0x1a3279(0x11d),'SS-':_0x1a3279(0x129),'S+':_0x1a3279(0x230),'S':'강한\x20직업을\x20잘\x20골라낸\x20선택','S-':_0x1a3279(0x29e),'A+':_0x1a3279(0xea),'A':_0x1a3279(0x280),'A-':_0x1a3279(0x19d),'B+':'감은\x20있었지만\x20폭발력은\x20약함','B':_0x1a3279(0x232),'B-':_0x1a3279(0x1d3),'C+':_0x1a3279(0x195),'C':_0x1a3279(0x1ad),'C-':'의도는\x20있었지만\x20결과는\x20아쉬움','D+':'의외성은\x20있었지만\x20효율은\x20낮음','D':_0x1a3279(0xde),'D-':'이번\x20흐름과는\x20잘\x20안\x20맞는\x20선택','F+':'낭만은\x20있었던\x20선택','F':_0x1a3279(0x101),'F-':_0x1a3279(0xc0)};function _0x4f0013(){const _0x30ee0a=_0x1a3279;return localStorage[_0x30ee0a(0x207)](_0x30ee0a(0xcd));}function _0x49a087(){const _0x1a72be=_0x1a3279,_0x393fd7=new Date();return''[_0x1a72be(0x19f)](_0x393fd7[_0x1a72be(0x1f0)](),'-')[_0x1a72be(0x19f)](String(_0x393fd7[_0x1a72be(0x272)]()+0x1)[_0x1a72be(0x27d)](0x2,'0'),'-')['concat'](String(_0x393fd7[_0x1a72be(0xf1)]())[_0x1a72be(0x27d)](0x2,'0'));}function _0x27c5b4(_0x1ddefc){const _0x53de06=_0x1a3279;if(!_0x1ddefc)return'';const [_0x335aad,_0x2153ef,_0x4a3d4c]=_0x1ddefc['split']('-');return''[_0x53de06(0x19f)](_0x335aad[_0x53de06(0x2d1)](0x2),'.')[_0x53de06(0x19f)](_0x2153ef,'.')['concat'](_0x4a3d4c);}function _0x344cff(_0x2699f9){const _0x5365ac=_0x1a3279;return String(_0x2699f9||'')[_0x5365ac(0x25b)]()[_0x5365ac(0x17c)]()[_0x5365ac(0x297)](/\s+/g,'')['replace'](/등급/g,'');}function _0x5aa456(_0x21993f){const _0x1a76de=_0x1a3279;return _0x5d1a78[_0x1a76de(0x1e0)](_0x344cff(_0x21993f));}function _0x1521d0(_0x487f7c){return _0x2a6896['has'](_0x344cff(_0x487f7c));}function _0x1eba0c(_0x475dcc){const _0x593544=_0x1a3279,_0x111512=_0x344cff(_0x475dcc);if(_0x111512[_0x593544(0xe4)]('SS'))return'ss';if(_0x111512[_0x593544(0xe4)]('S'))return's';if(_0x111512[_0x593544(0xe4)]('A'))return'a';if(_0x111512[_0x593544(0xe4)]('B'))return'b';if(_0x111512[_0x593544(0xe4)]('C'))return'c';if(_0x111512[_0x593544(0xe4)]('D'))return'd';return'f';}function _0x386b5d(_0x4d86c0){const _0x199a8e=_0x1a3279,_0x460d7b=_0x344cff(_0x4d86c0);if(_0x460d7b[_0x199a8e(0xe4)]('SS'))return _0x199a8e(0x28a);if(_0x460d7b[_0x199a8e(0xe4)]('S'))return _0x199a8e(0x2ce);if(_0x460d7b[_0x199a8e(0xe4)]('A'))return _0x199a8e(0x15c);if(_0x460d7b[_0x199a8e(0xe4)]('B'))return _0x199a8e(0x211);if(_0x460d7b['startsWith']('C'))return'gr-c';if(_0x460d7b[_0x199a8e(0xe4)]('D'))return _0x199a8e(0x123);return'gr-f';}function _0x227c9c(_0x16ccae,_0x7992d){const _0x5586a0=_0x1a3279,_0x1e8eec=_0x344cff(_0x7992d);if(_0x1e8eec[_0x5586a0(0xe4)]('SS')){_0x16ccae['style'][_0x5586a0(0x21b)]='linear-gradient(180deg,\x20rgba(140,110,255,.16),\x20rgba(255,255,255,.02))',_0x16ccae[_0x5586a0(0x24f)][_0x5586a0(0x215)]='rgba(160,130,255,.42)',_0x16ccae[_0x5586a0(0x24f)][_0x5586a0(0x191)]=_0x5586a0(0x20b);return;}if(_0x1e8eec['startsWith']('S')){_0x16ccae[_0x5586a0(0x24f)]['background']='linear-gradient(180deg,\x20rgba(255,215,0,.12),\x20rgba(255,255,255,.02))',_0x16ccae[_0x5586a0(0x24f)][_0x5586a0(0x215)]=_0x5586a0(0x270),_0x16ccae[_0x5586a0(0x24f)][_0x5586a0(0x191)]=_0x5586a0(0x239);return;}if(_0x1e8eec[_0x5586a0(0xe4)]('A')){_0x16ccae['style'][_0x5586a0(0x21b)]=_0x5586a0(0x125),_0x16ccae[_0x5586a0(0x24f)][_0x5586a0(0x215)]=_0x5586a0(0x16c),_0x16ccae[_0x5586a0(0x24f)]['boxShadow']='0\x200\x200\x201px\x20rgba(77,171,247,.08)\x20inset,\x200\x200\x2018px\x20rgba(77,171,247,.10)';return;}if(_0x1e8eec[_0x5586a0(0xe4)]('B')){_0x16ccae['style'][_0x5586a0(0x21b)]='linear-gradient(180deg,\x20rgba(81,207,102,.12),\x20rgba(255,255,255,.02))',_0x16ccae[_0x5586a0(0x24f)]['borderColor']=_0x5586a0(0x13d),_0x16ccae[_0x5586a0(0x24f)][_0x5586a0(0x191)]=_0x5586a0(0x20e);return;}if(_0x1e8eec['startsWith']('C')){_0x16ccae[_0x5586a0(0x24f)]['background']=_0x5586a0(0x1dd),_0x16ccae[_0x5586a0(0x24f)][_0x5586a0(0x215)]=_0x5586a0(0x214),_0x16ccae[_0x5586a0(0x24f)][_0x5586a0(0x191)]='0\x200\x200\x201px\x20rgba(134,142,150,.08)\x20inset,\x200\x200\x2018px\x20rgba(134,142,150,.10)';return;}if(_0x1e8eec[_0x5586a0(0xe4)]('D')){_0x16ccae[_0x5586a0(0x24f)]['background']='linear-gradient(180deg,\x20rgba(255,146,43,.12),\x20rgba(255,255,255,.02))',_0x16ccae['style'][_0x5586a0(0x215)]=_0x5586a0(0x261),_0x16ccae[_0x5586a0(0x24f)]['boxShadow']='0\x200\x200\x201px\x20rgba(255,146,43,.08)\x20inset,\x200\x200\x2018px\x20rgba(255,146,43,.10)';return;}_0x16ccae[_0x5586a0(0x24f)][_0x5586a0(0x21b)]=_0x5586a0(0xcf),_0x16ccae[_0x5586a0(0x24f)][_0x5586a0(0x215)]=_0x5586a0(0x151),_0x16ccae[_0x5586a0(0x24f)][_0x5586a0(0x191)]=_0x5586a0(0xf9);}const _0x31fae4='\x0a\x20\x20\x20\x20<header\x20class=\x22gnb\x22>\x0a\x20\x20\x20\x20\x20\x20<div\x20class=\x22gnb-shell\x22>\x0a\x20\x20\x20\x20\x20\x20\x20\x20<div\x20class=\x22gnb-bar\x22>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<button\x20class=\x22gnb-hamburger\x22\x20id=\x22gnbHamburgerBtn\x22\x20type=\x22button\x22\x20aria-label=\x22메뉴\x20열기\x22\x20aria-expanded=\x22false\x22>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<span></span><span></span><span></span>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20</button>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<div\x20class=\x22gnb-brand\x22>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<a\x20href=\x22'[_0x1a3279(0x19f)](_0x3b3c1e,_0x1a3279(0x1e6))[_0x1a3279(0x19f)](_0x3b3c1e,_0x1a3279(0x264))[_0x1a3279(0x19f)](_0x1d6189||_0x38e289?_0x1a3279(0x2d7):'',_0x1a3279(0x277))[_0x1a3279(0x19f)](_0x2b2663?_0x1a3279(0x2d7):'',_0x1a3279(0x18e))[_0x1a3279(0x19f)](_0xe9362c,'\x22\x20class=\x22gnb-dropdown-link\x20')[_0x1a3279(0x19f)](_0x4d8f91?'active':'',_0x1a3279(0x283))[_0x1a3279(0x19f)](_0x562fb7,_0x1a3279(0x23d))[_0x1a3279(0x19f)](_0x4cc841?'active':'',_0x1a3279(0x166))[_0x1a3279(0x19f)](_0xc7ada5?'active':'',_0x1a3279(0x1b8))[_0x1a3279(0x19f)](_0x19eb64,_0x1a3279(0x23d))[_0x1a3279(0x19f)](_0x1bbc8f?_0x1a3279(0x2d7):'',_0x1a3279(0x190))[_0x1a3279(0x19f)](_0x524bd9,_0x1a3279(0x23d))[_0x1a3279(0x19f)](_0x14f2a9?'active':'','\x22>지평의\x20성당</a>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<a\x20href=\x22')['concat'](_0x1f9769,'\x22\x20class=\x22gnb-dropdown-link\x20')['concat'](_0x5862c2?'active':'','\x22>벨가르딘</a>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<a\x20href=\x22')['concat'](_0x55b904,_0x1a3279(0x23d))[_0x1a3279(0x19f)](_0x212e12?_0x1a3279(0x2d7):'',_0x1a3279(0x14c))['concat'](_0x1d974e,_0x1a3279(0x1fb))[_0x1a3279(0x19f)](_0x41d0b9?_0x1a3279(0x2d7):'',_0x1a3279(0xe6))[_0x1a3279(0x19f)](_0x363610?_0x1a3279(0x2d7):'',_0x1a3279(0x1ee))[_0x1a3279(0x19f)](_0x373d37,_0x1a3279(0x23d))[_0x1a3279(0x19f)](_0x44deb7?'active':'',_0x1a3279(0xf5))['concat'](_0x457fa6,_0x1a3279(0x23d))['concat'](_0x398b93?'active':'',_0x1a3279(0x1df))[_0x1a3279(0x19f)](_0x1ab754,_0x1a3279(0x23d))['concat'](_0x1d375c?'active':'',_0x1a3279(0xdf))[_0x1a3279(0x19f)](_0x4784dd,'\x22\x20class=\x22gnb-dropdown-link\x20')[_0x1a3279(0x19f)](_0x4d09e5?_0x1a3279(0x2d7):'','\x22>직각\x20OP승률표</a>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<a\x20href=\x22')['concat'](_0x43e041,_0x1a3279(0x23d))[_0x1a3279(0x19f)](_0x53631c?'active':'',_0x1a3279(0x2b7))['concat'](_0x1899ab,_0x1a3279(0x23d))[_0x1a3279(0x19f)](_0x5cced6?'active':'',_0x1a3279(0x263))[_0x1a3279(0x19f)](_0x2fd56e?_0x1a3279(0x2d7):'',_0x1a3279(0x18d))[_0x1a3279(0x19f)](_0x55f394,_0x1a3279(0x23d))[_0x1a3279(0x19f)](_0x3203bd?_0x1a3279(0x2d7):'','\x22>시너지표</a>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<a\x20href=\x22')['concat'](_0x2721c2,_0x1a3279(0x23d))[_0x1a3279(0x19f)](_0xc1c240?_0x1a3279(0x2d7):'',_0x1a3279(0x182))[_0x1a3279(0x19f)](_0x2f62ac,_0x1a3279(0x23d))[_0x1a3279(0x19f)](_0x43d8da?'active':'',_0x1a3279(0x140))[_0x1a3279(0x19f)](_0x27e483?'active':'','\x22\x20type=\x22button\x22>편의\x20도구\x20<span\x20class=\x22gnb-caret\x22>▼</span></button>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<div\x20class=\x22gnb-dropdown\x22>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<a\x20href=\x22')[_0x1a3279(0x19f)](_0x188f49,_0x1a3279(0x23d))[_0x1a3279(0x19f)](_0x3420b3?'active':'',_0x1a3279(0x155))[_0x1a3279(0x19f)](_0x4e5dd8,_0x1a3279(0x23d))[_0x1a3279(0x19f)](_0x15d005?'active':'',_0x1a3279(0x137))['concat'](_0x373d37,_0x1a3279(0x262))[_0x1a3279(0x19f)](_0x3b3c1e,_0x1a3279(0x18b))['concat'](_0x1d6189||_0x38e289?_0x1a3279(0x2d7):'',_0x1a3279(0x14a))[_0x1a3279(0x19f)](_0xe9362c,_0x1a3279(0x2be))['concat'](_0x4d8f91?_0x1a3279(0x2d7):'','\x22>레벨별\x20보기</a>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<a\x20href=\x22')[_0x1a3279(0x19f)](_0x562fb7,_0x1a3279(0x2be))[_0x1a3279(0x19f)](_0x4cc841?_0x1a3279(0x2d7):'',_0x1a3279(0x10d))[_0x1a3279(0x19f)](_0x19eb64,_0x1a3279(0x2be))['concat'](_0x1bbc8f?_0x1a3279(0x2d7):'',_0x1a3279(0xf6))['concat'](_0x524bd9,_0x1a3279(0x2be))['concat'](_0x14f2a9?_0x1a3279(0x2d7):'',_0x1a3279(0x2b2))['concat'](_0x1f9769,_0x1a3279(0x2be))[_0x1a3279(0x19f)](_0x5862c2?_0x1a3279(0x2d7):'',_0x1a3279(0x22f))['concat'](_0x55b904,_0x1a3279(0x2be))['concat'](_0x212e12?_0x1a3279(0x2d7):'',_0x1a3279(0x298))[_0x1a3279(0x19f)](_0x1d974e,_0x1a3279(0x162))['concat'](_0x41d0b9?_0x1a3279(0x2d7):'','\x22>익스트림</a>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20</div>\x0a\x20\x20\x20\x20\x20\x20\x20\x20</div>\x0a\x20\x20\x20\x20\x20\x20\x20\x0a\x20\x20\x20\x20\x20\x20\x20\x20<div\x20class=\x22gnb-drawer-group\x22>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<div\x20class=\x22gnb-drawer-group-title\x22>직각\x20토너먼트</div>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<div\x20class=\x22gnb-drawer-links-grid\x22>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<a\x20href=\x22')[_0x1a3279(0x19f)](_0x373d37,_0x1a3279(0x2be))[_0x1a3279(0x19f)](_0x44deb7?'active':'',_0x1a3279(0x1c8))[_0x1a3279(0x19f)](_0x457fa6,_0x1a3279(0x2be))[_0x1a3279(0x19f)](_0x398b93?_0x1a3279(0x2d7):'',_0x1a3279(0x260))[_0x1a3279(0x19f)](_0x1ab754,_0x1a3279(0x2be))[_0x1a3279(0x19f)](_0x1d375c?'active':'',_0x1a3279(0xd6))[_0x1a3279(0x19f)](_0x4784dd,_0x1a3279(0x2be))[_0x1a3279(0x19f)](_0x4d09e5?_0x1a3279(0x2d7):'',_0x1a3279(0xfb))['concat'](_0x43e041,'\x22\x20class=\x22gnb-drawer-link\x20')['concat'](_0x53631c?'active':'','\x22>우승자\x20분석</a>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<a\x20href=\x22')[_0x1a3279(0x19f)](_0x1899ab,_0x1a3279(0x2be))[_0x1a3279(0x19f)](_0x5cced6?_0x1a3279(0x2d7):'',_0x1a3279(0x27c))[_0x1a3279(0x19f)](_0x55f394,'\x22\x20class=\x22gnb-drawer-link\x20')[_0x1a3279(0x19f)](_0x3203bd?_0x1a3279(0x2d7):'',_0x1a3279(0x21d))[_0x1a3279(0x19f)](_0x2721c2,_0x1a3279(0x2be))[_0x1a3279(0x19f)](_0xc1c240?_0x1a3279(0x2d7):'',_0x1a3279(0xbe))['concat'](_0x2f62ac,_0x1a3279(0x2be))[_0x1a3279(0x19f)](_0x43d8da?_0x1a3279(0x2d7):'',_0x1a3279(0x226))[_0x1a3279(0x19f)](_0x188f49,_0x1a3279(0x2be))[_0x1a3279(0x19f)](_0x3420b3?_0x1a3279(0x2d7):'','\x22>경매\x20계산기</a>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<a\x20href=\x22')[_0x1a3279(0x19f)](_0x4e5dd8,_0x1a3279(0x2be))['concat'](_0x15d005?_0x1a3279(0x2d7):'',_0x1a3279(0xe7)),_0x5af5e4=_0x1a3279(0x2aa)[_0x1a3279(0x19f)](_0xe9362c,'\x22\x20class=\x22qm-item\x22><div\x20class=\x22qm-icon\x22>💠</div><div\x20class=\x22qm-label\x22>레벨별<br>잔혈컷</div></a>\x0a\x20\x20\x20\x20\x20\x20\x20\x20<a\x20href=\x22')['concat'](_0x1f9769,_0x1a3279(0x222))[_0x1a3279(0x19f)](_0x2721c2,_0x1a3279(0xec))[_0x1a3279(0x19f)](_0x373d37,'\x22\x20class=\x22qm-item\x22><div\x20class=\x22qm-icon\x22>🏆</div><div\x20class=\x22qm-label\x22>직각<br>토너먼트</div></a>\x0a\x20\x20\x20\x20\x20\x20\x20\x20<a\x20href=\x22')[_0x1a3279(0x19f)](_0x4e5dd8,_0x1a3279(0x24d))[_0x1a3279(0x19f)](_0x188f49,'\x22\x20class=\x22qm-item\x22><div\x20class=\x22qm-icon\x22>🔨</div><div\x20class=\x22qm-label\x22>경매계산기</div></a>\x0a\x20\x20\x20\x20\x20\x20</div>\x0a\x20\x20\x20\x20</nav>\x0a\x20\x20\x20\x20<div\x20class=\x22divider\x20common-divider-bottom\x22\x20style=\x22margin-top:20px;\x22><hr\x20class=\x22divider-line\x22></div>\x0a\x20\x20'),_0x330d17=_0x1a3279(0x12b)[_0x1a3279(0x19f)](_0x1c1a45,'\x22\x20style=\x22color:\x20#384967;\x20text-decoration:\x20none;\x20margin-right:\x208px;\x20border-bottom:\x201px\x20solid\x20#233044;\x22>사이트\x20소개</a>\x20|\x0a\x20\x20\x20\x20\x20\x20<a\x20href=\x22')[_0x1a3279(0x19f)](_0x30d05b,'\x22\x20style=\x22color:\x20#384967;\x20text-decoration:\x20none;\x20margin:\x200\x208px;\x20border-bottom:\x201px\x20solid\x20#233044;\x22>이용\x20가이드</a>\x20|\x0a\x20\x20\x20\x20\x20\x20<a\x20href=\x22')[_0x1a3279(0x19f)](_0x29f9b6,'\x22\x20style=\x22color:\x20#384967;\x20text-decoration:\x20none;\x20margin:\x200\x208px;\x20border-bottom:\x201px\x20solid\x20#233044;\x22>개인정보처리방침</a>\x20|\x0a\x20\x20\x20\x20\x20\x20<a\x20href=\x22#\x22\x20data-open-inquiry\x20style=\x22color:\x20#384967;\x20text-decoration:\x20none;\x20margin:\x200\x208px;\x20border-bottom:\x201px\x20solid\x20#233044;\x22>간편문의</a>\x20|\x0a<a\x20href=\x22')[_0x1a3279(0x19f)](_0x798f63,_0x1a3279(0x219))[_0x1a3279(0x19f)](_0x3f4441,'\x22\x20style=\x22color:\x20#384967;\x20text-decoration:\x20none;\x20margin:\x200\x208px;\x20border-bottom:\x201px\x20solid\x20#233044;\x22>문의\x20페이지</a>\x20|\x0a<a\x20href=\x22mailto:dnjswjd10041@gmail.com\x22\x20style=\x22color:\x20#384967;\x20text-decoration:\x20none;\x20margin-left:\x208px;\x20border-bottom:\x201px\x20solid\x20#233044;\x22>이메일\x20문의</a>\x0a\x20\x20\x20\x20</div>\x0a\x20\x20</div>\x0a');function _0x658e9d(){const _0x3d9437=_0x1a3279;if(document[_0x3d9437(0x12d)](_0x3d9437(0x29a)))return;const _0x587e3b=document[_0x3d9437(0x1ca)](_0x3d9437(0x2af));_0x587e3b[_0x3d9437(0x1cc)]='module',_0x587e3b['src']=''[_0x3d9437(0x19f)](_0x798f63,_0x3d9437(0x28c)),_0x587e3b[_0x3d9437(0x1ce)](_0x3d9437(0x2cd),_0x3d9437(0x267)),document[_0x3d9437(0x1e2)][_0x3d9437(0x199)](_0x587e3b);}_0x658e9d();const _0x2824c6='<div\x20class=\x22common-aurora\x22></div>';_0x1d59fc['dataset'][_0x1a3279(0x2c5)]==='1'&&_0x1d59fc[_0x1a3279(0x12d)](_0x1a3279(0x252))?_0x167ac0&&!document['querySelector'](_0x1a3279(0xe3))&&!document[_0x1a3279(0x12d)](_0x1a3279(0xdb))&&_0x1d59fc[_0x1a3279(0x24c)]('beforeend',_0x5af5e4):_0x1d59fc['innerHTML']=_0x2824c6+_0x31fae4+(_0x167ac0&&!document['querySelector'](_0x1a3279(0xe3))?_0x5af5e4:'');(function _0x464b6f(){const _0x38bc12=_0x1a3279;if(!_0x1d6189)return;const _0x3cfbf1=document[_0x38bc12(0xdd)](_0x38bc12(0x167));if(!_0x3cfbf1||_0x3cfbf1['parentNode']&&_0x3cfbf1[_0x38bc12(0xd4)]['classList'][_0x38bc12(0x14e)](_0x38bc12(0x2c9)))return;const _0x31ce69=document['createElement']('div');_0x31ce69[_0x38bc12(0x132)]=_0x38bc12(0x2c9),_0x3cfbf1[_0x38bc12(0xd4)][_0x38bc12(0x1b2)](_0x31ce69,_0x3cfbf1),_0x31ce69[_0x38bc12(0x199)](_0x3cfbf1);const _0x4f5a41=_0x3cfbf1['closest']('.lv-hero-in');if(_0x4f5a41)_0x4f5a41[_0x38bc12(0x24f)]['maxWidth']=_0x38bc12(0x1f9);window[_0x38bc12(0x117)](_0x31ce69,_0x532726=>{const _0x288d35=_0x38bc12;location['href']=_0x798f63+_0x288d35(0x113)+_0x3f4441+_0x288d35(0x27e)+encodeURIComponent(_0x532726);});}(),function _0x3a363f(){const _0x51b022=_0x1a3279,_0x4e1192=location[_0x51b022(0x2a9)][_0x51b022(0x11c)](),_0x379e3d=_0x1d6189||document[_0x51b022(0x1e2)]['hasAttribute']('data-no-subhero')||document['getElementById'](_0x51b022(0x167));if(_0x379e3d)return;const _0x3a2c03=/\/character(\.html)?\/?$/[_0x51b022(0x118)](_0x4e1192),_0x497b9f=document[_0x51b022(0x1e2)]['classList'][_0x51b022(0x14e)](_0x51b022(0x2bc)),_0x2ad95f=_0x798f63+_0x51b022(0x113)+_0x3f4441+_0x51b022(0x27e);if(_0x497b9f){_0x547ffd();return;}let _0x3e91c4=document[_0x51b022(0xdd)]('lvBanner');!_0x3e91c4&&(_0x3e91c4=document[_0x51b022(0x1ca)]('div'),_0x3e91c4[_0x51b022(0x132)]=_0x51b022(0xfe),_0x3e91c4['id']=_0x51b022(0x1d1),_0x3e91c4['setAttribute'](_0x51b022(0xce),_0x51b022(0x267)),_0x3e91c4[_0x51b022(0x257)]='<div\x20class=\x22lv-banner-layer\x22></div><div\x20class=\x22lv-banner-layer\x22></div>',document[_0x51b022(0x1e2)][_0x51b022(0x1b2)](_0x3e91c4,document[_0x51b022(0x1e2)][_0x51b022(0x16a)]));if(_0x3a2c03){const _0x1d0766=_0x497d6f=>!_0x497d6f||_0x497d6f===_0x51b022(0x194)||/rgba\(\s*0\s*,\s*0\s*,\s*0\s*,\s*0\s*\)/[_0x51b022(0x118)](_0x497d6f),_0xbfde1b=getComputedStyle(document['body']),_0x3d8756=getComputedStyle(document[_0x51b022(0xc1)]),_0x59bcc1=document[_0x51b022(0xc1)][_0x51b022(0x24f)];(!_0x1d0766(_0xbfde1b[_0x51b022(0x24b)])||_0xbfde1b['backgroundImage']!==_0x51b022(0x1eb))&&(_0x1d0766(_0x3d8756[_0x51b022(0x24b)])&&_0x3d8756['backgroundImage']===_0x51b022(0x1eb)&&(_0x59bcc1[_0x51b022(0x24b)]=_0xbfde1b[_0x51b022(0x24b)],_0xbfde1b[_0x51b022(0x244)]!==_0x51b022(0x1eb)&&(_0x59bcc1[_0x51b022(0x244)]=_0xbfde1b['backgroundImage'],_0x59bcc1[_0x51b022(0x18a)]=_0xbfde1b['backgroundSize'],_0x59bcc1[_0x51b022(0x21c)]=_0xbfde1b[_0x51b022(0x21c)],_0x59bcc1['backgroundRepeat']=_0xbfde1b['backgroundRepeat'],_0x59bcc1[_0x51b022(0x1a9)]=_0xbfde1b[_0x51b022(0x1a9)])),document[_0x51b022(0x1e2)]['style']['background']=_0x51b022(0x194));}(function(){const _0x55ffd5=_0x51b022,_0x133569=_0x481100=>!_0x481100||_0x481100==='transparent'||/rgba\(\s*0\s*,\s*0\s*,\s*0\s*,\s*0\s*\)/[_0x55ffd5(0x118)](_0x481100);let _0x36fcef=getComputedStyle(document[_0x55ffd5(0x1e2)])[_0x55ffd5(0x24b)];if(_0x133569(_0x36fcef))_0x36fcef=getComputedStyle(document[_0x55ffd5(0xc1)])[_0x55ffd5(0x24b)];if(!_0x133569(_0x36fcef))_0x3e91c4[_0x55ffd5(0x24f)][_0x55ffd5(0x242)](_0x55ffd5(0x246),_0x36fcef);}());const _0x13b95c={'serka':0x2,'cathedral':0x2,'belgardin':0x2,'extreme':0x2,'guardian':0x1},_0x8f0b1c=_0x4e1192[_0x51b022(0x1b3)](/\/dps\/([a-z0-9_-]+)(?:\.html)?\/?$/),_0x5c05f7=_0x8f0b1c&&_0x13b95c[_0x8f0b1c[0x1]]?_0x8f0b1c[0x1]:null,_0x514383=_0x798f63+_0x51b022(0x204),_0x519ed3=_0x2c220f=>_0x2c220f>=0x5&&_0x2c220f<0x9?0x3:_0x2c220f>=0x9&&_0x2c220f<0xf?0x1:_0x2c220f>=0xf&&_0x2c220f<0x12?0x5:_0x2c220f>=0x12&&_0x2c220f<0x14?0x4:_0x2c220f>=0x14?0x2:0x6,_0x49e0f1=_0x3e91c4[_0x51b022(0x1b6)]('.lv-banner-layer');let _0x234ec7='',_0x3e9d5d=0x0;function _0x4b94a6(_0x31a5cd,_0x4f2d7a){const _0x749981=_0x51b022;if(_0x31a5cd===_0x234ec7)return;const _0x22c7b2=new Image();_0x22c7b2[_0x749981(0x23b)]=function(){const _0x3a5ce4=_0x749981,_0x5a8cbb=_0x49e0f1[_0x3e9d5d?0x0:0x1],_0x47a779=_0x49e0f1[_0x3e9d5d];_0x5a8cbb[_0x3a5ce4(0x24f)]['backgroundImage']=_0x3a5ce4(0x2b6)+_0x31a5cd+'\x22)',_0x5a8cbb[_0x3a5ce4(0x2d3)]['add']('on');if(_0x234ec7)_0x47a779['classList'][_0x3a5ce4(0x23c)]('on');_0x3e9d5d=_0x3e9d5d?0x0:0x1,_0x234ec7=_0x31a5cd;};if(_0x4f2d7a)_0x22c7b2[_0x749981(0x279)]=_0x4f2d7a;_0x22c7b2[_0x749981(0x223)]=_0x31a5cd;}const _0x570877=()=>_0x4b94a6(_0x514383+_0x519ed3(new Date()[_0x51b022(0x2bd)]())+'.webp');if(_0x5c05f7){const _0x23da69=0x1+Math['floor'](Math[_0x51b022(0x2c6)]()*_0x13b95c[_0x5c05f7]);_0x4b94a6(_0x798f63+'img/'+_0x5c05f7+'-'+_0x23da69+'.webp',()=>{_0x570877(),setInterval(_0x570877,0xea60);});}else _0x570877(),setInterval(_0x570877,0xea60);let _0x2f4158=document[_0x51b022(0x12d)]('.lvs-hero');!_0x2f4158&&(_0x2f4158=document[_0x51b022(0x1ca)](_0x51b022(0x27f)),_0x2f4158['className']=_0x51b022(0xfc),_0x2f4158[_0x51b022(0x257)]=_0x51b022(0x14d)+'<div\x20class=\x22lvs-search-row\x22>'+_0x51b022(0xbf)+_0x51b022(0x1f2)+'<span\x20class=\x22lvs-kbd\x22>Ctrl\x20K</span><button\x20type=\x22submit\x22>조회</button></form>'+'<div\x20class=\x22lvs-recent-host\x22\x20id=\x22lvsRecentHost\x22></div></div>',_0x1d59fc[_0x51b022(0x21f)](_0x51b022(0x299),_0x2f4158));_0x2f4158['classList'][_0x51b022(0x1a5)](_0x51b022(0x208));if(_0x3a2c03){const _0x486205=_0x2f4158[_0x51b022(0x12d)](_0x51b022(0x1b9)),_0x1d9ea0=_0x2f4158[_0x51b022(0x12d)](_0x51b022(0x1d6)),_0x1db6aa=document[_0x51b022(0xdd)](_0x51b022(0x192));if(_0x486205&&!_0x486205[_0x51b022(0x141)]('.lvs-search-row')){const _0x4553a0=document[_0x51b022(0x1ca)]('div');_0x4553a0['className']=_0x51b022(0x2c9),_0x486205['parentNode'][_0x51b022(0x1b2)](_0x4553a0,_0x486205),_0x4553a0['appendChild'](_0x486205);if(_0x1db6aa)_0x4553a0['appendChild'](_0x1db6aa);else{if(_0x1d9ea0)_0x4553a0[_0x51b022(0x199)](_0x1d9ea0);}}else _0x1db6aa&&_0x1d9ea0&&!_0x1d9ea0[_0x51b022(0x14e)](_0x1db6aa)&&_0x1d9ea0[_0x51b022(0x1da)](_0x1db6aa);}else{const _0x2ab96c=_0x2f4158[_0x51b022(0x12d)](_0x51b022(0x1b9));let _0x2854a4=_0x2f4158[_0x51b022(0x12d)](_0x51b022(0x1d6));if(!_0x2854a4&&_0x2ab96c&&!_0x2ab96c[_0x51b022(0x141)]('.lvs-search-row')){const _0x57d80b=document['createElement'](_0x51b022(0x2b3));_0x57d80b[_0x51b022(0x132)]=_0x51b022(0x2c9),_0x2ab96c[_0x51b022(0xd4)][_0x51b022(0x1b2)](_0x57d80b,_0x2ab96c),_0x57d80b[_0x51b022(0x199)](_0x2ab96c),_0x2854a4=document[_0x51b022(0x1ca)](_0x51b022(0x2b3)),_0x2854a4['id']=_0x51b022(0xc4),_0x2854a4[_0x51b022(0x132)]=_0x51b022(0x221),_0x57d80b[_0x51b022(0x199)](_0x2854a4);}_0x2854a4&&!_0x2854a4['dataset']['mounted']&&window[_0x51b022(0x117)]&&(_0x2854a4['dataset'][_0x51b022(0x169)]='1',window['loaviewMountRecent'](_0x2854a4,_0x297710=>{const _0x2f0d97=_0x51b022;location[_0x2f0d97(0x18f)]=_0x2ad95f+encodeURIComponent(_0x297710);}));}const _0x2bc1fd=_0x2f4158[_0x51b022(0x12d)](_0x51b022(0x1c3));if(_0x3a2c03)try{const _0x5da02a=new URLSearchParams(location[_0x51b022(0x1af)])[_0x51b022(0x19b)](_0x51b022(0x103));if(_0x5da02a)_0x2bc1fd['value']=_0x5da02a;}catch(_0x24f4ae){}!_0x2f4158[_0x51b022(0x2a8)][_0x51b022(0xe5)]&&(_0x2f4158[_0x51b022(0x2a8)]['lvsBound']='1',_0x2f4158[_0x51b022(0x12d)](_0x51b022(0x1b9))[_0x51b022(0x284)](_0x51b022(0x21a),function(_0x35b287){const _0x383465=_0x51b022;_0x35b287[_0x383465(0x163)]();const _0x400acd=_0x2bc1fd[_0x383465(0x147)][_0x383465(0x25b)]();if(!_0x400acd){_0x2bc1fd[_0x383465(0x1ec)]();return;}const _0x4ae897=document['getElementById']('q'),_0x5678a7=document[_0x383465(0xdd)]('btn');if(_0x3a2c03&&_0x4ae897&&_0x5678a7){_0x4ae897['value']=_0x400acd,_0x5678a7[_0x383465(0xe1)]();return;}location['href']=_0x2ad95f+encodeURIComponent(_0x400acd);}),_0x3a2c03&&setInterval(()=>{const _0x356808=_0x51b022,_0x2ec938=document[_0x356808(0xdd)]('q');if(_0x2ec938&&document[_0x356808(0x1fa)]!==_0x2bc1fd&&_0x2ec938[_0x356808(0x147)]&&_0x2ec938[_0x356808(0x147)]!==_0x2bc1fd[_0x356808(0x147)])_0x2bc1fd['value']=_0x2ec938[_0x356808(0x147)];},0x1f4),document['addEventListener'](_0x51b022(0x1e5),function(_0x22c52f){const _0x1fbe69=_0x51b022;(_0x22c52f[_0x1fbe69(0x2a4)]||_0x22c52f[_0x1fbe69(0xca)])&&_0x22c52f[_0x1fbe69(0x26d)][_0x1fbe69(0x11c)]()==='k'&&(_0x22c52f[_0x1fbe69(0x163)](),_0x2bc1fd['focus'](),_0x2bc1fd[_0x1fbe69(0x294)]());}));if(document[_0x51b022(0x1e2)][_0x51b022(0x2d3)]['contains'](_0x51b022(0x1d8))||_0x3a2c03){const _0x54e5a9=document[_0x51b022(0x1ca)](_0x51b022(0x2b3));_0x54e5a9[_0x51b022(0x132)]=_0x51b022(0x10b),_0x54e5a9['id']=_0x51b022(0x1f6),_0x2f4158[_0x51b022(0x21f)](_0x51b022(0x299),_0x54e5a9);if(!document[_0x51b022(0x12d)](_0x51b022(0x248))&&(_0x3a2c03||document[_0x51b022(0x12d)]('.hero-arc-grid,\x20.hero-arc-passive,\x20.synergy-hero,\x20.ranking-hero,\x20.tier-hero,\x20.winrate-hero,\x20.history-hero,\x20.classwin-hero,\x20.tournament-hero,\x20.market-hero'))){const _0x5b7f20=document['createElement'](_0x51b022(0x2b3));_0x5b7f20['id']=_0x51b022(0x106),_0x5b7f20[_0x51b022(0x132)]=_0x51b022(0x216),_0x5b7f20[_0x51b022(0x24f)][_0x51b022(0x233)]=_0x51b022(0x1cd),_0x54e5a9['appendChild'](_0x5b7f20);}let _0x41b2e8=![];function _0x378ea3(){const _0x591aa9=_0x51b022;if(_0x41b2e8)return;const _0x433e9d=document['querySelector'](_0x591aa9(0x248));if(!_0x433e9d)return;_0x41b2e8=!![];const _0x16f9d7=_0x433e9d['nextElementSibling'];if(_0x16f9d7&&_0x16f9d7[_0x591aa9(0x2d3)][_0x591aa9(0x14e)]('divider'))_0x16f9d7[_0x591aa9(0x24f)]['display']=_0x591aa9(0x1eb);_0x54e5a9[_0x591aa9(0x199)](_0x433e9d);try{if(window[_0x591aa9(0x1a2)])window['loaviewMountCenterTopAd'](_0x433e9d);else{if(window[_0x591aa9(0x202)])window['loaviewDisplayCenterTopAd'](_0x433e9d);}}catch(_0x690b2b){}}new MutationObserver(_0x378ea3)['observe'](document['body'],{'childList':!![],'subtree':!![]}),_0x378ea3(),setTimeout(_0x378ea3,0x320),setTimeout(_0x378ea3,0x7d0);}(function _0x4f5161(){const _0x2fdf93=_0x51b022,_0x2e6478=document[_0x2fdf93(0x1e2)];if(!_0x2e6478['classList'][_0x2fdf93(0x14e)](_0x2fdf93(0x139))&&!_0x2e6478[_0x2fdf93(0x2d3)][_0x2fdf93(0x14e)]('tournament-start-page'))return;if(document[_0x2fdf93(0x12d)]('.lvm'))return;const _0x29bc86=document[_0x2fdf93(0x12d)](_0x2fdf93(0x291));if(!_0x29bc86)return;const _0x2afad9=_0x3052a4=>_0x3052a4?_0x3052a4[_0x2fdf93(0x16f)]['replace'](/\s+/g,'\x20')[_0x2fdf93(0x25b)]():'',_0x46bfe4=_0x29bc86[_0x2fdf93(0x12d)]('[class*=\x22hero-title\x22]'),_0x3cc942=_0x29bc86['querySelector'](_0x2fdf93(0x156));if(!_0x46bfe4)return;const _0x38d0f4=(_0x4e1192['split']('/')['pop']()||'')[_0x2fdf93(0x297)](/\.html$/,''),_0x5aaee1={'rank':['토너먼트','⚔️'],'ranking':[_0x2fdf93(0x273),'🏆'],'tier':[_0x2fdf93(0x145),'📋'],'winrate':[_0x2fdf93(0x1c5),'📊'],'history':[_0x2fdf93(0x159),'📈'],'class-win':[_0x2fdf93(0x1fc),'🥧']},_0x4b8c79=_0x5aaee1[_0x38d0f4]||(_0x2e6478[_0x2fdf93(0x2d3)][_0x2fdf93(0x14e)](_0x2fdf93(0x21e))?_0x5aaee1['rank']:['','✦']),_0x3d48f3=document[_0x2fdf93(0x1ca)](_0x2fdf93(0x27f));_0x3d48f3[_0x2fdf93(0x132)]=_0x2fdf93(0xe2);const _0x2d6db6=_0x34df07=>_0x34df07['replace'](/[&<>"]/g,_0x25a115=>({'&':'&amp;','<':_0x2fdf93(0x1c6),'>':'&gt;','\x22':_0x2fdf93(0x15d)}[_0x25a115]));let _0x397eb2=_0x2fdf93(0x1bc);if(_0x4b8c79[0x0])_0x397eb2+=_0x2fdf93(0x12e)+_0x2d6db6(_0x4b8c79[0x0])+'</span><span\x20class=\x22lvm-div\x22></span>';_0x397eb2+=_0x2fdf93(0x187)+_0x4b8c79[0x1]+_0x2fdf93(0x2d4)+_0x2d6db6(_0x2afad9(_0x46bfe4))+_0x2fdf93(0x1cb);const _0x3d43c8=Array[_0x2fdf93(0xc7)](_0x29bc86[_0x2fdf93(0x1b6)]('[class*=\x22stat-card\x22],\x20.tournament-stat'));_0x3d43c8['length']&&(_0x397eb2+=_0x2fdf93(0x268),_0x3d43c8[_0x2fdf93(0x20c)](_0x43d8c4=>{const _0x1e1b14=_0x2fdf93,_0x1671ac=_0x2afad9(_0x43d8c4['querySelector'](_0x1e1b14(0x282))),_0x46626a=_0x2afad9(_0x43d8c4[_0x1e1b14(0x12d)](_0x1e1b14(0x185)));if(_0x1671ac||_0x46626a)_0x397eb2+=_0x1e1b14(0x22b)+_0x2d6db6(_0x1671ac)+_0x1e1b14(0x20f)+_0x2d6db6(_0x46626a)+_0x1e1b14(0x1cb);}),_0x397eb2+='</div>');_0x397eb2+='</div>';const _0x528c5a=_0x2afad9(_0x3cc942);if(_0x528c5a)_0x397eb2+='<div\x20class=\x22lvm-intro\x22><span>'+_0x2d6db6(_0x528c5a)+_0x2fdf93(0x1cb);const _0x46229a=Array['from'](_0x29bc86['querySelectorAll'](_0x2fdf93(0x10a)))[_0x2fdf93(0xbd)](_0x2afad9)['filter'](Boolean);if(_0x46229a[_0x2fdf93(0xc2)])_0x397eb2+=_0x2fdf93(0x237)+_0x46229a[_0x2fdf93(0xbd)](_0x59b2c2=>_0x2fdf93(0x104)+_0x2d6db6(_0x59b2c2)+_0x2fdf93(0x1be))[_0x2fdf93(0x1dc)]('')+_0x2fdf93(0x290);_0x3d48f3[_0x2fdf93(0x257)]=_0x397eb2,_0x29bc86[_0x2fdf93(0x21f)](_0x2fdf93(0x158),_0x3d48f3);}());function _0x400f38(){const _0x56e65c=_0x51b022;if(!document[_0x56e65c(0x12d)](_0x56e65c(0x28b)))return;document[_0x56e65c(0x1b6)](_0x56e65c(0x2cc))[_0x56e65c(0x20c)](_0x3c6d3c=>{const _0x541a10=_0x56e65c,_0x517281=_0x3c6d3c[_0x541a10(0x16f)][_0x541a10(0x25b)]();if(!/^PRECISION/i[_0x541a10(0x118)](_0x517281))return;_0x3c6d3c[_0x541a10(0x16f)]=/LEVEL/i['test'](_0x517281)?_0x541a10(0x2a7):_0x541a10(0x144);});}new MutationObserver(_0x400f38)[_0x51b022(0x22d)](document[_0x51b022(0x1e2)],{'childList':!![],'subtree':!![]}),_0x400f38();function _0x547ffd(){const _0x360500=_0x51b022;document[_0x360500(0x1e2)][_0x360500(0x2d3)][_0x360500(0x1a5)]('lvs-topad-page');let _0x518532=document[_0x360500(0xdd)]('lvBanner');!_0x518532&&(_0x518532=document['createElement'](_0x360500(0x2b3)),_0x518532[_0x360500(0x132)]=_0x360500(0xfe),_0x518532['id']='lvBanner',_0x518532[_0x360500(0x1ce)](_0x360500(0xce),_0x360500(0x267)),_0x518532[_0x360500(0x257)]=_0x360500(0x1f4),document[_0x360500(0x1e2)]['insertBefore'](_0x518532,document['body']['firstChild']));if(!document['documentElement']['dataset'][_0x360500(0x1de)]){const _0x106b67=_0x159a26=>!_0x159a26||_0x159a26==='transparent'||/rgba\(\s*0\s*,\s*0\s*,\s*0\s*,\s*0\s*\)/[_0x360500(0x118)](_0x159a26),_0x3c980d=getComputedStyle(document[_0x360500(0x1e2)]),_0x5e2fd6=getComputedStyle(document[_0x360500(0xc1)]),_0x21cc2c=document['documentElement'][_0x360500(0x24f)];let _0x2d93fb=!_0x106b67(_0x3c980d[_0x360500(0x24b)])?_0x3c980d[_0x360500(0x24b)]:_0x5e2fd6['backgroundColor'];(!_0x106b67(_0x3c980d[_0x360500(0x24b)])||_0x3c980d['backgroundImage']!==_0x360500(0x1eb))&&(_0x106b67(_0x5e2fd6[_0x360500(0x24b)])&&_0x5e2fd6[_0x360500(0x244)]===_0x360500(0x1eb)&&(_0x21cc2c['backgroundColor']=_0x3c980d[_0x360500(0x24b)],_0x3c980d[_0x360500(0x244)]!==_0x360500(0x1eb)&&(_0x21cc2c['backgroundImage']=_0x3c980d[_0x360500(0x244)],_0x21cc2c[_0x360500(0x18a)]=_0x3c980d['backgroundSize'],_0x21cc2c['backgroundPosition']=_0x3c980d['backgroundPosition'],_0x21cc2c[_0x360500(0x241)]=_0x3c980d[_0x360500(0x241)],_0x21cc2c['backgroundAttachment']=_0x3c980d[_0x360500(0x1a9)])),document[_0x360500(0x1e2)]['style'][_0x360500(0x21b)]=_0x360500(0x194));if(!_0x106b67(_0x2d93fb))_0x518532['style'][_0x360500(0x242)](_0x360500(0x246),_0x2d93fb);document[_0x360500(0xc1)][_0x360500(0x2a8)][_0x360500(0x1de)]='1';}const _0x1c060a=_0x518532[_0x360500(0x1b6)]('.lv-banner-layer');if(!_0x518532[_0x360500(0x2a8)][_0x360500(0x212)]){_0x518532[_0x360500(0x2a8)][_0x360500(0x212)]='1';let _0x5a7631='',_0x509de9=0x0;const _0x55c98e=_0x440897=>_0x440897>=0x5&&_0x440897<0x9?0x3:_0x440897>=0x9&&_0x440897<0xf?0x1:_0x440897>=0xf&&_0x440897<0x12?0x5:_0x440897>=0x12&&_0x440897<0x14?0x4:_0x440897>=0x14?0x2:0x6,_0x3aeb0d=()=>{const _0x5a1ae4=_0x360500,_0x2ca0be=_0x798f63+_0x5a1ae4(0x204)+_0x55c98e(new Date()[_0x5a1ae4(0x2bd)]())+_0x5a1ae4(0x121);if(_0x2ca0be===_0x5a7631)return;const _0x817a19=new Image();_0x817a19[_0x5a1ae4(0x23b)]=function(){const _0x4ac21a=_0x5a1ae4,_0x180ee1=_0x1c060a[_0x509de9?0x0:0x1],_0x5b2e3a=_0x1c060a[_0x509de9];_0x180ee1[_0x4ac21a(0x24f)]['backgroundImage']='url(\x22'+_0x2ca0be+'\x22)',_0x180ee1['classList'][_0x4ac21a(0x1a5)]('on');if(_0x5a7631)_0x5b2e3a[_0x4ac21a(0x2d3)][_0x4ac21a(0x23c)]('on');_0x509de9=_0x509de9?0x0:0x1,_0x5a7631=_0x2ca0be;},_0x817a19['src']=_0x2ca0be;};_0x3aeb0d(),setInterval(_0x3aeb0d,0xea60);}if(!document[_0x360500(0x12d)](_0x360500(0x1b0))){const _0x25ced7=document[_0x360500(0x1ca)]('div');_0x25ced7[_0x360500(0x132)]='lvs-gptslot',_0x25ced7[_0x360500(0x257)]=_0x360500(0xf4);const _0x3bf719=document[_0x360500(0x1ca)](_0x360500(0x2b3));_0x3bf719[_0x360500(0x132)]='lvs-top',_0x1d59fc[_0x360500(0xd4)][_0x360500(0x1b2)](_0x3bf719,_0x1d59fc),_0x3bf719[_0x360500(0x199)](_0x1d59fc),_0x3bf719[_0x360500(0x199)](_0x25ced7);}if(!document[_0x360500(0xdd)]('lvs-topad-gnb-z')){const _0x5c76a5=document['createElement'](_0x360500(0x24f));_0x5c76a5['id']=_0x360500(0x2a6),_0x5c76a5[_0x360500(0x16f)]='body.lvs-topad-page\x20.gnb{z-index:3000!important}',document['head'][_0x360500(0x199)](_0x5c76a5);}}let _0x2f4cee=![];function _0x3eba1d(){const _0x4f66da=_0x51b022;if(_0x2f4cee)return;const _0x48c858=document[_0x4f66da(0x12d)](_0x4f66da(0x265));if(!_0x48c858||_0x48c858[_0x4f66da(0x12d)](_0x4f66da(0x196)))return;const _0x5b69bd=document[_0x4f66da(0x12d)](_0x4f66da(0x136)),_0x6777ac=_0x5b69bd&&_0x5b69bd[_0x4f66da(0x16f)][_0x4f66da(0x25b)]();if(!_0x6777ac)return;_0x2f4cee=!![];const _0x451ea0=document[_0x4f66da(0x1ca)]('div');_0x451ea0[_0x4f66da(0x132)]=_0x4f66da(0x111),_0x451ea0[_0x4f66da(0x16f)]=_0x6777ac,_0x48c858['appendChild'](_0x451ea0),_0x2f4cee=![];}new MutationObserver(_0x3eba1d)[_0x51b022(0x22d)](document[_0x51b022(0x1e2)],{'childList':!![],'subtree':!![]}),_0x3eba1d(),function _0x3bee7a(){const _0x16cb05=_0x51b022;if(document['querySelector']('.lvs-top'))return;const _0x56e60a=document[_0x16cb05(0x1ca)](_0x16cb05(0x2b3));_0x56e60a[_0x16cb05(0x132)]=_0x16cb05(0x1b4),_0x1d59fc[_0x16cb05(0xd4)][_0x16cb05(0x1b2)](_0x56e60a,_0x1d59fc),_0x56e60a[_0x16cb05(0x199)](_0x1d59fc),_0x56e60a['appendChild'](_0x2f4158);const _0x5ead5c=document[_0x16cb05(0xdd)]('lvsAdSlot');if(_0x5ead5c)_0x56e60a[_0x16cb05(0x199)](_0x5ead5c);}();}(),document[_0x1a3279(0x1e2)][_0x1a3279(0x2d3)][_0x1a3279(0x1a5)](_0x1a3279(0x205)),setTimeout(()=>document[_0x1a3279(0x1e2)][_0x1a3279(0x2d3)][_0x1a3279(0x1a5)](_0x1a3279(0x1d4)),0xfa0));const _0xc64590=document[_0x1a3279(0x12d)](_0x1a3279(0x24a))||document[_0x1a3279(0x12d)](_0x1a3279(0x128))||document[_0x1a3279(0x12d)](_0x1a3279(0x296))||document[_0x1a3279(0x12d)](_0x1a3279(0x2c2))||document[_0x1a3279(0x1e2)],_0x5486b4=document['getElementById']('static-footer');!_0x5486b4&&_0xc64590[_0x1a3279(0x24c)](_0x1a3279(0x177),_0x330d17);const _0x5f09fc=document[_0x1a3279(0xdd)](_0x1a3279(0x148)),_0x319fae=document[_0x1a3279(0xdd)](_0x1a3279(0x1c7)),_0x5b74e7=document[_0x1a3279(0xdd)](_0x1a3279(0xeb)),_0x2e5844=document[_0x1a3279(0xdd)](_0x1a3279(0x179));function _0x36d2e2(){const _0x36415a=_0x1a3279;document[_0x36415a(0x1e2)]['classList'][_0x36415a(0x1a5)](_0x36415a(0x13c)),_0x5f09fc?.[_0x36415a(0x1ce)](_0x36415a(0x1d7),_0x36415a(0x267)),_0x319fae?.['setAttribute']('aria-hidden','false'),_0x319fae?.[_0x36415a(0x170)]('inert');}function _0x5e0e77(){const _0x5cff45=_0x1a3279;document['body']['classList'][_0x5cff45(0x23c)](_0x5cff45(0x13c)),_0x5f09fc?.[_0x5cff45(0x1ce)](_0x5cff45(0x1d7),_0x5cff45(0x15e)),_0x319fae?.[_0x5cff45(0x1ce)](_0x5cff45(0xce),_0x5cff45(0x267)),_0x319fae?.[_0x5cff45(0x1ce)]('inert','');}_0x5f09fc?.[_0x1a3279(0x284)](_0x1a3279(0xe1),()=>{const _0xa1d10d=_0x1a3279;document[_0xa1d10d(0x1e2)][_0xa1d10d(0x2d3)][_0xa1d10d(0x14e)](_0xa1d10d(0x13c))?_0x5e0e77():_0x36d2e2();}),_0x5b74e7?.['addEventListener'](_0x1a3279(0xe1),_0x5e0e77),_0x2e5844?.[_0x1a3279(0x284)](_0x1a3279(0xe1),_0x5e0e77),_0x319fae?.[_0x1a3279(0x1b6)](_0x1a3279(0xff))[_0x1a3279(0x20c)](_0x44651f=>{const _0x346e12=_0x1a3279;_0x44651f[_0x346e12(0x284)](_0x346e12(0xe1),_0x5e0e77);}),window[_0x1a3279(0x284)](_0x1a3279(0x124),()=>{const _0x3aef4c=_0x1a3279;if(window[_0x3aef4c(0x275)]>0x2f8)_0x5e0e77();});function _0x2ba615(_0x41a101){const _0x5ae6e8=_0x1a3279;document[_0x5ae6e8(0xdd)](_0x41a101)?.[_0x5ae6e8(0x2d3)][_0x5ae6e8(0x1a5)]('active');}function _0x4898fc(_0x73af37){const _0x86920a=_0x1a3279;document[_0x86920a(0xdd)](_0x73af37)?.[_0x86920a(0x2d3)][_0x86920a(0x23c)]('active');}function _0x4606c5(_0x5648e1,_0x3632d2){const _0x5da606=_0x1a3279;let _0x14e051='';const _0x49d91f=Math[_0x5da606(0x1d9)](..._0x5d1a78[_0x5da606(0xbd)](_0x385c17=>_0x5648e1[_0x385c17]||0x0),0x1);for(const _0x57d7f0 of _0x5d1a78){const _0x5ca4e4=_0x386b5d(_0x57d7f0),_0x117a97=_0x1a3697[_0x57d7f0]||'',_0x524b5c=_0x5648e1[_0x57d7f0]||0x0,_0x5c28fc=_0x3632d2>0x0?_0x524b5c/_0x3632d2*0x64:0x0,_0xc0d369=_0x5c28fc[_0x5da606(0x23a)](0x1),_0xe5789f=_0x49d91f>0x0?_0x524b5c/_0x49d91f*0x64:0x0,_0xa6baec=_0x524b5c>0x0?Math[_0x5da606(0x1d9)](_0xe5789f,0x6):0x0,_0x4e0d2d=_0x1eba0c(_0x57d7f0);_0x14e051+=_0x5da606(0x251)[_0x5da606(0x19f)](_0x5ca4e4,'\x22>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<td\x20class=\x22guide-grade-cell\x22>')[_0x5da606(0x19f)](_0x57d7f0,_0x5da606(0x1ed))[_0x5da606(0x19f)](_0x117a97,_0x5da606(0x135))[_0x5da606(0x19f)](_0xc0d369,_0x5da606(0x1ac))['concat'](_0x4e0d2d,'\x22\x20style=\x22width:')['concat'](_0xa6baec,_0x5da606(0x142));}return _0x5da606(0x271)['concat'](_0x14e051,_0x5da606(0xef));}async function _0x192ce1(){const _0x1c0ea9=_0x1a3279,_0x499e14=document[_0x1c0ea9(0xdd)]('stampGuideBody');if(!_0x499e14)return;_0x499e14['innerHTML']=_0x1c0ea9(0x25a);try{const _0xb9b58e=await fetch(''['concat'](_0x52d8df,_0x1c0ea9(0x220)),{'method':_0x1c0ea9(0x26e),'headers':{'Content-Type':_0x1c0ea9(0x122),'apikey':_0x1d7ae3,'Authorization':_0x1c0ea9(0x2c4)[_0x1c0ea9(0x19f)](_0x1d7ae3)},'body':JSON['stringify']({'p_type':'op','p_start_date':_0x5bbd70})});if(!_0xb9b58e['ok'])throw new Error('RPC\x20failed:\x20'[_0x1c0ea9(0x19f)](_0xb9b58e[_0x1c0ea9(0x26a)]));const _0x52b065=await _0xb9b58e['json'](),_0x33b300={};_0x5d1a78[_0x1c0ea9(0x20c)](_0x112437=>{_0x33b300[_0x112437]=0x0;});let _0x215eca=0x0;if(Array[_0x1c0ea9(0x183)](_0x52b065))for(const _0x163772 of _0x52b065){const _0x388c41=_0x344cff(_0x163772[_0x1c0ea9(0x209)]),_0x19a81e=parseInt(_0x163772['grade_count'],0xa)||0x0;_0x5d1a78[_0x1c0ea9(0x114)](_0x388c41)&&(_0x33b300[_0x388c41]=_0x19a81e,_0x215eca+=_0x19a81e);}_0x499e14[_0x1c0ea9(0x257)]=_0x1c0ea9(0x1a3)['concat'](_0x4606c5(_0x33b300,_0x215eca),_0x1c0ea9(0x2c8));}catch(_0x1c9260){console[_0x1c0ea9(0x13a)]('loadStampGuide\x20error:',_0x1c9260),_0x499e14['innerHTML']=_0x1c0ea9(0x26f);}}function _0x42650f(_0x2d0d22,_0x3df7c7){const _0x206edd=_0x1a3279;if(!_0x2d0d22||!_0x3df7c7)return![];const _0x17c47c=_0x344cff(_0x2d0d22),[_0x4344c3,_0x54fdb5,_0x1a80c3]=_0x3df7c7[_0x206edd(0x1c0)]('-')[_0x206edd(0xbd)](Number),_0x334cef=new Date(_0x4344c3,_0x54fdb5-0x1,_0x1a80c3,0x0,0x0,0x0,0x0),_0x3b74d0=new Date();if(_0x17c47c[_0x206edd(0xe4)]('SS')){const _0x2de60d=new Date(_0x334cef[_0x206edd(0x1f0)](),_0x334cef['getMonth']()+0x3,0x0,0x17,0x3b,0x3b,0x3e7);return _0x3b74d0<=_0x2de60d;}if(_0x17c47c['startsWith']('S')){const _0x227999=new Date(_0x334cef[_0x206edd(0x1f0)](),_0x334cef[_0x206edd(0x272)]()+0x1,0x0,0x17,0x3b,0x3b,0x3e7);return _0x3b74d0<=_0x227999;}return![];}async function _0x2c098b(){const _0x5b937d=_0x1a3279;if(!_0x167ac0)return;const _0x35a4ff=document['querySelector'](_0x5b937d(0x29c)),_0x4f9509=document[_0x5b937d(0x12d)](_0x5b937d(0x1e3)),_0x56ae06=document[_0x5b937d(0xdd)](_0x5b937d(0x240)),_0x2bbdd7=document[_0x5b937d(0xdd)](_0x5b937d(0xc8));if(!_0x35a4ff&&!_0x4f9509&&!_0x56ae06&&!_0x2bbdd7)return;const _0x788b3e=_0x4f0013();if(!_0x788b3e){console[_0x5b937d(0x217)](_0x5b937d(0x250));return;}try{const _0x42a722=''['concat'](_0x52d8df,_0x5b937d(0x201))+_0x5b937d(0x154)+_0x5b937d(0x29f)[_0x5b937d(0x19f)](encodeURIComponent(_0x788b3e))+_0x5b937d(0xd2),_0x3569d9=await fetch(_0x42a722,{'headers':{'apikey':_0x1d7ae3,'Authorization':_0x5b937d(0x2c4)['concat'](_0x1d7ae3)}});if(!_0x3569d9['ok']){console[_0x5b937d(0x1b7)](_0x5b937d(0x2b9),_0x3569d9[_0x5b937d(0x26a)]);return;}const _0x502462=await _0x3569d9[_0x5b937d(0x2c3)]();if(!Array['isArray'](_0x502462)||!_0x502462[_0x5b937d(0xc2)]){console[_0x5b937d(0x217)](_0x5b937d(0x1ba));return;}const _0x5999ff=_0x49a087();console[_0x5b937d(0x217)]('[stamp]\x20오늘='+_0x5999ff+_0x5b937d(0xee)+JSON[_0x5b937d(0x1b5)](_0x502462[_0x5b937d(0x2d1)](0x0,0x6)));const _0x3f8476=_0x502462[_0x5b937d(0x13e)](_0x191eed=>_0x191eed[_0x5b937d(0x134)]==='op'&&_0x191eed[_0x5b937d(0xda)]===_0x5999ff),_0x3d89b8=_0x502462['find'](_0x49f901=>_0x49f901[_0x5b937d(0x134)]===_0x5b937d(0x2c7)&&_0x49f901[_0x5b937d(0xda)]===_0x5999ff),_0x2b9198=_0x502462[_0x5b937d(0x116)](_0x3d91c5=>_0x3d91c5[_0x5b937d(0x134)]==='op'&&_0x1521d0(_0x3d91c5[_0x5b937d(0x209)])&&_0x42650f(_0x3d91c5[_0x5b937d(0x209)],_0x3d91c5[_0x5b937d(0xda)]))[_0x5b937d(0x2b5)]((_0xb6f49,_0x5ec17d)=>{const _0x2690d2=_0x5b937d,_0x26a80a=_0x5aa456(_0xb6f49[_0x2690d2(0x209)]),_0xad51a5=_0x5aa456(_0x5ec17d[_0x2690d2(0x209)]);if(_0x26a80a!==_0xad51a5)return _0x26a80a-_0xad51a5;return String(_0x5ec17d[_0x2690d2(0xda)]||'')[_0x2690d2(0x1e9)](String(_0xb6f49[_0x2690d2(0xda)]||''));})[0x0];if(_0x56ae06){const _0x3c6948=_0x2b9198||_0x3f8476;if(_0x3c6948){const _0x54edff=_0x344cff(_0x3c6948['grade'])||'참여';_0x56ae06['textContent']=_0x54edff;const _0x327af5=_0x54edff['startsWith']('SS')?'ss':_0x54edff[_0x5b937d(0x295)](0x0)[_0x5b937d(0x11c)]();_0x56ae06[_0x5b937d(0x132)]='g-'+_0x327af5;}else _0x56ae06['textContent']=_0x5b937d(0x292),_0x56ae06[_0x5b937d(0x132)]=_0x5b937d(0x1eb);}_0x2bbdd7&&(_0x3d89b8?(_0x2bbdd7['textContent']=_0x5b937d(0x200),_0x2bbdd7[_0x5b937d(0x132)]=_0x5b937d(0x1f3)):(_0x2bbdd7[_0x5b937d(0x16f)]='미참여',_0x2bbdd7[_0x5b937d(0x132)]=_0x5b937d(0x1eb)));if(_0x2b9198&&_0x35a4ff){const _0x4b046a=_0x344cff(_0x2b9198['grade']);_0x35a4ff[_0x5b937d(0x257)]=_0x5b937d(0x25e)[_0x5b937d(0x19f)](_0x4b046a,_0x5b937d(0x235))[_0x5b937d(0x19f)](_0x27c5b4(_0x2b9198[_0x5b937d(0xda)]),'<br>')['concat'](_0x4b046a,_0x5b937d(0x203)),_0x227c9c(_0x35a4ff,_0x4b046a);}else{if(_0x3f8476&&_0x35a4ff){const _0x3e9de1=_0x344cff(_0x3f8476['grade'])||'완료';_0x35a4ff[_0x5b937d(0x257)]='\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<div\x20class=\x22stamp-kicker\x22>TODAY\x20STAMP</div>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<div\x20class=\x22stamp-title\x22>'[_0x5b937d(0x19f)](_0x3e9de1,_0x5b937d(0x235))[_0x5b937d(0x19f)](_0x27c5b4(_0x3f8476[_0x5b937d(0xda)]),_0x5b937d(0x1f8)),_0x227c9c(_0x35a4ff,_0x3e9de1);}else _0x35a4ff&&(_0x35a4ff['innerHTML']=_0x5b937d(0x2d2),_0x35a4ff[_0x5b937d(0x24f)][_0x5b937d(0x21b)]='',_0x35a4ff[_0x5b937d(0x24f)][_0x5b937d(0x215)]='',_0x35a4ff['style'][_0x5b937d(0x191)]='');}if(_0x3d89b8&&_0x4f9509)_0x4f9509['innerHTML']='\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<div\x20class=\x22stamp-kicker\x22>TODAY\x20STAMP</div>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<div\x20class=\x22stamp-title\x22>완료</div>\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<div\x20class=\x22stamp-desc\x22>'[_0x5b937d(0x19f)](_0x27c5b4(_0x3d89b8[_0x5b937d(0xda)]),'<br>호감\x20참여\x20완료</div>\x0a\x20\x20\x20\x20\x20\x20\x20\x20'),_0x4f9509[_0x5b937d(0x24f)][_0x5b937d(0x21b)]=_0x5b937d(0xf8),_0x4f9509['style'][_0x5b937d(0x215)]=_0x5b937d(0x2b4),_0x4f9509[_0x5b937d(0x24f)]['boxShadow']=_0x5b937d(0x1a6);else _0x4f9509&&(_0x4f9509[_0x5b937d(0x257)]=_0x5b937d(0x157),_0x4f9509[_0x5b937d(0x24f)][_0x5b937d(0x21b)]='',_0x4f9509[_0x5b937d(0x24f)][_0x5b937d(0x215)]='',_0x4f9509['style']['boxShadow']='');}catch(_0x4b8e1d){console[_0x5b937d(0x13a)](_0x5b937d(0x105),_0x4b8e1d);}}_0x2c098b(),(function(){const _0x121c3a=_0x1a3279;let _0x36a933=Date['now']();const _0xb52c6c=()=>{const _0x5c6f72=_0x6b50;if(Date[_0x5c6f72(0x1fd)]()-_0x36a933<0x1f40)return;_0x36a933=Date['now'](),_0x2c098b();};window['addEventListener'](_0x121c3a(0x10e),_0xab445e=>{const _0x4b22f0=_0x121c3a;_0xab445e[_0x4b22f0(0x119)]&&(_0x36a933=0x0,_0xb52c6c());}),document[_0x121c3a(0x284)](_0x121c3a(0xf7),()=>{const _0x3b0807=_0x121c3a;if(document[_0x3b0807(0x2d5)]==='visible')_0xb52c6c();}),window['addEventListener'](_0x121c3a(0x1ec),_0xb52c6c);}()),document[_0x1a3279(0xdd)](_0x1a3279(0xed))?.['addEventListener']('click',async()=>{const _0x4ec9bb=_0x1a3279;_0x2ba615(_0x4ec9bb(0x2a2)),await _0x192ce1();}),document[_0x1a3279(0xdd)](_0x1a3279(0x180))?.['addEventListener'](_0x1a3279(0xe1),async()=>{_0x5e0e77(),_0x2ba615('stampGuideOverlay'),await _0x192ce1();}),document['getElementById'](_0x1a3279(0x266))?.['addEventListener']('click',()=>{const _0x2c86bf=_0x1a3279;_0x4898fc(_0x2c86bf(0x2a2));}),document['getElementById'](_0x1a3279(0x2a2))?.[_0x1a3279(0x284)]('click',_0xf527e8=>{const _0x2699f8=_0x1a3279;if(_0xf527e8[_0x2699f8(0x2cb)]===_0xf527e8[_0x2699f8(0x1ef)])_0x4898fc(_0x2699f8(0x2a2));}),document['addEventListener']('keydown',_0x21749b=>{const _0x2dbca7=_0x1a3279;_0x21749b[_0x2dbca7(0x26d)]===_0x2dbca7(0x175)&&(_0x5e0e77(),_0x4898fc(_0x2dbca7(0x2a2)));});}document['readyState']===_0x3c8c7e(0xc3)?document['addEventListener']('DOMContentLoaded',loaviewInitShellAndChrome):loaviewInitShellAndChrome();(function(){const _0x2e4195=_0x3c8c7e;try{if(document['querySelector']('script[src*=\x22ads.js\x22]'))return;var _0x5d20ae=document[_0x2e4195(0x16d)]||document[_0x2e4195(0x12d)](_0x2e4195(0x178)),_0x24aad0=_0x5d20ae&&_0x5d20ae['src']?_0x5d20ae[_0x2e4195(0x223)]:location[_0x2e4195(0x293)]+'/js/common.js',_0x452441=document[_0x2e4195(0x1ca)](_0x2e4195(0x2af));_0x452441[_0x2e4195(0x223)]=new URL(_0x2e4195(0x231),_0x24aad0)['href']+'?v=20261206c',_0x452441[_0x2e4195(0x14b)]=!![],(document[_0x2e4195(0x1c9)]||document[_0x2e4195(0xc1)])['appendChild'](_0x452441);}catch(_0x33063d){}}()),document[_0x3c8c7e(0x284)]('DOMContentLoaded',()=>{const _0x4c7330=_0x3c8c7e;if(document['body'][_0x4c7330(0x2d3)]['contains'](_0x4c7330(0x2bc)))return;function _0x54c8d4(){const _0x16b29f=_0x4c7330;if(document[_0x16b29f(0xdd)]('loaview-center-gpt-css'))return;const _0x3fa6ab=document[_0x16b29f(0x1ca)]('style');_0x3fa6ab['id']='loaview-center-gpt-css',_0x3fa6ab[_0x16b29f(0x16f)]=_0x16b29f(0x197)+_0x16b29f(0xd7)+'display:flex!important;justify-content:center!important;align-items:center;'+_0x16b29f(0x1c2),document[_0x16b29f(0x1c9)][_0x16b29f(0x199)](_0x3fa6ab);}_0x54c8d4();const _0x5294bc=document[_0x4c7330(0x12d)](_0x4c7330(0x1a7));if(!document['getElementById']('tourney-ad-wrapper')&&_0x5294bc){const _0x4bde00=document[_0x4c7330(0x1ca)](_0x4c7330(0x2b3));_0x4bde00['id']=_0x4c7330(0x106),_0x4bde00[_0x4c7330(0x132)]=_0x4c7330(0x216),_0x4bde00['style'][_0x4c7330(0x233)]='width:100%;max-width:970px;overflow:visible;box-sizing:border-box;display:flex;justify-content:center;align-items:center;margin:14px\x20auto\x2014px;min-height:50px;';const _0x2e438e=document[_0x4c7330(0xdd)](_0x4c7330(0x1f6));if(_0x2e438e)_0x4bde00[_0x4c7330(0x24f)][_0x4c7330(0x287)]=_0x4c7330(0x143),_0x2e438e[_0x4c7330(0x199)](_0x4bde00);else{_0x5294bc[_0x4c7330(0xd4)]['insertBefore'](_0x4bde00,_0x5294bc[_0x4c7330(0x10c)]);const _0x31af1a=document[_0x4c7330(0x1ca)](_0x4c7330(0x2b3));_0x31af1a[_0x4c7330(0x132)]=_0x4c7330(0xdc),_0x31af1a[_0x4c7330(0x24f)][_0x4c7330(0x233)]=_0x4c7330(0x153),_0x31af1a[_0x4c7330(0x257)]=_0x4c7330(0x27b),_0x4bde00[_0x4c7330(0xd4)][_0x4c7330(0x1b2)](_0x31af1a,_0x4bde00[_0x4c7330(0x10c)]);}}if(!document[_0x4c7330(0xdd)](_0x4c7330(0x106))){const _0x50111d=(location[_0x4c7330(0x2a9)]||'')[_0x4c7330(0x297)](/\.html$/,'')||'/',_0x568348=_0x50111d==='/'||_0x50111d==='/index';if(_0x568348||/\/rank(\/|$)/['test'](_0x50111d)||/\/class\//[_0x4c7330(0x118)](_0x50111d)||/\/tools\//[_0x4c7330(0x118)](_0x50111d)){const _0x471ca2=document[_0x4c7330(0x1ca)](_0x4c7330(0x2b3));_0x471ca2['id']=_0x4c7330(0x106),_0x471ca2[_0x4c7330(0x132)]='lv-top-slot\x20tourney-top-ad-wrap',_0x471ca2[_0x4c7330(0x24f)][_0x4c7330(0x233)]='width:100%;max-width:970px;overflow:visible;box-sizing:border-box;display:flex;justify-content:center;align-items:center;margin:12px\x20auto\x2016px;min-height:50px;';if(_0x568348){const _0x337ee8=document[_0x4c7330(0x12d)](_0x4c7330(0x236)),_0x3d8761=document[_0x4c7330(0x12d)]('.page,\x20.home-main-area');if(_0x337ee8&&_0x337ee8[_0x4c7330(0xd4)]){const _0xc860b4=_0x337ee8[_0x4c7330(0x25f)];_0xc860b4&&_0xc860b4[_0x4c7330(0x2d3)]&&_0xc860b4[_0x4c7330(0x2d3)]['contains'](_0x4c7330(0x198))?_0x337ee8[_0x4c7330(0xd4)][_0x4c7330(0x1b2)](_0x471ca2,_0xc860b4):_0x337ee8[_0x4c7330(0xd4)][_0x4c7330(0x1b2)](_0x471ca2,_0x337ee8[_0x4c7330(0x10c)]);}else _0x3d8761&&_0x3d8761[_0x4c7330(0xd4)]?_0x3d8761[_0x4c7330(0xd4)][_0x4c7330(0x1b2)](_0x471ca2,_0x3d8761):document['body'][_0x4c7330(0x199)](_0x471ca2);}else{const _0x4d4cda=document[_0x4c7330(0x12d)](_0x4c7330(0x278))||document[_0x4c7330(0x12d)](_0x4c7330(0x286));if(_0x4d4cda){const _0x4923ec=document[_0x4c7330(0xdd)](_0x4c7330(0x1f6));if(_0x4923ec)_0x4923ec['appendChild'](_0x471ca2);else{const _0x875fd1=_0x4d4cda[_0x4c7330(0x12d)](_0x4c7330(0x249))||_0x4d4cda[_0x4c7330(0xd1)];if(_0x875fd1&&_0x875fd1[_0x4c7330(0xd4)])_0x875fd1[_0x4c7330(0xd4)][_0x4c7330(0x1b2)](_0x471ca2,_0x875fd1['nextSibling']);else _0x4d4cda[_0x4c7330(0x1b2)](_0x471ca2,_0x4d4cda[_0x4c7330(0x16a)]);}}}}}}),(function(){const _0x5522bb=_0x3c8c7e;if(document[_0x5522bb(0xdd)](_0x5522bb(0x1e1)))return;var _0x187504=document[_0x5522bb(0x1ca)](_0x5522bb(0x24f));_0x187504['id']=_0x5522bb(0x1e1),_0x187504[_0x5522bb(0x16f)]='@media\x20(max-width:760px){.lvs-tag{font-size:14px!important;line-height:1.4!important;height:auto!important;min-height:0!important;max-width:calc(100vw\x20-\x2024px)!important;margin-left:auto!important;margin-right:auto!important;white-space:normal!important;overflow-wrap:anywhere!important;word-break:keep-all!important;text-align:center!important;}}',(document[_0x5522bb(0x1c9)]||document[_0x5522bb(0xc1)])[_0x5522bb(0x199)](_0x187504);}());
+/* ===== 상단 크롬 동기 삽입 (common.js 최상단) =====
+ * GNB + (비메인) 검색 히어로를 파서가 이 스크립트를 실행하는 시점에 바로 넣는다.
+ * 깜빡임을 없애려면 common.js 를 defer/async 없이 #common-shell 바로 다음에 둘 것.
+ * 예) <div id="common-shell"></div><script src="./js/common.js"></script>
+ * 아래 본문은 이미 삽입된 DOM을 덮어쓰지 않고 이벤트·배너만 연결한다.
+ */
+(function () {
+  if (window.__loaviewChromeCritical) return;
+  window.__loaviewChromeCritical = true;
+
+  var shell = document.getElementById("common-shell");
+  if (!shell) return;
+
+  var rawPath = location.pathname || "/";
+  var isLocal =
+    location.hostname === "127.0.0.1" ||
+    location.hostname === "localhost" ||
+    location.protocol === "file:";
+
+  function cleanPathname(pathname) {
+    if (pathname === "/index.html" || pathname === "/index") return "/";
+    if (pathname.endsWith("/index.html")) return pathname.slice(0, -10) + "/";
+    if (pathname.endsWith("/index")) return pathname.slice(0, -5) + "/";
+    if (pathname.endsWith(".html")) return pathname.slice(0, -5);
+    return pathname;
+  }
+
+  var path = isLocal ? rawPath : cleanPathname(rawPath);
+  var cs = document.currentScript;
+  var siteRoot = (function () {
+    var src = (cs && cs.src) || "";
+    var m = src.match(/^(.*)\/js\/(?:common|chrome-critical)\.js(?:\?.*)?$/);
+    if (m) return m[1] + "/";
+    var s = document.querySelector('script[src*="/js/common.js"],script[src*="chrome-critical.js"]');
+    if (s && s.src) {
+      var m2 = s.src.match(/^(.*)\/js\/(?:common|chrome-critical)\.js(?:\?.*)?$/);
+      if (m2) return m2[1] + "/";
+    }
+    return location.origin ? location.origin + "/" : "./";
+  })();
+  var ext = isLocal ? ".html" : "";
+
+  function matchesPath(target) {
+    if (target === "/") return path === "/" || path === "/index" || path === "/index.html";
+    return path === target || path === target + "/" || path === target + ".html";
+  }
+
+  var isDps = path.indexOf("/dps/") !== -1;
+  var isRank = matchesPath("/rank");
+  var isTools = path.indexOf("/tools/") !== -1;
+  var isClass = path.indexOf("/class/") !== -1;
+  var isRankDir = path.indexOf("/rank/") !== -1;
+  var isHome = !isDps && !isRank && !isTools && matchesPath("/");
+
+  var isLevelPage = matchesPath("/dps/level");
+  var isRaidLevelPage = matchesPath("/dps/raid");
+  var isSerkaPage = matchesPath("/dps/serka");
+  var isCathedralPage = matchesPath("/dps/cathedral");
+  var isBelgardinPage = matchesPath("/dps/belgardin");
+  var isGuardianPage = matchesPath("/dps/guardian");
+  var isExtremePage = matchesPath("/dps/extreme");
+  var isSynergyPage = matchesPath("/class/synergy");
+  var isArcGridPage = matchesPath("/class/arc-grid");
+  var isArkPassivePage = matchesPath("/class/arkPassive");
+  var isAuctionPage = matchesPath("/tools/auction");
+  var isMarketPage = matchesPath("/tools/market");
+  var isRankingPage = matchesPath("/rank/ranking");
+  var isTierPage = matchesPath("/rank/tier");
+  var isWinratePage = matchesPath("/rank/winrate");
+  var isClassWinPage = matchesPath("/rank/class-win");
+  var isHistoryPage = matchesPath("/rank/history");
+  var isInfoPage = matchesPath("/about") || matchesPath("/guide") || matchesPath("/privacy");
+
+  var isSimpleGroupActive = isLevelPage || isRaidLevelPage;
+  var isPrecisionGroupActive = isSerkaPage || isCathedralPage || isBelgardinPage || isGuardianPage || isExtremePage;
+  var isClassGroupActive = isSynergyPage || isArcGridPage || isArkPassivePage;
+  var isToolsGroupActive = isAuctionPage || isMarketPage;
+  var isRankGroupActive = isRank || isRankingPage || isTierPage || isWinratePage || isClassWinPage || isHistoryPage || isRankDir;
+
+  var homeHref = isLocal ? siteRoot + "index.html" : siteRoot;
+  var rankHref = siteRoot + "rank" + ext;
+  var levelHref = siteRoot + "dps/level" + ext;
+  var raidHref = siteRoot + "dps/raid" + ext;
+  var serkaHref = siteRoot + "dps/serka" + ext;
+  var cathedralHref = siteRoot + "dps/cathedral" + ext;
+  var belgardinHref = siteRoot + "dps/belgardin" + ext;
+  var extremeHref = siteRoot + "dps/extreme" + ext;
+  var guardianHref = siteRoot + "dps/guardian" + ext;
+  var auctionHref = siteRoot + "tools/auction" + ext;
+  var marketHref = siteRoot + "tools/market" + ext;
+  var synergyHref = siteRoot + "class/synergy" + ext;
+  var arcGridHref = siteRoot + "class/arc-grid" + ext;
+  var arkPassiveHref = siteRoot + "class/arkPassive" + ext;
+  var rankingHref = siteRoot + "rank/ranking" + ext;
+  var tierHref = siteRoot + "rank/tier" + ext;
+  var winrateHref = siteRoot + "rank/winrate" + ext;
+  var classWinHref = siteRoot + "rank/class-win" + ext;
+  var historyHref = siteRoot + "rank/history" + ext;
+
+  // GNB — 아래 common.js 본문의 gnbHtml 과 "완전히 같은" 마크업(PC 메뉴 + 모바일 드로어 전체 메뉴).
+  // 메뉴 이름/순서/뱃지 대상을 바꿀 때는 아래 gnbHtml(본문)과 이 템플릿을 같이 수정하세요.
+  if (!shell.querySelector(".gnb")) {
+    shell.innerHTML = '<div class="common-aurora"></div>' + `
+    <header class="gnb">
+      <div class="gnb-shell">
+        <div class="gnb-bar">
+          <button class="gnb-hamburger" id="gnbHamburgerBtn" type="button" aria-label="메뉴 열기" aria-expanded="false">
+            <span></span><span></span><span></span>
+          </button>
+          <div class="gnb-brand">
+            <a href="${homeHref}" class="gnb-brand-name"><img src="https://loaviewer.github.io/favicon.ico" alt="" class="gnb-favicon"> 로아뷰<span class="gnb-brand-sub"> · LOA VIEWER</span></a>
+          </div>
+          <nav class="gnb-nav">
+            <ul class="gnb-nav-list">
+              <li class="gnb-nav-item">
+                <a href="${homeHref}" class="gnb-link ${(isHome || isInfoPage) ? "active" : ""}">홈</a>
+              </li>
+              <li class="gnb-nav-item has-submenu">
+                <button class="gnb-trigger ${isSimpleGroupActive ? "active" : ""}" type="button">잔혈컷 간편보기<span class="gnb-caret">▼</span></button>
+                <div class="gnb-dropdown">
+                  <a href="${levelHref}" class="gnb-dropdown-link ${isLevelPage ? "active" : ""}">레벨별 보기</a>
+                  <a href="${raidHref}" class="gnb-dropdown-link ${isRaidLevelPage ? "active" : ""}">레이드별 보기</a>
+                </div>
+              </li>
+              <li class="gnb-nav-item has-submenu">
+                <button class="gnb-trigger ${isPrecisionGroupActive ? "active" : ""}" type="button">잔혈컷 정밀계산<span class="gnb-caret">▼</span></button>
+                <div class="gnb-dropdown">
+                  <a href="${serkaHref}" class="gnb-dropdown-link ${isSerkaPage ? "active" : ""}">세르카</a>
+                  <a href="${cathedralHref}" class="gnb-dropdown-link ${isCathedralPage ? "active" : ""}">지평의 성당</a>
+                  <a href="${belgardinHref}" class="gnb-dropdown-link ${isBelgardinPage ? "active" : ""}">벨가르딘</a>
+                  <a href="${guardianHref}" class="gnb-dropdown-link ${isGuardianPage ? "active" : ""}">가디언 토벌</a>
+                  <a href="${extremeHref}" class="gnb-dropdown-link is-dim ${isExtremePage ? "active" : ""}">익스트림</a>
+                </div>
+              </li>
+             
+              <li class="gnb-nav-item has-submenu">
+                <button class="gnb-trigger ${isRankGroupActive ? "active" : ""}" type="button">직각 토너먼트 <span class="gnb-caret">▼</span></button>
+                <div class="gnb-dropdown">
+                  <a href="${rankHref}" class="gnb-dropdown-link ${isRank ? "active" : ""}">토너먼트 시작</a>
+                  <a href="${tierHref}" class="gnb-dropdown-link ${isTierPage ? "active" : ""}">티어표 (최근)</a>
+                  <a href="${rankingHref}" class="gnb-dropdown-link ${isRankingPage ? "active" : ""}">직각 랭킹보드</a>
+                  <a href="${winrateHref}" class="gnb-dropdown-link ${isWinratePage ? "active" : ""}">직각 OP승률표</a>
+                  <a href="${classWinHref}" class="gnb-dropdown-link ${isClassWinPage ? "active" : ""}">우승자 분석</a>
+                  <a href="${historyHref}" class="gnb-dropdown-link ${isHistoryPage ? "active" : ""}">승률 변화표</a>
+                </div>
+              </li>
+              <li class="gnb-nav-item has-submenu">
+                <button class="gnb-trigger ${isClassGroupActive ? "active" : ""}" type="button">클래스 정보 <span class="gnb-caret">▼</span></button>
+                <div class="gnb-dropdown">
+                  <a href="${synergyHref}" class="gnb-dropdown-link ${isSynergyPage ? "active" : ""}">시너지표</a>
+                  <a href="${arcGridHref}" class="gnb-dropdown-link ${isArcGridPage ? "active" : ""}">아크그리드</a>
+                  <a href="${arkPassiveHref}" class="gnb-dropdown-link ${isArkPassivePage ? "active" : ""}">아크패시브</a>
+                </div>
+              </li>
+              <li class="gnb-nav-item has-submenu">
+                <button class="gnb-trigger ${isToolsGroupActive ? "active" : ""}" type="button">편의 도구 <span class="gnb-caret">▼</span></button>
+                <div class="gnb-dropdown">
+                  <a href="${auctionHref}" class="gnb-dropdown-link ${isAuctionPage ? "active" : ""}">경매 계산기</a>
+                  <a href="${marketHref}" class="gnb-dropdown-link ${isMarketPage ? "active" : ""}">시세 정보</a>
+                </div>
+              </li>
+            </ul>
+          </nav>
+          <div class="gnb-cta-group">
+            <a href="${rankHref}" class="gnb-cta op">🏆 토너먼트 참여</a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <div class="divider common-divider-top"><hr class="divider-line"></div>
+
+    <div class="gnb-drawer-overlay" id="gnbDrawerOverlay"></div>
+    <aside class="gnb-drawer" id="gnbDrawer" aria-hidden="true" inert>
+      <div class="gnb-drawer-header">
+        <a href="${homeHref}" class="gnb-drawer-brand"><img src="https://loaviewer.github.io/favicon.ico" alt="" class="gnb-favicon"> 로아뷰 <span class="gnb-drawer-brand-home ${(isHome || isInfoPage) ? "active" : ""}">· 홈으로</span></a>
+        <button class="gnb-drawer-close" id="gnbDrawerClose" type="button" aria-label="메뉴 닫기">✕</button>
+      </div>
+      <nav class="gnb-drawer-nav">
+        <div class="gnb-drawer-group">
+          <div class="gnb-drawer-group-title">잔혈컷 간편보기</div>
+          <div class="gnb-drawer-links-grid">
+            <a href="${levelHref}" class="gnb-drawer-link ${isLevelPage ? "active" : ""}">레벨별 보기</a>
+            <a href="${raidHref}" class="gnb-drawer-link ${isRaidLevelPage ? "active" : ""}">레이드별 보기</a>
+          </div>
+        </div>
+        <div class="gnb-drawer-group">
+          <div class="gnb-drawer-group-title">잔혈컷 정밀계산</div>
+          <div class="gnb-drawer-links-grid">
+            <a href="${serkaHref}" class="gnb-drawer-link ${isSerkaPage ? "active" : ""}">세르카</a>
+            <a href="${cathedralHref}" class="gnb-drawer-link ${isCathedralPage ? "active" : ""}">지평의 성당</a>
+            <a href="${belgardinHref}" class="gnb-drawer-link ${isBelgardinPage ? "active" : ""}">벨가르딘</a>
+            <a href="${guardianHref}" class="gnb-drawer-link ${isGuardianPage ? "active" : ""}">가디언 토벌</a>
+            <a href="${extremeHref}" class="gnb-drawer-link is-dim ${isExtremePage ? "active" : ""}">익스트림</a>
+          </div>
+        </div>
+       
+        <div class="gnb-drawer-group">
+          <div class="gnb-drawer-group-title">직각 토너먼트</div>
+          <div class="gnb-drawer-links-grid">
+            <a href="${rankHref}" class="gnb-drawer-link ${isRank ? "active" : ""}">토너먼트 시작</a>
+            <a href="${tierHref}" class="gnb-drawer-link ${isTierPage ? "active" : ""}">티어표 (최근)</a>
+            <a href="${rankingHref}" class="gnb-drawer-link ${isRankingPage ? "active" : ""}">직각 랭킹보드</a>
+            <a href="${winrateHref}" class="gnb-drawer-link ${isWinratePage ? "active" : ""}">직각 OP승률표</a>
+            <a href="${classWinHref}" class="gnb-drawer-link ${isClassWinPage ? "active" : ""}">우승자 분석</a>
+            <a href="${historyHref}" class="gnb-drawer-link ${isHistoryPage ? "active" : ""}">승률 변화표</a>
+          </div>
+        </div>
+        <div class="gnb-drawer-group">
+          <div class="gnb-drawer-group-title">클래스 정보</div>
+          <div class="gnb-drawer-links-grid">
+            <a href="${synergyHref}" class="gnb-drawer-link ${isSynergyPage ? "active" : ""}">시너지표</a>
+            <a href="${arcGridHref}" class="gnb-drawer-link ${isArcGridPage ? "active" : ""}">아크그리드</a>
+            <a href="${arkPassiveHref}" class="gnb-drawer-link ${isArkPassivePage ? "active" : ""}">아크패시브</a>
+          </div>
+        </div>
+        <div class="gnb-drawer-group">
+          <div class="gnb-drawer-group-title">편의 도구</div>
+          <div class="gnb-drawer-links-grid">
+            <a href="${auctionHref}" class="gnb-drawer-link ${isAuctionPage ? "active" : ""}">경매 계산기</a>
+            <a href="${marketHref}" class="gnb-drawer-link ${isMarketPage ? "active" : ""}">시세 정보</a>
+          </div>
+        </div>
+        <div class="gnb-drawer-group">
+          <div class="gnb-drawer-group-title">도장 정보</div>
+          <div class="gnb-drawer-links-grid">
+            <button class="gnb-drawer-link" id="btnStampGuideMobile" type="button">🏅 도장 안내</button>
+          </div>
+        </div>
+      </nav>
+    </aside>
+
+    <!-- 도장 안내 통합 모달 -->
+    <div class="stamp-modal-overlay" id="stampGuideOverlay">
+      <div class="stamp-modal-combined" role="dialog" aria-modal="true" aria-labelledby="stampGuideTitle">
+        <div class="stamp-modal-header">
+          <h3 id="stampGuideTitle">🏅 도장 안내</h3>
+          <button class="stamp-modal-close" id="stampGuideClose" type="button" aria-label="닫기">✕</button>
+        </div>
+        <div class="stamp-modal-body" id="stampGuideBody">
+          <div class="stamp-modal-loading">불러오는 중...</div>
+        </div>
+      </div>
+    </div>
+  `;
+  }
+
+  shell.setAttribute("data-chrome-critical", "1");
+
+  // 비메인: 검색 히어로를 최종 레이아웃으로 한 번에 삽입 (최근 검색 자리 포함)
+  var skipSub =
+    isHome ||
+    document.body.hasAttribute("data-no-subhero") ||
+    document.body.classList.contains("lvs-topad-page") ||
+    document.getElementById("lvSearch") ||
+    document.querySelector(".hero.lv-hero");
+
+  if (!skipSub) {
+    if (!document.getElementById("lvBanner")) {
+      var banner = document.createElement("div");
+      banner.className = "lv-banner";
+      banner.id = "lvBanner";
+      banner.setAttribute("aria-hidden", "true");
+      banner.innerHTML = '<div class="lv-banner-layer"></div><div class="lv-banner-layer"></div>';
+      document.body.insertBefore(banner, document.body.firstChild);
+    }
+
+    if (!document.querySelector(".lvs-hero")) {
+      var hero = document.createElement("section");
+      hero.className = "lvs-hero lvs-hero-char";
+      hero.setAttribute("data-chrome-critical", "1");
+      hero.innerHTML =
+        '<div class="lvs-tag">↓ 조회 시 인게임 정보 · 다중 치명타 · 각종 스탯 효율 한눈에 확인</div>' +
+        '<div class="lvs-search-row">' +
+        '<form class="lvs-search" id="lvsSearch" role="search">' +
+        '<input id="lvsSearchInput" type="search" placeholder="🔍 캐릭터명을 입력해 조회하세요" autocomplete="off" aria-label="캐릭터 조회">' +
+        '<span class="lvs-kbd">Ctrl K</span><button type="submit">조회</button></form>' +
+        '<div class="lvs-recent-host" id="lvsRecentHost"></div>' +
+        "</div>";
+      shell.insertAdjacentElement("afterend", hero);
+    }
+  }
+
+  window.__loaviewChromeMeta = {
+    siteRoot: siteRoot,
+    ext: ext,
+    isHome: isHome,
+    path: path,
+  };
+
+  function loaviewRevealChrome() {
+    document.documentElement.classList.add("lv-chrome-ready");
+    document.documentElement.classList.remove("lv-pending-chrome");
+  }
+  // 스크립트가 shell 중간에 있으면 아래 HTML 이 아직 없음 → DOM 완성 후 한꺼번에 표시 (헤더만 뜨는 깜빡임 방지)
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", loaviewRevealChrome);
+  } else {
+    loaviewRevealChrome();
+  }
+})();
+
+
+/* ============================================================
+   헤더 뱃지 자동 연결
+   - menu-badges-pill.js 를 common.js 와 같은 폴더에서 자동으로 불러옵니다.
+   - common.js 가 들어간 모든 페이지에 한 번에 적용되므로,
+     각 HTML 에 menu-badges-pill.js <script> 를 따로 넣을 필요가 없습니다.
+   - 뱃지 종류/색/표시 페이지 설정은 menu-badges-pill.js 에서 수정하세요.
+   ============================================================ */
+(function () {
+  try {
+    var cs = document.currentScript;
+    if (!cs || !cs.src) return;
+    var already = Array.prototype.some.call(document.scripts, function (el) {
+      return /menu-badges-pill\.js/.test(el.src || "");
+    });
+    if (already) return;
+    var el = document.createElement("script");
+    el.src = new URL("menu-badges-pill.js", cs.src).href;
+    el.defer = true;
+    (document.head || document.documentElement).appendChild(el);
+  } catch (e) {}
+})();
+
+// console.log("common.js loaded");
+
+
+
+
+// ===== GoatCounter (캐릭터 조회 영역) =====
+//  · Pages 집계: /character, /gakgak-tier 만 (스탯·스킬 등 다른 탭 pageview 제외)
+//  · path: ?name= 무시, .html 제거
+//  · Events: 조회 성공 시 닉네임 (window.loaviewTrackChar) — app.js 에서 호출
+//  · /rank · 메인 등 다른 페이지는 건드리지 않음
+(function () {
+  var p = (location.pathname || "/").replace(/\.html$/i, "") || "/";
+  var isCharArea = /^\/(character|stat|skill|arkgrid|arkpassive|expedition|gakgak-tier)$/.test(p);
+  var allowPage = (p === "/character" || p === "/gakgak-tier");
+
+  if (!isCharArea) return;
+
+  window.goatcounter = window.goatcounter || {};
+  window.goatcounter.path = function () {
+    return (location.pathname || "/").replace(/\.html$/i, "") || "/";
+  };
+  if (!allowPage) window.goatcounter.no_onload = true;
+
+  window.loaviewTrackChar = function (name) {
+    name = String(name || "").trim();
+    if (!name) return;
+    function send() {
+      if (!window.goatcounter || typeof window.goatcounter.count !== "function") return false;
+      try {
+        window.goatcounter.count({
+          path: "캐릭터 조회: " + name,
+          title: name,
+          event: true
+        });
+      } catch (e) {}
+      return true;
+    }
+    if (send()) return;
+    var n = 0, t = setInterval(function () {
+      if (send() || ++n > 40) clearInterval(t);
+    }, 100);
+  };
+
+  if (!document.querySelector('script[data-goatcounter], script[src*="gc.zgo.at/count"]')) {
+    var s = document.createElement("script");
+    s.dataset.goatcounter = "https://loaviewer.goatcounter.com/count";
+    s.async = true;
+    s.src = "//gc.zgo.at/count.js";
+    (document.head || document.documentElement).appendChild(s);
+  }
+})();
+
+// ===== 간편/정밀보기 레이아웃 CSS는 common.css (:root --lvs-css:1)에 있음. JS 주입 없음 =====
+function lvsCssInFile() {
+  try { return getComputedStyle(document.documentElement).getPropertyValue("--lvs-css").trim() === "1"; } catch (e) { return false; }
+}
+
+
+// ===== 최근 검색 / 즐겨찾기 (캐릭터 페이지와 같은 브라우저 저장소를 공유) =====
+//  저장소: loaview-recent(최근 조회 이름+시각), loaview-fav(즐겨찾기), loaview-recent-hidden(삭제한 항목), loaview-class(직업 마크)
+//  캐릭터 페이지는 자기 쪽 기능(app.js)을 그대로 쓰고, 메인/나머지 페이지는 이 모듈로 같은 기록을 보여줌
+(function () {
+  const RECENT_KEY = "loaview-recent", FAV_KEY = "loaview-fav", HID_KEY = "loaview-recent-hidden", CLS_KEY = "loaview-class", MAX = 20;
+  const EMB = {
+    "워로드":"warlord","버서커":"berserker","디스트로이어":"destroyer","홀리나이트":"holyknight","슬레이어":"berserker_female","발키리":"valkyrie",
+    "배틀마스터":"battle_master","인파이터":"infighter","기공사":"force_master","창술사":"lance_master","스트라이커":"battle_master_male","브레이커":"infighter_male",
+    "데빌헌터":"devil_hunter","블래스터":"blaster","호크아이":"hawk_eye","스카우터":"scouter","건슬링어":"devil_hunter_female",
+    "바드":"bard","서머너":"summoner","아르카나":"arcana","소서리스":"elemental_master","블레이드":"blade","데모닉":"demonic","리퍼":"reaper","소울이터":"soul_eater",
+    "도화가":"yinyangshi","기상술사":"weather_artist","환수사":"alchemist","가디언나이트":"dragon_knight","차원술사":"dimension_master",
+  };
+  const rd = (k) => { try { return JSON.parse(localStorage.getItem(k)); } catch (e) { return null; } };
+  const wr = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} };
+  const arr = (k) => { const v = rd(k); return Array.isArray(v) ? v : []; };
+  const embUrl = (cls) => {
+    const f = EMB[String(cls || "").replace(/\s+/g, "")];
+    return f ? "https://cdn-lostark.game.onstove.com/2018/obt/assets/images/common/thumb/emblem_" + f + ".png" : "";
+  };
+
+  function injectCss() { /* styles in common.css */ }
+
+  window.loaviewMountRecent = function (host, onPick) {
+    injectCss();
+    const wrap = document.createElement("div");
+    wrap.className = "lvr";
+    wrap.innerHTML =
+      '<button type="button" class="lvr-btn" aria-expanded="false">최근 검색 <span class="lvr-caret">▼</span></button>' +
+      '<div class="lvr-list" hidden>' +
+      '<div class="lvr-tabs" role="tablist"><button type="button" class="lvr-tab active" data-t="recent">최근검색</button><i aria-hidden="true"></i><button type="button" class="lvr-tab" data-t="fav">즐겨찾기</button></div>' +
+      '<ul class="lvr-items" role="listbox"></ul>' +
+      '<div class="lvr-foot"><button type="button" class="lvr-clear">전체삭제</button></div></div>';
+    host.appendChild(wrap);
+
+    const btn = wrap.querySelector(".lvr-btn"), pop = wrap.querySelector(".lvr-list"), ul = wrap.querySelector(".lvr-items");
+    let tab = "recent";
+
+    function render() {
+      const favs = arr(FAV_KEY), hidden = new Set(arr(HID_KEY)), cls = rd(CLS_KEY) || {};
+      pop.querySelectorAll(".lvr-tab").forEach((b) => b.classList.toggle("active", b.dataset.t === tab));
+      let names;
+      if (tab === "fav") names = favs.slice();
+      else {
+        const rec = arr(RECENT_KEY).map((x) => x && x.n).filter(Boolean).filter((n) => !hidden.has(n)).slice(0, MAX);
+        names = rec.filter((n) => favs.includes(n)).concat(rec.filter((n) => !favs.includes(n))); // 즐겨찾기 우선
+      }
+      ul.textContent = "";
+      if (!names.length) {
+        const li = document.createElement("li");
+        li.className = "empty";
+        li.textContent = tab === "fav" ? "즐겨찾기한 캐릭터가 없어요" : "최근 검색 기록이 없어요";
+        ul.appendChild(li);
+        return;
+      }
+      names.forEach((n) => {
+        const on = favs.includes(n);
+        const li = document.createElement("li");
+        li.dataset.name = n;
+        li.setAttribute("role", "option");
+        const st = document.createElement("button");
+        st.type = "button"; st.className = "lvr-star" + (on ? " on" : ""); st.textContent = on ? "★" : "☆";
+        st.title = on ? "즐겨찾기 해제" : "즐겨찾기 추가"; st.dataset.act = "star";
+        const nm = document.createElement("span");
+        nm.className = "lvr-nm"; nm.textContent = n;
+        const x = document.createElement("button");
+        x.type = "button"; x.className = "lvr-x"; x.textContent = "✕"; x.title = "삭제"; x.dataset.act = "del";
+        const url = embUrl(cls[n]);
+        if (url) {
+          const em = document.createElement("i");
+          em.className = "lvr-emb"; em.style.backgroundImage = 'url("' + url + '")';
+          li.append(st, em, nm, x);
+        } else li.append(st, nm, x);
+        ul.appendChild(li);
+      });
+    }
+
+    const setOpen = (open) => {
+      pop.hidden = !open;
+      btn.classList.toggle("open", open);
+      btn.setAttribute("aria-expanded", String(open));
+      if (open) render();
+    };
+    btn.addEventListener("click", (e) => { e.stopPropagation(); setOpen(pop.hidden); });
+    document.addEventListener("click", (e) => { if (!e.target.closest(".lvr")) setOpen(false); });
+    document.addEventListener("keydown", (e) => { if (e.key === "Escape") setOpen(false); });
+
+    pop.addEventListener("click", (e) => {
+      const t = e.target.closest(".lvr-tab, .lvr-clear, [data-act]");
+      if (t) {
+        if (t.classList.contains("lvr-tab")) { tab = t.dataset.t; render(); return; }
+        if (t.classList.contains("lvr-clear")) {
+          if (!confirm(tab === "fav" ? "즐겨찾기를 모두 삭제할까요?" : "최근 검색을 모두 삭제할까요?\n(즐겨찾기는 유지됩니다)")) return;
+          if (tab === "fav") wr(FAV_KEY, []);
+          else wr(HID_KEY, Array.from(new Set(arr(HID_KEY).concat(arr(RECENT_KEY).map((x) => x && x.n).filter(Boolean)))));
+          render(); return;
+        }
+        const li = t.closest("li[data-name]");
+        if (!li) return;
+        const n = li.dataset.name, favs = arr(FAV_KEY);
+        if (t.dataset.act === "star") wr(FAV_KEY, favs.includes(n) ? favs.filter((x) => x !== n) : [n].concat(favs));
+        else if (t.dataset.act === "del") {
+          if (tab === "fav") wr(FAV_KEY, favs.filter((x) => x !== n));
+          else wr(HID_KEY, Array.from(new Set(arr(HID_KEY).concat(n))));
+        }
+        render();
+        return;
+      }
+      const li = e.target.closest("li[data-name]");
+      if (!li) return;
+      setOpen(false);
+      onPick(li.dataset.name);
+    });
+    return wrap;
+  };
+})();
+
+// ===== 캐릭터/직각 티어: 상단 대형 광고 자리(.lvs-gptslot)를 GPT보다 먼저 확보 =====
+//  head에서 실행되면 body가 아직 없을 수 있어, 가능하면 즉시 / 아니면 DOMContentLoaded에 생성
+(function () {
+  function ensureTopAdSlot() {
+    if (!document.body || !document.body.classList.contains("lvs-topad-page")) return;
+    if (document.querySelector(".lvs-top")) return;
+    const sh = document.getElementById("common-shell");
+    if (!sh || !sh.parentNode) return;
+    const slot = document.createElement("div");
+    slot.className = "lvs-gptslot";
+    slot.innerHTML = '<div class="lvs-gptslot-ad" data-lv-ad="char-top"></div>';
+    const top = document.createElement("div");
+    top.className = "lvs-top";
+    sh.parentNode.insertBefore(top, sh);
+    top.appendChild(sh);
+    top.appendChild(slot);
+  }
+  if (document.body) ensureTopAdSlot();
+  else document.addEventListener("DOMContentLoaded", ensureTopAdSlot);
+  // 탭 전환 등 늦게 shell이 생기는 경우 대비 (한 번만)
+  if (document.documentElement && !document.documentElement.dataset.lvsTopAdObs) {
+    document.documentElement.dataset.lvsTopAdObs = "1";
+    const mo = new MutationObserver(() => {
+      if (document.querySelector(".lvs-top")) { mo.disconnect(); return; }
+      if (document.body && document.body.classList.contains("lvs-topad-page") && document.getElementById("common-shell")) {
+        ensureTopAdSlot();
+        if (document.querySelector(".lvs-top")) mo.disconnect();
+      }
+    });
+    mo.observe(document.documentElement, { childList: true, subtree: true });
+    setTimeout(() => mo.disconnect(), 8000);
+  }
+})();
+
+function loaviewInitShellAndChrome() {
+  const shell = document.getElementById("common-shell");
+  if (!shell) return;
+
+  const rawPath = location.pathname;
+
+  const isLocalhost =
+    location.hostname === "127.0.0.1" ||
+    location.hostname === "localhost";
+
+  function cleanPathname(pathname) {
+    if (pathname === "/index.html" || pathname === "/index") return "/";
+    if (pathname.endsWith("/index.html")) return pathname.slice(0, -10) + "/";
+    if (pathname.endsWith("/index")) return pathname.slice(0, -5) + "/";
+   if (pathname.endsWith(".html")) return pathname.slice(0, -5);
+    return pathname;
+  }
+
+  const path = isLocalhost ? rawPath : cleanPathname(rawPath);
+
+  if (!isLocalhost && path !== rawPath) {
+    history.replaceState(null, "", path + location.search + location.hash);
+  }
+
+  const commonScript =
+    Array.from(document.scripts).find((s) => s.src.includes("/js/common.js")) ||
+    document.currentScript;
+
+  const siteRoot =
+    commonScript && commonScript.src.includes("/js/common.js")
+      ? commonScript.src.split("/js/common.js")[0] + "/"
+      : (location.origin ? location.origin + "/" : "./");
+
+  const ext = isLocalhost ? ".html" : "";
+
+  function matchesPath(target) {
+    if (target === "/") {
+      return path === "/" || path === "/index" || path === "/index.html";
+    }
+    return path === target || path === `${target}/` || path === `${target}.html`;
+  }
+
+  const isDps = path.includes("/dps/");
+  const isRank = matchesPath("/rank");
+  const isTools = path.includes("/tools/");
+  const isClass = path.includes("/class/");
+  const isRankDir = path.includes("/rank/");
+  const isStandaloneDpsPage = document.body.classList.contains("standalone-dps-page");
+
+  const isHome = !isDps && !isRank && !isTools && matchesPath("/");
+
+  const isLevelPage = matchesPath("/dps/level");
+  const isRaidLevelPage = matchesPath("/dps/raid");
+  const isSerkaPage = matchesPath("/dps/serka");
+  const isCathedralPage = matchesPath("/dps/cathedral");
+  const isBelgardinPage = matchesPath("/dps/belgardin");
+  const isGuardianPage = matchesPath("/dps/guardian");
+  const isExtremePage = matchesPath("/dps/extreme");
+
+  const isSynergyPage = matchesPath("/class/synergy");
+  const isArcGridPage = matchesPath("/class/arc-grid");
+  const isArkPassivePage = matchesPath("/class/arkPassive");
+
+  const isAuctionPage = matchesPath("/tools/auction");
+  const isMarketPage = matchesPath("/tools/market");
+
+  const isRankingPage = matchesPath("/rank/ranking");
+  const isTierPage = matchesPath("/rank/tier");
+  const isWinratePage = matchesPath("/rank/winrate");
+  const isClassWinPage = matchesPath("/rank/class-win");
+  const isHistoryPage = matchesPath("/rank/history");
+
+  const isInfoPage =
+    matchesPath("/about") || matchesPath("/guide") || matchesPath("/privacy");
+
+  const isSimpleGroupActive = isLevelPage || isRaidLevelPage;
+  const isPrecisionGroupActive = isSerkaPage || isCathedralPage || isBelgardinPage || isGuardianPage || isExtremePage;
+  const isClassGroupActive = isSynergyPage || isArcGridPage || isArkPassivePage;
+  const isToolsGroupActive = isAuctionPage || isMarketPage;
+
+  const isRankGroupActive =
+    isRank || isRankingPage || isTierPage || isWinratePage || isClassWinPage || isHistoryPage || isRankDir;
+
+  const homeHref = isLocalhost ? `${siteRoot}index.html` : `${siteRoot}`;
+  const rankHref = `${siteRoot}rank${ext}`;
+  const levelHref = `${siteRoot}dps/level${ext}`;
+  const raidHref = `${siteRoot}dps/raid${ext}`;
+  const serkaHref = `${siteRoot}dps/serka${ext}`;
+  const cathedralHref = `${siteRoot}dps/cathedral${ext}`;
+  const belgardinHref = `${siteRoot}dps/belgardin${ext}`;
+  const extremeHref = `${siteRoot}dps/extreme${ext}`;
+  
+
+
+
+
+// ===== 가디언 토벌 이번주 로테이션 계산 (Asia/Seoul 기준) =====
+const HG_BOSSES = [
+  "루멘칼리고","가르가디스","스콜라키아","크라티오스","아게오로스",
+  "드렉탈라스","소나벨","베스칼","쿤겔라니움","하누마탄",
+  "데스칼루다","이그렉시온","벨가누스","아카테스","엘버하스틱"
+];
+// 앵커: 2026-07-29 10:00 KST
+const HG_ANCHOR_MS = Date.parse("2026-07-29T10:00:00+09:00");
+const HG_ANCHOR_IDX = 13;
+function getHgWeekBoss(atMs) {
+  const nowMs = atMs != null ? atMs : Date.now();
+  const weeks = Math.floor((nowMs - HG_ANCHOR_MS) / (7 * 24 * 60 * 60 * 1000));
+  const idx = ((HG_ANCHOR_IDX + weeks) % HG_BOSSES.length + HG_BOSSES.length) % HG_BOSSES.length;
+  return HG_BOSSES[idx];
+}
+const hgWeekBoss = getHgWeekBoss();
+window.getHgWeekBoss = getHgWeekBoss;
+window.HG_BOSSES = HG_BOSSES;
+const guardianHref = `${siteRoot}dps/guardian${ext}`;
+
+
+
+
+
+
+  const auctionHref = `${siteRoot}tools/auction${ext}`;
+  const marketHref = `${siteRoot}tools/market${ext}`;
+  const synergyHref = `${siteRoot}class/synergy${ext}`;
+  const arcGridHref = `${siteRoot}class/arc-grid${ext}`;
+  const arkPassiveHref = `${siteRoot}class/arkPassive${ext}`;
+  const rankingHref = `${siteRoot}rank/ranking${ext}`;
+  const tierHref = `${siteRoot}rank/tier${ext}`;
+  const winrateHref = `${siteRoot}rank/winrate${ext}`;
+  const classWinHref = `${siteRoot}rank/class-win${ext}`;
+  const historyHref = `${siteRoot}rank/history${ext}`;
+  const aboutHref = `${siteRoot}about${ext}`;
+  const guideHref = `${siteRoot}guide${ext}`;
+  const privacyHref = `${siteRoot}privacy${ext}`;
+
+  const showHero = isHome && !isStandaloneDpsPage;
+
+  // ===== 공용 상수 =====
+  const SUPABASE_URL = "https://khszfukekudyripouifm.supabase.co";
+  const SUPABASE_KEY = "sb_publishable_XjCVKOZRq1aERqzOGj_tHw_eC4uCXEb";
+  const GRADE_DIST_START_DATE = "2026-04-07";
+
+  const GRADE_ORDER = [
+    "SS+", "SS", "SS-",
+    "S+", "S", "S-",
+    "A+", "A", "A-",
+    "B+", "B", "B-",
+    "C+", "C", "C-",
+    "D+", "D", "D-",
+    "F+", "F", "F-"
+  ];
+
+  const PERSISTENT_GRADES = new Set([
+    "SS+", "SS", "SS-",
+    "S+", "S", "S-"
+  ]);
+
+  const GRADE_DESC = {
+    "SS+": "메타를 완전히 꿰뚫은 선택",
+    "SS":  "우승권 흐름을 정확히 읽은 선택",
+    "SS-": "최상위권 바로 아래의 고수픽",
+    "S+":  "대세를 아주 잘 짚은 선택",
+    "S":   "강한 직업을 잘 골라낸 선택",
+    "S-":  "상위권 감각이 살아있는 선택",
+    "A+":  "정석에 가까운 안정픽",
+    "A":   "무난하면서도 꽤 좋은 선택",
+    "A-":  "괜찮지만 임팩트는 살짝 부족",
+    "B+":  "감은 있었지만 폭발력은 약함",
+    "B":   "평균 이상 정도의 무난한 선택",
+    "B-":  "나쁘진 않지만 살짝 아쉬운 선택",
+    "C+":  "조금 비껴간 선택",
+    "C":   "평범하거나 애매한 선택",
+    "C-":  "의도는 있었지만 결과는 아쉬움",
+    "D+":  "의외성은 있었지만 효율은 낮음",
+    "D":   "메타와 거리가 있는 선택",
+    "D-":  "이번 흐름과는 잘 안 맞는 선택",
+    "F+":  "낭만은 있었던 선택",
+    "F":   "취향이 메타를 앞선 선택",
+    "F-":  "로망에 모든 걸 건 선택"
+  };
+
+  function getVisitorKey() {
+    return localStorage.getItem("loa_tournament_visitor_key");
+  }
+
+  function getDateKey() {
+    const n = new Date();
+    return `${n.getFullYear()}-${String(n.getMonth() + 1).padStart(2, "0")}-${String(n.getDate()).padStart(2, "0")}`;
+  }
+
+  function formatStampDate(dk) {
+    if (!dk) return "";
+    const [y, m, d] = dk.split("-");
+    return `${y.slice(2)}.${m}.${d}`;
+  }
+
+  function normalizeFullGrade(grade) {
+    return String(grade || "").trim().toUpperCase().replace(/\s+/g, "").replace(/등급/g, "");
+  }
+
+  function getGradeRank(grade) {
+    return GRADE_ORDER.indexOf(normalizeFullGrade(grade));
+  }
+
+  function isPersistentGrade(grade) {
+    return PERSISTENT_GRADES.has(normalizeFullGrade(grade));
+  }
+
+  function getGradeBarClass(grade) {
+    const g = normalizeFullGrade(grade);
+    if (g.startsWith("SS")) return "ss";
+    if (g.startsWith("S")) return "s";
+    if (g.startsWith("A")) return "a";
+    if (g.startsWith("B")) return "b";
+    if (g.startsWith("C")) return "c";
+    if (g.startsWith("D")) return "d";
+    return "f";
+  }
+
+  function getGradeRowClass(grade) {
+    const g = normalizeFullGrade(grade);
+    if (g.startsWith("SS")) return "gr-ss";
+    if (g.startsWith("S")) return "gr-s";
+    if (g.startsWith("A")) return "gr-a";
+    if (g.startsWith("B")) return "gr-b";
+    if (g.startsWith("C")) return "gr-c";
+    if (g.startsWith("D")) return "gr-d";
+    return "gr-f";
+  }
+
+  function paintOpCardByGrade(card, grade) {
+    const g = normalizeFullGrade(grade);
+    if (g.startsWith("SS")) {
+      card.style.background = "linear-gradient(180deg, rgba(140,110,255,.16), rgba(255,255,255,.02))";
+      card.style.borderColor = "rgba(160,130,255,.42)";
+      card.style.boxShadow = "0 0 0 1px rgba(160,130,255,.10) inset, 0 0 18px rgba(140,110,255,.14)";
+      return;
+    }
+    if (g.startsWith("S")) {
+      card.style.background = "linear-gradient(180deg, rgba(255,215,0,.12), rgba(255,255,255,.02))";
+      card.style.borderColor = "rgba(255,215,0,.38)";
+      card.style.boxShadow = "0 0 0 1px rgba(255,215,0,.10) inset, 0 0 18px rgba(255,215,0,.10)";
+      return;
+    }
+    if (g.startsWith("A")) {
+      card.style.background = "linear-gradient(180deg, rgba(77,171,247,.12), rgba(255,255,255,.02))";
+      card.style.borderColor = "rgba(77,171,247,.34)";
+      card.style.boxShadow = "0 0 0 1px rgba(77,171,247,.08) inset, 0 0 18px rgba(77,171,247,.10)";
+      return;
+    }
+    if (g.startsWith("B")) {
+      card.style.background = "linear-gradient(180deg, rgba(81,207,102,.12), rgba(255,255,255,.02))";
+      card.style.borderColor = "rgba(81,207,102,.32)";
+      card.style.boxShadow = "0 0 0 1px rgba(81,207,102,.08) inset, 0 0 18px rgba(81,207,102,.10)";
+      return;
+    }
+    if (g.startsWith("C")) {
+      card.style.background = "linear-gradient(180deg, rgba(134,142,150,.12), rgba(255,255,255,.02))";
+      card.style.borderColor = "rgba(134,142,150,.30)";
+      card.style.boxShadow = "0 0 0 1px rgba(134,142,150,.08) inset, 0 0 18px rgba(134,142,150,.10)";
+      return;
+    }
+    if (g.startsWith("D")) {
+      card.style.background = "linear-gradient(180deg, rgba(255,146,43,.12), rgba(255,255,255,.02))";
+      card.style.borderColor = "rgba(255,146,43,.30)";
+      card.style.boxShadow = "0 0 0 1px rgba(255,146,43,.08) inset, 0 0 18px rgba(255,146,43,.10)";
+      return;
+    }
+    card.style.background = "linear-gradient(180deg, rgba(255,107,107,.12), rgba(255,255,255,.02))";
+    card.style.borderColor = "rgba(255,107,107,.30)";
+    card.style.boxShadow = "0 0 0 1px rgba(255,107,107,.08) inset, 0 0 18px rgba(255,107,107,.10)";
+  }
+
+  // ===== GNB =====
+  const gnbHtml = `
+    <header class="gnb">
+      <div class="gnb-shell">
+        <div class="gnb-bar">
+          <button class="gnb-hamburger" id="gnbHamburgerBtn" type="button" aria-label="메뉴 열기" aria-expanded="false">
+            <span></span><span></span><span></span>
+          </button>
+          <div class="gnb-brand">
+            <a href="${homeHref}" class="gnb-brand-name"><img src="https://loaviewer.github.io/favicon.ico" alt="" class="gnb-favicon"> 로아뷰<span class="gnb-brand-sub"> · LOA VIEWER</span></a>
+          </div>
+          <nav class="gnb-nav">
+            <ul class="gnb-nav-list">
+              <li class="gnb-nav-item">
+                <a href="${homeHref}" class="gnb-link ${(isHome || isInfoPage) ? "active" : ""}">홈</a>
+              </li>
+              <li class="gnb-nav-item has-submenu">
+                <button class="gnb-trigger ${isSimpleGroupActive ? "active" : ""}" type="button">잔혈컷 간편보기<span class="gnb-caret">▼</span></button>
+                <div class="gnb-dropdown">
+                  <a href="${levelHref}" class="gnb-dropdown-link ${isLevelPage ? "active" : ""}">레벨별 보기</a>
+                  <a href="${raidHref}" class="gnb-dropdown-link ${isRaidLevelPage ? "active" : ""}">레이드별 보기</a>
+                </div>
+              </li>
+              <li class="gnb-nav-item has-submenu">
+                <button class="gnb-trigger ${isPrecisionGroupActive ? "active" : ""}" type="button">잔혈컷 정밀계산<span class="gnb-caret">▼</span></button>
+                <div class="gnb-dropdown">
+                  <a href="${serkaHref}" class="gnb-dropdown-link ${isSerkaPage ? "active" : ""}">세르카</a>
+                  <a href="${cathedralHref}" class="gnb-dropdown-link ${isCathedralPage ? "active" : ""}">지평의 성당</a>
+                  <a href="${belgardinHref}" class="gnb-dropdown-link ${isBelgardinPage ? "active" : ""}">벨가르딘</a>
+                  <a href="${guardianHref}" class="gnb-dropdown-link ${isGuardianPage ? "active" : ""}">가디언 토벌</a>
+                  <a href="${extremeHref}" class="gnb-dropdown-link is-dim ${isExtremePage ? "active" : ""}">익스트림</a>
+                </div>
+              </li>
+             
+              <li class="gnb-nav-item has-submenu">
+                <button class="gnb-trigger ${isRankGroupActive ? "active" : ""}" type="button">직각 토너먼트 <span class="gnb-caret">▼</span></button>
+                <div class="gnb-dropdown">
+                  <a href="${rankHref}" class="gnb-dropdown-link ${isRank ? "active" : ""}">토너먼트 시작</a>
+                  <a href="${tierHref}" class="gnb-dropdown-link ${isTierPage ? "active" : ""}">티어표 (최근)</a>
+                  <a href="${rankingHref}" class="gnb-dropdown-link ${isRankingPage ? "active" : ""}">직각 랭킹보드</a>
+                  <a href="${winrateHref}" class="gnb-dropdown-link ${isWinratePage ? "active" : ""}">직각 OP승률표</a>
+                  <a href="${classWinHref}" class="gnb-dropdown-link ${isClassWinPage ? "active" : ""}">우승자 분석</a>
+                  <a href="${historyHref}" class="gnb-dropdown-link ${isHistoryPage ? "active" : ""}">승률 변화표</a>
+                </div>
+              </li>
+              <li class="gnb-nav-item has-submenu">
+                <button class="gnb-trigger ${isClassGroupActive ? "active" : ""}" type="button">클래스 정보 <span class="gnb-caret">▼</span></button>
+                <div class="gnb-dropdown">
+                  <a href="${synergyHref}" class="gnb-dropdown-link ${isSynergyPage ? "active" : ""}">시너지표</a>
+                  <a href="${arcGridHref}" class="gnb-dropdown-link ${isArcGridPage ? "active" : ""}">아크그리드</a>
+                  <a href="${arkPassiveHref}" class="gnb-dropdown-link ${isArkPassivePage ? "active" : ""}">아크패시브</a>
+                </div>
+              </li>
+              <li class="gnb-nav-item has-submenu">
+                <button class="gnb-trigger ${isToolsGroupActive ? "active" : ""}" type="button">편의 도구 <span class="gnb-caret">▼</span></button>
+                <div class="gnb-dropdown">
+                  <a href="${auctionHref}" class="gnb-dropdown-link ${isAuctionPage ? "active" : ""}">경매 계산기</a>
+                  <a href="${marketHref}" class="gnb-dropdown-link ${isMarketPage ? "active" : ""}">시세 정보</a>
+                </div>
+              </li>
+            </ul>
+          </nav>
+          <div class="gnb-cta-group">
+            <a href="${rankHref}" class="gnb-cta op">🏆 토너먼트 참여</a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <div class="divider common-divider-top"><hr class="divider-line"></div>
+
+    <div class="gnb-drawer-overlay" id="gnbDrawerOverlay"></div>
+    <aside class="gnb-drawer" id="gnbDrawer" aria-hidden="true" inert>
+      <div class="gnb-drawer-header">
+        <a href="${homeHref}" class="gnb-drawer-brand"><img src="https://loaviewer.github.io/favicon.ico" alt="" class="gnb-favicon"> 로아뷰 <span class="gnb-drawer-brand-home ${(isHome || isInfoPage) ? "active" : ""}">· 홈으로</span></a>
+        <button class="gnb-drawer-close" id="gnbDrawerClose" type="button" aria-label="메뉴 닫기">✕</button>
+      </div>
+      <nav class="gnb-drawer-nav">
+        <div class="gnb-drawer-group">
+          <div class="gnb-drawer-group-title">잔혈컷 간편보기</div>
+          <div class="gnb-drawer-links-grid">
+            <a href="${levelHref}" class="gnb-drawer-link ${isLevelPage ? "active" : ""}">레벨별 보기</a>
+            <a href="${raidHref}" class="gnb-drawer-link ${isRaidLevelPage ? "active" : ""}">레이드별 보기</a>
+          </div>
+        </div>
+        <div class="gnb-drawer-group">
+          <div class="gnb-drawer-group-title">잔혈컷 정밀계산</div>
+          <div class="gnb-drawer-links-grid">
+            <a href="${serkaHref}" class="gnb-drawer-link ${isSerkaPage ? "active" : ""}">세르카</a>
+            <a href="${cathedralHref}" class="gnb-drawer-link ${isCathedralPage ? "active" : ""}">지평의 성당</a>
+            <a href="${belgardinHref}" class="gnb-drawer-link ${isBelgardinPage ? "active" : ""}">벨가르딘</a>
+            <a href="${guardianHref}" class="gnb-drawer-link ${isGuardianPage ? "active" : ""}">가디언 토벌</a>
+            <a href="${extremeHref}" class="gnb-drawer-link is-dim ${isExtremePage ? "active" : ""}">익스트림</a>
+          </div>
+        </div>
+       
+        <div class="gnb-drawer-group">
+          <div class="gnb-drawer-group-title">직각 토너먼트</div>
+          <div class="gnb-drawer-links-grid">
+            <a href="${rankHref}" class="gnb-drawer-link ${isRank ? "active" : ""}">토너먼트 시작</a>
+            <a href="${tierHref}" class="gnb-drawer-link ${isTierPage ? "active" : ""}">티어표 (최근)</a>
+            <a href="${rankingHref}" class="gnb-drawer-link ${isRankingPage ? "active" : ""}">직각 랭킹보드</a>
+            <a href="${winrateHref}" class="gnb-drawer-link ${isWinratePage ? "active" : ""}">직각 OP승률표</a>
+            <a href="${classWinHref}" class="gnb-drawer-link ${isClassWinPage ? "active" : ""}">우승자 분석</a>
+            <a href="${historyHref}" class="gnb-drawer-link ${isHistoryPage ? "active" : ""}">승률 변화표</a>
+          </div>
+        </div>
+        <div class="gnb-drawer-group">
+          <div class="gnb-drawer-group-title">클래스 정보</div>
+          <div class="gnb-drawer-links-grid">
+            <a href="${synergyHref}" class="gnb-drawer-link ${isSynergyPage ? "active" : ""}">시너지표</a>
+            <a href="${arcGridHref}" class="gnb-drawer-link ${isArcGridPage ? "active" : ""}">아크그리드</a>
+            <a href="${arkPassiveHref}" class="gnb-drawer-link ${isArkPassivePage ? "active" : ""}">아크패시브</a>
+          </div>
+        </div>
+        <div class="gnb-drawer-group">
+          <div class="gnb-drawer-group-title">편의 도구</div>
+          <div class="gnb-drawer-links-grid">
+            <a href="${auctionHref}" class="gnb-drawer-link ${isAuctionPage ? "active" : ""}">경매 계산기</a>
+            <a href="${marketHref}" class="gnb-drawer-link ${isMarketPage ? "active" : ""}">시세 정보</a>
+          </div>
+        </div>
+        <div class="gnb-drawer-group">
+          <div class="gnb-drawer-group-title">도장 정보</div>
+          <div class="gnb-drawer-links-grid">
+            <button class="gnb-drawer-link" id="btnStampGuideMobile" type="button">🏅 도장 안내</button>
+          </div>
+        </div>
+      </nav>
+    </aside>
+
+    <!-- 도장 안내 통합 모달 -->
+    <div class="stamp-modal-overlay" id="stampGuideOverlay">
+      <div class="stamp-modal-combined" role="dialog" aria-modal="true" aria-labelledby="stampGuideTitle">
+        <div class="stamp-modal-header">
+          <h3 id="stampGuideTitle">🏅 도장 안내</h3>
+          <button class="stamp-modal-close" id="stampGuideClose" type="button" aria-label="닫기">✕</button>
+        </div>
+        <div class="stamp-modal-body" id="stampGuideBody">
+          <div class="stamp-modal-loading">불러오는 중...</div>
+        </div>
+      </div>
+    </div>
+  `;
+
+  // ===== 히어로 =====
+  const heroExtraHtml = `
+    <section class="hero">
+      <div class="hero-inner">
+        <div class="hero-left">
+          <div class="hero-eyebrow">LOA VIEWER</div>
+         <div class="hero-title">데이터로 보는<br><span class="hl">로스트아크</span></div>
+          <div class="hero-tags">
+            <span class="hero-tag blood"><span class="tag-dot"></span>잔혈컷 · DPS</span>
+            <span class="hero-tag tier"><span class="tag-dot"></span>직각 티어</span>
+            <span class="hero-tag grid"><span class="tag-dot"></span>아크그리드</span>
+          </div>
+        </div>
+        <div class="hero-right">
+          <button class="stamp-guide-btn" id="btnStampGuide" type="button">🏅 도장 안내</button>
+          <div class="stamp-rack">
+            <div class="grade-stamp op">
+              <div class="stamp-kicker">TOURNAMENT</div>
+              <div class="stamp-title">OP</div>
+              <div class="stamp-desc">직각 토너먼트 진입 후<br>시즌 도장 표시</div>
+            </div>
+            <div class="grade-stamp like-stamp">
+              <div class="stamp-kicker">FAVORITE</div>
+              <div class="stamp-title">호감</div>
+              <div class="stamp-desc">호감 토너먼트 진입 후<br>참여 도장 표시</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <nav class="quickmenu">
+      <div class="qm-row">
+        <a href="${levelHref}" class="qm-item"><div class="qm-icon">💠</div><div class="qm-label">레벨별<br>잔혈컷</div></a>
+        <a href="${belgardinHref}" class="qm-item"><div class="qm-icon">🧛</div><div class="qm-label">정밀 계산</div></a>
+        <a href="${arcGridHref}" class="qm-item"><div class="qm-icon"><img src="https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_13_96.png" alt=""></div><div class="qm-label">아크그리드</div></a>
+        <a href="${rankHref}" class="qm-item"><div class="qm-icon">🏆</div><div class="qm-label">직각<br>토너먼트</div></a>
+        <a href="${marketHref}" class="qm-item"><div class="qm-icon">💹</div><div class="qm-label">시세정보</div></a>
+        <a href="${auctionHref}" class="qm-item"><div class="qm-icon">🔨</div><div class="qm-label">경매계산기</div></a>
+      </div>
+    </nav>
+    <div class="divider common-divider-bottom" style="margin-top:20px;"><hr class="divider-line"></div>
+  `;
+
+ const footerHtml = `
+  <div id="lv-footer" style="border-top: 1px solid rgba(255,255,255,0.05); margin-top: 20px; padding-top: 15px; padding-bottom: 25px; font-size: 10px; color: #384967; line-height: 1.7; text-align: center;">
+    <div>© 2026 LOA VIEWER · All Rights Reserved.</div>
+    <div>Not associated with Smilegate RPG & Smilegate Stove.</div>
+    <div>Data based on Google Sheets · Powered by Supabase · cloudtype · GitHub Pages · GoatCounter</div>
+    <div style="margin-top: 6px; font-weight: bold;">
+      <a href="${aboutHref}" style="color: #384967; text-decoration: none; margin-right: 8px; border-bottom: 1px solid #233044;">사이트 소개</a> |
+      <a href="${guideHref}" style="color: #384967; text-decoration: none; margin: 0 8px; border-bottom: 1px solid #233044;">이용 가이드</a> |
+      <a href="${privacyHref}" style="color: #384967; text-decoration: none; margin: 0 8px; border-bottom: 1px solid #233044;">개인정보처리방침</a> |
+      <a href="#" data-open-inquiry style="color: #384967; text-decoration: none; margin: 0 8px; border-bottom: 1px solid #233044;">간편문의</a> |
+<a href="${siteRoot}contact${ext}" style="color: #384967; text-decoration: none; margin: 0 8px; border-bottom: 1px solid #233044;">문의 페이지</a> |
+<a href="mailto:dnjswjd10041@gmail.com" style="color: #384967; text-decoration: none; margin-left: 8px; border-bottom: 1px solid #233044;">이메일 문의</a>
+    </div>
+  </div>
+`;
+
+function loadInquiryScript() {
+  if (document.querySelector('script[data-inquiry-script="true"]')) return;
+
+  const script = document.createElement("script");
+  script.type = "module";
+  script.src = `${siteRoot}js/inquiry.js`;
+  script.setAttribute("data-inquiry-script", "true");
+  document.body.appendChild(script);
+}
+
+loadInquiryScript();
+
+
+
+  const auroraHtml = `<div class="common-aurora"></div>`;
+
+  if (shell.dataset.chromeCritical === "1" && shell.querySelector(".gnb")) {
+    // chrome-critical.js 가 이미 최종 GNB를 넣음 — 덮어쓰지 않음 (깜빡임 방지)
+    if (showHero && !document.querySelector(".hero") && !document.querySelector(".lv-hero")) {
+      shell.insertAdjacentHTML("beforeend", heroExtraHtml);
+    }
+  } else {
+    shell.innerHTML = auroraHtml + gnbHtml + (showHero && !document.querySelector(".hero") ? heroExtraHtml : "");
+  }
+
+  // 메인(홈): 이미 있는 검색창 옆에 "최근 검색" 버튼 추가
+  (function mountHomeRecent() {
+    if (!isHome) return;
+    const f = document.getElementById("lvSearch");
+    if (!f || (f.parentNode && f.parentNode.classList.contains("lvs-search-row"))) return;
+    const row = document.createElement("div");
+    row.className = "lvs-search-row";
+    f.parentNode.insertBefore(row, f);
+    row.appendChild(f);
+    const hin = f.closest(".lv-hero-in");
+    if (hin) hin.style.maxWidth = "880px";
+    window.loaviewMountRecent(row, (n) => { location.href = siteRoot + "character" + ext + "?name=" + encodeURIComponent(n); });
+  })();
+
+  // ===== 공통 상단: 시간대별 배경 + 검색창 (메인 제외 모든 페이지) =====
+  // 끄고 싶은 페이지는 <body data-no-subhero> 로 제외 가능
+  (function mountSubHero() {
+    const path = location.pathname.toLowerCase();
+    // 메인은 HTML에 검색/배너가 있음. lvBanner만으로 skip 하면 조기 삽입 뼈대 때문에 이벤트 바인딩이 스킵됨
+    const skip =
+      isHome ||
+      document.body.hasAttribute("data-no-subhero") ||
+      document.getElementById("lvSearch"); // 메인 전용 검색폼
+    if (skip) return;
+
+    const onCharPage = /\/character(\.html)?\/?$/.test(path);
+    const topAdPage = document.body.classList.contains("lvs-topad-page"); // 검색창 영역 없이 헤더 + 상단 대형 광고만 쓰는 페이지
+    const CHAR_URL = siteRoot + "character" + ext + "?name=";
+    if (topAdPage) { mountTopAdPage(); return; }
+
+    // 배경 배너 (조기 삽입이 있으면 재사용)
+    let banner = document.getElementById("lvBanner");
+    if (!banner) {
+      banner = document.createElement("div");
+      banner.className = "lv-banner";
+      banner.id = "lvBanner";
+      banner.setAttribute("aria-hidden", "true");
+      banner.innerHTML = '<div class="lv-banner-layer"></div><div class="lv-banner-layer"></div>';
+      document.body.insertBefore(banner, document.body.firstChild);
+    }
+
+    // 캐릭터 페이지: body 에 배경이 직접 칠해져 있으면 z-index:-1 배경 이미지가 가려짐 → 배경을 html 로 옮겨서 이미지가 보이게
+    if (onCharPage) {
+      const isClr = (v) => !v || v === "transparent" || /rgba\(\s*0\s*,\s*0\s*,\s*0\s*,\s*0\s*\)/.test(v);
+      const bcs = getComputedStyle(document.body), hcs = getComputedStyle(document.documentElement);
+      const root = document.documentElement.style;
+      if (!isClr(bcs.backgroundColor) || bcs.backgroundImage !== "none") {
+        if (isClr(hcs.backgroundColor) && hcs.backgroundImage === "none") {
+          root.backgroundColor = bcs.backgroundColor;
+          if (bcs.backgroundImage !== "none") {
+            root.backgroundImage = bcs.backgroundImage; root.backgroundSize = bcs.backgroundSize;
+            root.backgroundPosition = bcs.backgroundPosition; root.backgroundRepeat = bcs.backgroundRepeat;
+            root.backgroundAttachment = bcs.backgroundAttachment;
+          }
+        }
+        document.body.style.background = "transparent";
+      }
+    }
+
+    // 페이지 배경색이 메인과 달라도 배경 이미지 아래가 끊기지 않고 자연스럽게 이어지도록, 실제 배경색으로 페이드
+    (function () {
+      const isClear = (v) => !v || v === "transparent" || /rgba\(\s*0\s*,\s*0\s*,\s*0\s*,\s*0\s*\)/.test(v);
+      let bg = getComputedStyle(document.body).backgroundColor;
+      if (isClear(bg)) bg = getComputedStyle(document.documentElement).backgroundColor;
+      if (!isClear(bg)) banner.style.setProperty("--lvs-fade", bg);
+    })();
+
+    // 페이지 전용 배경: img/{페이지}-{번호}.webp 중 방문할 때마다 랜덤. 없으면 시간대별 배경 사용
+    const PAGE_BANNERS = { serka: 2, cathedral: 2, belgardin: 2, extreme: 2, guardian: 1 };
+    const pm = path.match(/\/dps\/([a-z0-9_-]+)(?:\.html)?\/?$/);
+    const pageKey = pm && PAGE_BANNERS[pm[1]] ? pm[1] : null;
+
+    const DIR = siteRoot + "img/hero-bg-";
+    const pick = (h) => h >= 5 && h < 9 ? 3 : h >= 9 && h < 15 ? 1 : h >= 15 && h < 18 ? 5 : h >= 18 && h < 20 ? 4 : h >= 20 ? 2 : 6;
+    const layers = banner.querySelectorAll(".lv-banner-layer");
+    let curUrl = "", front = 0;
+    function showUrl(url, onFail) {
+      if (url === curUrl) return;
+      const img = new Image();
+      img.onload = function () {
+        const next = layers[front ? 0 : 1], prev = layers[front];
+        next.style.backgroundImage = 'url("' + url + '")';
+        next.classList.add("on");
+        if (curUrl) prev.classList.remove("on");
+        front = front ? 0 : 1; curUrl = url;
+      };
+      if (onFail) img.onerror = onFail;
+      img.src = url;
+    }
+    const timeTick = () => showUrl(DIR + pick(new Date().getHours()) + ".webp");
+    if (pageKey) {
+      const n = 1 + Math.floor(Math.random() * PAGE_BANNERS[pageKey]);
+      // 이미지가 아직 없으면 시간대별 배경으로 대체
+      showUrl(siteRoot + "img/" + pageKey + "-" + n + ".webp", () => { timeTick(); setInterval(timeTick, 60000); });
+    } else {
+      timeTick(); setInterval(timeTick, 60000);
+    }
+
+    // 검색창: chrome-critical 이 넣은 최종 DOM이 있으면 그대로 사용
+    let hero = document.querySelector(".lvs-hero");
+    if (!hero) {
+      hero = document.createElement("section");
+      hero.className = "lvs-hero lvs-hero-char";
+      hero.innerHTML =
+        '<div class="lvs-tag">↓ 조회 시 인게임 정보 · 다중 치명타 · 각종 스탯 효율 한눈에 확인</div>' +
+        '<div class="lvs-search-row">' +
+        '<form class="lvs-search" id="lvsSearch" role="search">' +
+        '<input id="lvsSearchInput" type="search" placeholder="🔍 캐릭터명을 입력해 조회하세요" autocomplete="off" aria-label="캐릭터 조회">' +
+        '<span class="lvs-kbd">Ctrl K</span><button type="submit">조회</button></form>' +
+        '<div class="lvs-recent-host" id="lvsRecentHost"></div></div>';
+      shell.insertAdjacentElement("afterend", hero);
+    }
+
+    // 캐릭터 페이지: 기존 "최근 검색 ▼" 버튼(#recent)을 공통 검색창 오른쪽으로 옮김 (id 그대로라 기존 기능 유지)
+    hero.classList.add("lvs-hero-char");
+    if (onCharPage) {
+      const form = hero.querySelector("#lvsSearch");
+      const host = hero.querySelector("#lvsRecentHost");
+      const rec = document.getElementById("recent");
+      if (form && !form.closest(".lvs-search-row")) {
+        const row = document.createElement("div");
+        row.className = "lvs-search-row";
+        form.parentNode.insertBefore(row, form);
+        row.appendChild(form);
+        if (rec) row.appendChild(rec);
+        else if (host) row.appendChild(host);
+      } else if (rec && host && !host.contains(rec)) {
+        host.replaceWith(rec);
+      }
+    } else {
+      // 최근 검색: 호스트가 있으면 그 안에 마운트 (레이아웃 재구성 없음)
+      const form = hero.querySelector("#lvsSearch");
+      let host = hero.querySelector("#lvsRecentHost");
+      if (!host && form && !form.closest(".lvs-search-row")) {
+        const row = document.createElement("div");
+        row.className = "lvs-search-row";
+        form.parentNode.insertBefore(row, form);
+        row.appendChild(form);
+        host = document.createElement("div");
+        host.id = "lvsRecentHost";
+        host.className = "lvs-recent-host";
+        row.appendChild(host);
+      }
+      if (host && !host.dataset.mounted && window.loaviewMountRecent) {
+        host.dataset.mounted = "1";
+        window.loaviewMountRecent(host, (n) => { location.href = CHAR_URL + encodeURIComponent(n); });
+      }
+    }
+
+    const si = hero.querySelector("#lvsSearchInput");
+    if (onCharPage) {
+      try { const nm = new URLSearchParams(location.search).get("name"); if (nm) si.value = nm; } catch (_) {}
+    }
+    if (!hero.dataset.lvsBound) {
+      hero.dataset.lvsBound = "1";
+      hero.querySelector("#lvsSearch").addEventListener("submit", function (e) {
+        e.preventDefault();
+        const n = si.value.trim();
+        if (!n) { si.focus(); return; }
+        // 캐릭터 페이지: 페이지 안의 기존 조회 로직(숨겨둔 #q / #btn)을 그대로 실행 → 최근검색 기록도 유지
+        const pq = document.getElementById("q"), pb = document.getElementById("btn");
+        if (onCharPage && pq && pb) { pq.value = n; pb.click(); return; }
+        location.href = CHAR_URL + encodeURIComponent(n);
+      });
+      if (onCharPage) {
+        setInterval(() => {
+          const pq = document.getElementById("q");
+          if (pq && document.activeElement !== si && pq.value && pq.value !== si.value) si.value = pq.value;
+        }, 500);
+      }
+      document.addEventListener("keydown", function (e) {
+        if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "k") { e.preventDefault(); si.focus(); si.select(); }
+      });
+    }
+
+    // 간편/정밀 페이지: 박스 안의 상단 광고를 검색창 바로 아래(박스 밖)로 옮김
+    if (document.body.classList.contains("standalone-dps-page") || onCharPage) {
+      const slot = document.createElement("div");
+      slot.className = "lvs-adslot";
+      slot.id = "lvsAdSlot";
+      hero.insertAdjacentElement("afterend", slot);
+
+      // 광고 자리가 HTML에 없는 아크 그리드/아크 패시브: 다른 토너먼트 페이지와 똑같이
+      // "빈 #tourney-ad-wrapper"를 먼저 이 자리에 만들어 둠 → 아래 (A) 로직이 동일하게 광고를 채움
+      if (!document.querySelector(".main #tourney-ad-wrapper, .main .simple-top-ad-wrap, .main .ad-slot-responsive, .main .lv-top-slot") &&
+          (onCharPage || document.querySelector(".hero-arc-grid, .hero-arc-passive, .synergy-hero, .ranking-hero, .tier-hero, .winrate-hero, .history-hero, .classwin-hero, .tournament-hero, .market-hero"))) {
+        const w = document.createElement("div");
+        w.id = "tourney-ad-wrapper";
+        w.className = "tourney-top-ad-wrap";
+        w.style.cssText = "width:100%;max-width:970px;margin:0 auto;display:flex;justify-content:center;align-items:center;min-height:50px;";
+        slot.appendChild(w);
+      }
+
+      let moved = false;
+      function moveAd() {
+        if (moved) return;
+        const wrap = document.querySelector(".main #tourney-ad-wrapper, .main .simple-top-ad-wrap, .main .ad-slot-responsive, .main .lv-top-slot");
+        if (!wrap) return;
+        moved = true;
+        const nx = wrap.nextElementSibling;
+        if (nx && nx.classList.contains("divider")) nx.style.display = "none";
+        slot.appendChild(wrap);
+        // DOM 이동 후에는 최초 display만 맡긴다.
+        // display() 직후 refresh()를 다시 호출하면 동일 슬롯이 즉시 이중 요청된다.
+        try {
+          if (window.loaviewMountCenterTopAd) window.loaviewMountCenterTopAd(wrap);
+          else if (window.loaviewDisplayCenterTopAd) window.loaviewDisplayCenterTopAd(wrap);
+        } catch (e) {}
+      }
+      new MutationObserver(moveAd).observe(document.body, { childList: true, subtree: true });
+      moveAd();
+      setTimeout(moveAd, 800);
+      setTimeout(moveAd, 2000);
+    }
+
+    // 토너먼트 계열 페이지: 큰 히어로(숨김)의 제목/설명/요약을 읽어 간편·정밀보기와 같은 미니 히어로로 만들어 같은 자리에 넣음
+    (function buildPageMini() {
+      const b = document.body;
+      if (!b.classList.contains("rank-sub-page") && !b.classList.contains("tournament-start-page")) return;
+      if (document.querySelector(".lvm")) return;
+      const old = document.querySelector('.main > section[class$="-hero"]');
+      if (!old) return;
+
+      const txt = (el) => (el ? el.textContent.replace(/\s+/g, " ").trim() : "");
+      const titleEl = old.querySelector('[class*="hero-title"]');
+      const descEl = old.querySelector('[class*="hero-desc"]');
+      if (!titleEl) return;
+
+      const seg = (path.split("/").pop() || "").replace(/\.html$/, "");
+      const META = {
+        rank: ["토너먼트", "⚔️"], ranking: ["랭킹보드", "🏆"], tier: ["티어표", "📋"],
+        winrate: ["승률표", "📊"], history: ["승률 그래프", "📈"], "class-win": ["클래스 분석", "🥧"],
+      };
+      const meta = META[seg] || (b.classList.contains("tournament-start-page") ? META.rank : ["", "✦"]);
+
+      const mini = document.createElement("section");
+      mini.className = "lvm";
+      const esc = (s) => s.replace(/[&<>"]/g, (m) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[m]));
+
+      let html = '<div class="lvm-row"><div class="lvm-left">';
+      if (meta[0]) html += '<span class="lvm-kicker">' + esc(meta[0]) + '</span><span class="lvm-div"></span>';
+      html += '<span class="lvm-icon">' + meta[1] + '</span><span class="lvm-title">' + esc(txt(titleEl)) + "</span></div>";
+
+      const stats = Array.from(old.querySelectorAll('[class*="stat-card"], .tournament-stat'));
+      if (stats.length) {
+        html += '<div class="lvm-stats">';
+        stats.forEach((s) => {
+          const l = txt(s.querySelector('[class*="stat-label"]')), v = txt(s.querySelector('[class*="stat-value"]'));
+          if (l || v) html += '<div class="lvm-stat"><span class="lvm-stat-l">' + esc(l) + '</span><span class="lvm-stat-v">' + esc(v) + "</span></div>";
+        });
+        html += "</div>";
+      }
+      html += "</div>";
+
+      const d = txt(descEl);
+      if (d) html += '<div class="lvm-intro"><span>' + esc(d) + "</span></div>";
+
+      const chips = Array.from(old.querySelectorAll('[class*="-pill"]')).map(txt).filter(Boolean);
+      if (chips.length) html += '<div class="lvm-chips">' + chips.map((t) => '<span class="lvm-chip">' + esc(t) + "</span>").join("") + "</div>";
+
+      mini.innerHTML = html;
+      old.insertAdjacentElement("beforebegin", mini);
+    })();
+
+    // 간편보기 미니 히어로의 영문 라벨을 한글로 (PRECISION · LEVEL → 레벨별 보기 / 그 외 → 레이드별 보기)
+    function fixKicker() {
+      if (!document.querySelector(".main.simple-quick-mode")) return;
+      document.querySelectorAll(".p-mini-hero .p-hero-kicker").forEach((el) => {
+        const t = el.textContent.trim();
+        if (!/^PRECISION/i.test(t)) return;
+        el.textContent = /LEVEL/i.test(t) ? "레벨별 보기" : "레이드별 보기";
+      });
+    }
+    new MutationObserver(fixKicker).observe(document.body, { childList: true, subtree: true });
+    fixKicker();
+
+    // 캐릭터/직각 티어 페이지: 시간대별 배경 + 헤더 + 상단 대형 수평 광고(자리 250px 미리 확보). 검색은 페이지 안의 원래 검색줄을 그대로 씀
+    function mountTopAdPage() {
+      document.body.classList.add("lvs-topad-page");
+
+      // 배경 배너 (이미 있으면 재생성하지 않음 → 탭/조회 시 플리커 방지)
+      let banner = document.getElementById("lvBanner");
+      if (!banner) {
+        banner = document.createElement("div");
+        banner.className = "lv-banner";
+        banner.id = "lvBanner";
+        banner.setAttribute("aria-hidden", "true");
+        banner.innerHTML = '<div class="lv-banner-layer"></div><div class="lv-banner-layer"></div>';
+        document.body.insertBefore(banner, document.body.firstChild);
+      }
+
+      // body 배경 → html (한 번만). 반복 시 transparent 토글로 플리커 남
+      if (!document.documentElement.dataset.lvsBgMoved) {
+        const isClr = (v) => !v || v === "transparent" || /rgba\(\s*0\s*,\s*0\s*,\s*0\s*,\s*0\s*\)/.test(v);
+        const bcs = getComputedStyle(document.body), hcs = getComputedStyle(document.documentElement);
+        const root = document.documentElement.style;
+        let fade = !isClr(bcs.backgroundColor) ? bcs.backgroundColor : hcs.backgroundColor;
+        if (!isClr(bcs.backgroundColor) || bcs.backgroundImage !== "none") {
+          if (isClr(hcs.backgroundColor) && hcs.backgroundImage === "none") {
+            root.backgroundColor = bcs.backgroundColor;
+            if (bcs.backgroundImage !== "none") {
+              root.backgroundImage = bcs.backgroundImage; root.backgroundSize = bcs.backgroundSize;
+              root.backgroundPosition = bcs.backgroundPosition; root.backgroundRepeat = bcs.backgroundRepeat;
+              root.backgroundAttachment = bcs.backgroundAttachment;
+            }
+          }
+          document.body.style.background = "transparent";
+        }
+        if (!isClr(fade)) banner.style.setProperty("--lvs-fade", fade);
+        document.documentElement.dataset.lvsBgMoved = "1";
+      }
+
+      const layers = banner.querySelectorAll(".lv-banner-layer");
+      if (!banner.dataset.lvsBannerTick) {
+        banner.dataset.lvsBannerTick = "1";
+        let curUrl = "", front = 0;
+        const pick = (h) => h >= 5 && h < 9 ? 3 : h >= 9 && h < 15 ? 1 : h >= 15 && h < 18 ? 5 : h >= 18 && h < 20 ? 4 : h >= 20 ? 2 : 6;
+        const tick = () => {
+          const url = siteRoot + "img/hero-bg-" + pick(new Date().getHours()) + ".webp";
+          if (url === curUrl) return;
+          const img = new Image();
+          img.onload = function () {
+            const next = layers[front ? 0 : 1], prev = layers[front];
+            next.style.backgroundImage = 'url("' + url + '")';
+            next.classList.add("on");
+            if (curUrl) prev.classList.remove("on");
+            front = front ? 0 : 1; curUrl = url;
+          };
+          img.src = url;
+        };
+        tick(); setInterval(tick, 60000);
+      }
+
+      // 상단 대형 광고 자리는 위쪽 이른 단계에서 이미 만들어 둠(PC 250px / 모바일 100px 확보). 혹시 없으면 여기서 만듦
+      if (!document.querySelector(".lvs-top")) {
+        const slot = document.createElement("div");
+        slot.className = "lvs-gptslot";
+        slot.innerHTML = '<div class="lvs-gptslot-ad" data-lv-ad="char-top"></div>';
+        const top = document.createElement("div");
+        top.className = "lvs-top";
+        shell.parentNode.insertBefore(top, shell);
+        top.appendChild(shell);
+        top.appendChild(slot);
+      }
+
+      // display:contents는 common.css의 .lvs-top > #common-shell 규칙 사용 (전역 주입 시 탭 전환 플리커)
+      if (!document.getElementById("lvs-topad-gnb-z")) {
+        const sticky = document.createElement("style");
+        sticky.id = "lvs-topad-gnb-z";
+        sticky.textContent = "body.lvs-topad-page .gnb{z-index:3000!important}";
+        document.head.appendChild(sticky);
+      }
+    }
+
+    // 큰 히어로(숨김)의 설명 문장을 미니 히어로 아래 소개 줄로 옮겨 보여줌 (미니 히어로가 다시 그려져도 재삽입)
+    let introBusy = false;
+    function syncIntro() {
+      if (introBusy) return;
+      const mini = document.querySelector(".p-mini-hero");
+      if (!mini || mini.querySelector(".lvs-intro")) return;
+      const src = document.querySelector(".simple-hero-desc, .p-hero:not(.p-mini-hero) .p-hero-desc");
+      const text = src && src.textContent.trim();
+      if (!text) return;
+      introBusy = true;
+      const d = document.createElement("div");
+      d.className = "lvs-intro";
+      d.textContent = text;
+      mini.appendChild(d);
+      introBusy = false;
+    }
+    new MutationObserver(syncIntro).observe(document.body, { childList: true, subtree: true });
+    syncIntro();
+
+    // 헤더(sticky)가 이 묶음 안에서만 따라오도록 헤더 + 검색창 + 광고 자리를 하나로 감쌈
+    (function wrapTop() {
+      if (document.querySelector(".lvs-top")) return;
+      const top = document.createElement("div");
+      top.className = "lvs-top";
+      shell.parentNode.insertBefore(top, shell);
+      top.appendChild(shell);
+      top.appendChild(hero);
+      const sl = document.getElementById("lvsAdSlot");
+      if (sl) top.appendChild(sl);
+    })();
+    // #common-shell display:contents / gnb z-index → common.css
+  })();
+  document.body.classList.add("lvs-ready"); // 검색창/광고 자리가 만들어졌으니 미리 비워둔 높이 해제
+  setTimeout(() => document.body.classList.add("lvs-show"), 4000); // 안전장치: 본문이 4초 넘게 안 채워져도 숨김 해제
+
+  // 도장 모달/CTA 스타일: common.css
+
+  // ===== 푸터 삽입 =====
+const footerTarget =
+  document.querySelector(".page") ||
+  document.querySelector(".auction-page") ||
+  document.querySelector(".tools-page") ||
+  document.querySelector(".app") ||
+  document.body;
+
+const hasStaticFooter = document.getElementById("static-footer");
+
+if (!hasStaticFooter) {
+  footerTarget.insertAdjacentHTML("beforeend", footerHtml);
+}
+
+  // ===== 모바일 드로어 =====
+  const hamburgerBtn = document.getElementById("gnbHamburgerBtn");
+  const drawer = document.getElementById("gnbDrawer");
+  const drawerOverlay = document.getElementById("gnbDrawerOverlay");
+  const drawerCloseBtn = document.getElementById("gnbDrawerClose");
+
+  function openDrawer() {
+    document.body.classList.add("gnb-drawer-open");
+    hamburgerBtn?.setAttribute("aria-expanded", "true");
+    drawer?.setAttribute("aria-hidden", "false");
+    drawer?.removeAttribute("inert"); // ★ 접근성: 열렸을 때만 포커스/상호작용 허용
+  }
+
+  function closeDrawer() {
+    document.body.classList.remove("gnb-drawer-open");
+    hamburgerBtn?.setAttribute("aria-expanded", "false");
+    drawer?.setAttribute("aria-hidden", "true");
+    drawer?.setAttribute("inert", ""); // ★ 접근성: 닫혔을 때 내부 포커스 가능 요소 완전 차단
+  }
+
+  hamburgerBtn?.addEventListener("click", () => {
+    document.body.classList.contains("gnb-drawer-open") ? closeDrawer() : openDrawer();
+  });
+
+  drawerOverlay?.addEventListener("click", closeDrawer);
+  drawerCloseBtn?.addEventListener("click", closeDrawer);
+
+  drawer?.querySelectorAll("a.gnb-drawer-link:not(.disabled)").forEach((link) => {
+    link.addEventListener("click", closeDrawer);
+  });
+
+  window.addEventListener("resize", () => {
+    if (window.innerWidth > 760) closeDrawer();
+  });
+
+  // ===== 모달 유틸 =====
+  function openModal(id) {
+    document.getElementById(id)?.classList.add("active");
+  }
+  function closeModal(id) {
+    document.getElementById(id)?.classList.remove("active");
+  }
+
+  // ===== 도장 안내 모달 =====
+  function buildCombinedTableHtml(counts, total) {
+    let rows = "";
+
+    const maxCount = Math.max(...GRADE_ORDER.map((g) => counts[g] || 0), 1);
+
+    for (const grade of GRADE_ORDER) {
+      const cls = getGradeRowClass(grade);
+      const desc = GRADE_DESC[grade] || "";
+      const count = counts[grade] || 0;
+      const realPct = total > 0 ? ((count / total) * 100) : 0;
+      const displayPct = realPct.toFixed(1);
+
+      const relativeWidth = maxCount > 0 ? (count / maxCount) * 100 : 0;
+      const visualWidth = count > 0 ? Math.max(relativeWidth, 6) : 0;
+
+      const barCls = getGradeBarClass(grade);
+
+      rows += `
+        <tr class="${cls}">
+          <td class="guide-grade-cell">${grade}</td>
+          <td class="guide-desc-cell">${desc}</td>
+          <td class="guide-ratio-cell">
+            <div class="guide-ratio-wrap">
+              <span class="guide-ratio-pct">${displayPct}%</span>
+              <div class="guide-mini-bar">
+                <div class="guide-mini-fill ${barCls}" style="width:${visualWidth}%"></div>
+              </div>
+            </div>
+          </td>
+        </tr>
+      `;
+    }
+
+    return `
+      <table class="grade-guide-table">
+        <thead>
+          <tr>
+            <th>등급</th>
+            <th>설명</th>
+            <th>비율</th>
+          </tr>
+        </thead>
+        <tbody>${rows}</tbody>
+      </table>
+      <p class="grade-guide-note">
+        OP 토너먼트 누적 기준 · 막대는 최다 등급 대비 상대 비교<br>
+        SS+ ~ S- 획득 시 메인 도장에 영구 유지됩니다.
+      </p>
+    `;
+  }
+
+  async function loadStampGuide() {
+    const body = document.getElementById("stampGuideBody");
+    if (!body) return;
+
+    body.innerHTML = `
+      <div class="stamp-guide-intro">
+        토너먼트 결과에 따라 도장 등급이 부여됩니다.<br>
+        SS ~ S 계열 등급은 메인 도장에 영구 유지됩니다.
+      </div>
+      <div class="stamp-modal-loading">등급표를 불러오는 중...</div>
+    `;
+
+    try {
+      const res = await fetch(`${SUPABASE_URL}/rest/v1/rpc/get_grade_distribution`, {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          apikey: SUPABASE_KEY,
+          Authorization: `Bearer ${SUPABASE_KEY}`
+        },
+        body: JSON.stringify({
+          p_type: "op",
+          p_start_date: GRADE_DIST_START_DATE
+        })
+      });
+
+      if (!res.ok) throw new Error(`RPC failed: ${res.status}`);
+
+      const data = await res.json();
+
+      const counts = {};
+      GRADE_ORDER.forEach((g) => { counts[g] = 0; });
+      let total = 0;
+
+      if (Array.isArray(data)) {
+        for (const row of data) {
+          const g = normalizeFullGrade(row.grade);
+          const c = parseInt(row.grade_count, 10) || 0;
+          if (GRADE_ORDER.includes(g)) {
+            counts[g] = c;
+            total += c;
+          }
+        }
+      }
+
+      body.innerHTML = `
+        <div class="stamp-guide-intro">
+          토너먼트 결과에 따라 도장 등급이 부여됩니다.<br>
+          SS ~ S 계열 등급은 메인 도장에 영구 유지됩니다.
+        </div>
+        ${buildCombinedTableHtml(counts, total)}
+      `;
+    } catch (e) {
+      console.error("loadStampGuide error:", e);
+      body.innerHTML = `
+        <div class="stamp-guide-intro">
+          토너먼트 결과에 따라 도장 등급이 부여됩니다.<br>
+          SS ~ S 계열 등급은 메인 도장에 영구 유지됩니다.
+        </div>
+        <div class="stamp-modal-loading">도장 정보를 불러오지 못했어요.</div>
+      `;
+    }
+  }
+
+  // ===== 메인 도장 =====
+  // 등급 도장이 유효한지(만료되지 않았는지) 확인하는 헬퍼 함수
+  function isStampActive(grade, dateKey) {
+    if (!grade || !dateKey) return false;
+    const g = normalizeFullGrade(grade);
+    const [y, m, d] = dateKey.split("-").map(Number);
+    const baseDate = new Date(y, m - 1, d, 0, 0, 0, 0);
+    const now = new Date();
+
+    if (g.startsWith("SS")) {
+      // SS등급: 획득한 달을 포함하여 3달째 되는 날의 말일 23:59:59초까지 유효
+      const expireAt = new Date(baseDate.getFullYear(), baseDate.getMonth() + 3, 0, 23, 59, 59, 999);
+      return now <= expireAt;
+    }
+    if (g.startsWith("S")) {
+      // S등급: 획득한 달의 말일 23:59:59초까지 유효
+      const expireAt = new Date(baseDate.getFullYear(), baseDate.getMonth() + 1, 0, 23, 59, 59, 999);
+      return now <= expireAt;
+    }
+    return false;
+  }
+
+  async function applyHomeTournamentStamps() {
+    if (!showHero) return;
+
+    const opCard = document.querySelector(".grade-stamp.op");
+    const favorCard = document.querySelector(".grade-stamp.like-stamp");
+    const opStat = document.getElementById("tourOpStatus");
+    const favorStat = document.getElementById("tourFavorStatus");
+    if (!opCard && !favorCard && !opStat && !favorStat) return;
+
+    const visitorKey = getVisitorKey();
+    if (!visitorKey) { console.info("[stamp] visitor_key 없음 → 참여 기록을 조회할 수 없음"); return; }
+
+    try {
+      const url =
+        `${SUPABASE_URL}/rest/v1/sessions` +
+        `?select=tournament_type,grade,date_key` +
+        `&visitor_key=eq.${encodeURIComponent(visitorKey)}` +
+        `&order=date_key.desc`;
+
+      const res = await fetch(url, {
+        headers: {
+          apikey: SUPABASE_KEY,
+          Authorization: `Bearer ${SUPABASE_KEY}`
+        }
+      });
+
+      if (!res.ok) { console.warn("[stamp] sessions 조회 실패:", res.status); return; }
+
+      const data = await res.json();
+      if (!Array.isArray(data) || !data.length) { console.info("[stamp] 이 visitor_key의 참여 기록 없음"); return; }
+
+      const todayKey = getDateKey();
+      console.info("[stamp] 오늘=" + todayKey + " / 기록=" + JSON.stringify(data.slice(0, 6)));
+
+      const todayOpRow = data.find(
+        (r) => r.tournament_type === "op" && r.date_key === todayKey
+      );
+
+      const todayFavorRow = data.find(
+        (r) => r.tournament_type === "favor" && r.date_key === todayKey
+      );
+
+      // S, SS 등급 중 '아직 유효기간이 만료되지 않은' 가장 높은 등급을 찾습니다.
+      const bestOpRow = data
+        .filter((r) => r.tournament_type === "op" && isPersistentGrade(r.grade) && isStampActive(r.grade, r.date_key))
+        .sort((a, b) => {
+          const aR = getGradeRank(a.grade);
+          const bR = getGradeRank(b.grade);
+          if (aR !== bR) return aR - bR;
+          return String(b.date_key || "").localeCompare(String(a.date_key || ""));
+        })[0];
+
+      // ===== 메인 직각 토너먼트 우측 상태 텍스트 (OP : 등급/미참여, 호감 : 참여완료/미참여) =====
+      if (opStat) {
+        const shownRow = bestOpRow || todayOpRow;
+        if (shownRow) {
+          const g = normalizeFullGrade(shownRow.grade) || "참여";
+          opStat.textContent = g;
+          const k = g.startsWith("SS") ? "ss" : g.charAt(0).toLowerCase();
+          opStat.className = "g-" + k;
+        } else {
+          opStat.textContent = "미참여";
+          opStat.className = "none";
+        }
+      }
+      if (favorStat) {
+        if (todayFavorRow) {
+          favorStat.textContent = "참여완료";
+          favorStat.className = "done";
+        } else {
+          favorStat.textContent = "미참여";
+          favorStat.className = "none";
+        }
+      }
+
+      if (bestOpRow && opCard) {
+        const g = normalizeFullGrade(bestOpRow.grade);
+        opCard.innerHTML = `
+          <div class="stamp-kicker">BEST GRADE</div>
+          <div class="stamp-title">${g}</div>
+          <div class="stamp-desc">${formatStampDate(bestOpRow.date_key)}<br>${g} 등급 유지중</div>
+        `;
+        paintOpCardByGrade(opCard, g);
+      } else if (todayOpRow && opCard) {
+        const g = normalizeFullGrade(todayOpRow.grade) || "완료";
+        opCard.innerHTML = `
+          <div class="stamp-kicker">TODAY STAMP</div>
+          <div class="stamp-title">${g}</div>
+          <div class="stamp-desc">${formatStampDate(todayOpRow.date_key)}<br>OP 참여 완료</div>
+        `;
+        paintOpCardByGrade(opCard, g);
+      } else if (opCard) {
+        // 만료된 등급도 없고 오늘 참여도 안 했다면 원래 기본 스탬프로 돌려놓습니다.
+        opCard.innerHTML = `
+          <div class="stamp-kicker">TOURNAMENT</div>
+          <div class="stamp-title">OP</div>
+          <div class="stamp-desc">직각 토너먼트 진입 후<br>시즌 도장 표시</div>
+        `;
+        // 카드 스타일도 기본으로 리셋
+        opCard.style.background = "";
+        opCard.style.borderColor = "";
+        opCard.style.boxShadow = "";
+      }
+
+      if (todayFavorRow && favorCard) {
+        favorCard.innerHTML = `
+          <div class="stamp-kicker">TODAY STAMP</div>
+          <div class="stamp-title">완료</div>
+          <div class="stamp-desc">${formatStampDate(todayFavorRow.date_key)}<br>호감 참여 완료</div>
+        `;
+        favorCard.style.background = "linear-gradient(180deg, rgba(255,120,170,.12), rgba(255,255,255,.02))";
+        favorCard.style.borderColor = "rgba(255,120,170,.32)";
+        favorCard.style.boxShadow = "0 0 0 1px rgba(255,120,170,.08) inset, 0 0 18px rgba(255,120,170,.10)";
+   
+      } else if (favorCard) {
+        // 오늘 호감 참여가 없다면 기본 상태로 돌려놓습니다.
+        favorCard.innerHTML = `
+          <div class="stamp-kicker">FAVORITE</div>
+          <div class="stamp-title">호감</div>
+          <div class="stamp-desc">호감 토너먼트 진입 후<br>참여 도장 표시</div>
+        `;
+        favorCard.style.background = "";
+        favorCard.style.borderColor = "";
+        favorCard.style.boxShadow = "";
+      }
+
+
+    } catch (e) {
+      console.error("applyHomeTournamentStamps error:", e);
+    }
+  }
+
+  applyHomeTournamentStamps();
+
+  // 토너먼트를 하고 홈으로 "뒤로가기/탭 복귀"하면 페이지가 다시 로드되지 않아 상태가 옛날 그대로 남음 → 돌아왔을 때 다시 확인
+  (function () {
+    let last = Date.now();
+    const refresh = () => {
+      if (Date.now() - last < 8000) return; // 너무 잦은 요청 방지
+      last = Date.now();
+      applyHomeTournamentStamps();
+    };
+    window.addEventListener("pageshow", (e) => { if (e.persisted) { last = 0; refresh(); } });
+    document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") refresh(); });
+    window.addEventListener("focus", refresh);
+  })();
+
+
+
+  // ===== 모달 이벤트 =====
+  document.getElementById("btnStampGuide")?.addEventListener("click", async () => {
+    openModal("stampGuideOverlay");
+    await loadStampGuide();
+  });
+
+  document.getElementById("btnStampGuideMobile")?.addEventListener("click", async () => {
+    closeDrawer();
+    openModal("stampGuideOverlay");
+    await loadStampGuide();
+  });
+
+  document.getElementById("stampGuideClose")?.addEventListener("click", () => {
+    closeModal("stampGuideOverlay");
+  });
+
+  document.getElementById("stampGuideOverlay")?.addEventListener("click", (e) => {
+    if (e.target === e.currentTarget) closeModal("stampGuideOverlay");
+  });
+
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") {
+      closeDrawer();
+      closeModal("stampGuideOverlay");
+    }
+  });
+}
+// defer 스크립트는 파싱 직후 실행 → DOMContentLoaded를 기다리면 첫 페인트에 빈 헤더가 한 프레임 보일 수 있음
+if (document.readyState === "loading") {
+  document.addEventListener("DOMContentLoaded", loaviewInitShellAndChrome);
+} else {
+  loaviewInitShellAndChrome();
+}
+
+// ===== 광고: ads.js 로더 + 상단 광고 "자리" 만들기 =====
+//  광고 요청·새로고침·레일·푸터 광고는 전부 js/ads.js 가 담당합니다.
+//  여기서는 (1) ads.js 불러오기 (2) 페이지마다 상단 광고 자리(#tourney-ad-wrapper) 만들기 (3) 모바일 문구 스타일만 합니다.
+
+// (1) ads.js 로더 — common.js 와 같은 폴더의 ads.js 를 불러옴
+(function () {
+  try {
+    if (document.querySelector('script[src*="ads.js"]')) return;
+    var cs = document.currentScript || document.querySelector('script[src*="/js/common.js"]');
+    var base = (cs && cs.src) ? cs.src : (location.origin + "/js/common.js");
+    var el = document.createElement("script");
+    el.src = new URL("ads.js", base).href + "?v=20261206d";
+    el.async = true;
+    (document.head || document.documentElement).appendChild(el);
+  } catch (e) {}
+})();
+
+// (2) 상단 광고 자리 만들기 (광고는 ads.js 가 채움)
+document.addEventListener("DOMContentLoaded", () => {
+  // 캐릭터/직각 티어 페이지는 전용 상단 대형 자리(.lvs-gptslot)를 쓰므로 제외
+  if (document.body.classList.contains("lvs-topad-page")) return;
+
+  function ensureStyle() {
+    if (document.getElementById("loaview-center-gpt-css")) return;
+    const s = document.createElement("style");
+    s.id = "loaview-center-gpt-css";
+    s.textContent =
+      ".tourney-top-ad-wrap,.lv-top-slot,.simple-top-ad-wrap,.ad-slot-responsive,.loaview-center-ad{" +
+      "width:100%;max-width:970px;margin-left:auto;margin-right:auto;" +
+      "display:flex!important;justify-content:center!important;align-items:center;" +
+      "text-align:center;box-sizing:border-box;}";
+    document.head.appendChild(s);
+  }
+  ensureStyle();
+
+  const tourneyHero = document.querySelector(
+    ".tournament-hero, .winrate-hero, .tier-hero, .ranking-hero, .history-hero, .classwin-hero, .synergy-hero, .hero-arc-grid, .hero-arc-passive, .market-hero"
+  );
+
+  if (!document.getElementById("tourney-ad-wrapper") && tourneyHero) {
+    const adBox = document.createElement("div");
+    adBox.id = "tourney-ad-wrapper";
+    adBox.className = "tourney-top-ad-wrap";
+    adBox.style.cssText =
+      "width:100%;max-width:970px;overflow:visible;box-sizing:border-box;display:flex;justify-content:center;align-items:center;margin:14px auto 14px;min-height:50px;";
+
+    const lvsSlot = document.getElementById("lvsAdSlot");
+    if (lvsSlot) {
+      adBox.style.margin = "0 auto";
+      lvsSlot.appendChild(adBox);
+    } else {
+      tourneyHero.parentNode.insertBefore(adBox, tourneyHero.nextSibling);
+      const divider = document.createElement("div");
+      divider.className = "divider common-divider-bottom";
+      divider.style.cssText = "margin-top:14px;margin-bottom:16px;";
+      divider.innerHTML = '<hr class="divider-line">';
+      adBox.parentNode.insertBefore(divider, adBox.nextSibling);
+    }
+  }
+
+  // 메인 홈 / rank / class / tools: 래퍼가 없으면 만들어 둠
+  if (!document.getElementById("tourney-ad-wrapper")) {
+    const path = (location.pathname || "").replace(/\.html$/, "") || "/";
+    const isHomePath = path === "/" || path === "/index";
+    if (isHomePath || /\/rank(\/|$)/.test(path) || /\/class\//.test(path) || /\/tools\//.test(path)) {
+      const adBox = document.createElement("div");
+      adBox.id = "tourney-ad-wrapper";
+      adBox.className = "lv-top-slot tourney-top-ad-wrap";
+      adBox.style.cssText =
+        "width:100%;max-width:970px;overflow:visible;box-sizing:border-box;display:flex;justify-content:center;align-items:center;margin:12px auto 16px;min-height:50px;";
+
+      if (isHomePath) {
+        const hero = document.querySelector("section.hero, section.lv-hero, .lv-hero");
+        const page = document.querySelector(".page, .home-main-area");
+        if (hero && hero.parentNode) {
+          const after = hero.nextElementSibling;
+          if (after && after.classList && after.classList.contains("divider")) {
+            hero.parentNode.insertBefore(adBox, after);
+          } else {
+            hero.parentNode.insertBefore(adBox, hero.nextSibling);
+          }
+        } else if (page && page.parentNode) {
+          page.parentNode.insertBefore(adBox, page);
+        } else {
+          document.body.appendChild(adBox);
+        }
+      } else {
+        const main = document.querySelector(".main") || document.querySelector(".app main");
+        if (main) {
+          const lvsSlot = document.getElementById("lvsAdSlot");
+          if (lvsSlot) lvsSlot.appendChild(adBox);
+          else {
+            const hero = main.querySelector("section, .tournament-hero, .page-hero") || main.firstElementChild;
+            if (hero && hero.parentNode) hero.parentNode.insertBefore(adBox, hero.nextSibling);
+            else main.insertBefore(adBox, main.firstChild);
+          }
+        }
+      }
+    }
+  }
+});
+
+// (3) 모바일 안내 문구 스타일 (기존 그대로)
+(function(){
+  if (document.getElementById("loaview-mobile-tag-only")) return;
+  var s=document.createElement("style");
+  s.id="loaview-mobile-tag-only";
+  s.textContent="@media (max-width:760px){.lvs-tag{font-size:14px!important;line-height:1.4!important;height:auto!important;min-height:0!important;max-width:calc(100vw - 24px)!important;margin-left:auto!important;margin-right:auto!important;white-space:normal!important;overflow-wrap:anywhere!important;word-break:keep-all!important;text-align:center!important;}}";
+  (document.head||document.documentElement).appendChild(s);
+})();
