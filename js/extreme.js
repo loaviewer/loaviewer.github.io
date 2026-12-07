@@ -473,8 +473,8 @@ export function makeMordumLineCutTimelineHtml(diffKey, totalSec, fullTank, fullO
     const triHtml = (cls, label, value, dps) => `
         <div class="lc-tri ${cls}">
             <span class="lc-tri-label">${label}${lineShares && lineShares[cls] != null ? ` <em>${fmtShareM(lineShares[cls])}%</em>` : ""}</span>
-            <span class="lc-tri-value is-dps"><span class="lc-tri-cap">DPS</span>${dps.toFixed(1)}${dpsUnit}</span>
-            <span class="lc-tri-dps">피해<span class="sm-hide">량</span> ${fmt(value)}억</span>
+            <span class="lc-tri-value is-dps"><span class="lc-tri-cap">피해<span class="sm-hide">량</span></span>${fmt(value)}${dpsUnit}</span>
+            <span class="lc-tri-dps">DPS ${dps.toFixed(1)}억</span>
         </div>
     `;
 
@@ -1204,8 +1204,8 @@ export function makeJongmakLineCutTimelineHtml(diffKey, totalSec) {
             return `
                 <div class="jm-tile ${k}">
                     <div class="jm-tile-label">${labels[k]} <em>${fmtPct(pct[k])}%</em></div>
-                    <div class="jm-tile-main"><span class="jm-tile-cap">DPS</span>${cumDps.toFixed(1)}<span class="jm-tile-unit">억</span></div>
-                    <div class="jm-tile-dps">피해<span class="sm-hide">량</span> ${fmt(Math.floor(cum + 1e-9))}억</div>
+                    <div class="jm-tile-main"><span class="jm-tile-cap">피해<span class="sm-hide">량</span></span>${fmt(Math.floor(cum + 1e-9))}<span class="jm-tile-unit">억</span></div>
+                    <div class="jm-tile-dps">DPS ${cumDps.toFixed(1)}억</div>
                 </div>`;
         }).join("");
 
