@@ -235,19 +235,7 @@ function getLineCutRows(menu, gateKey, totalSec, fullTank, fullOne, fullBlood) {
 
     return config.points.map(p => {
         const progress = (total - p.line) / total;
-
-        // [구간별 DPS] 시간 진행률(timeRatio)을 체력 진행률과 따로 쓸 수 있게 함
-        //  - p.timeRatio : 0~1, 클리어타임 대비 해당 줄에 도달한 시점 (우선)
-        //  - p.sec + config.baseSec : 기준 클리어타임(baseSec)에서 도달한 초 → 입력 시간에 비례 환산
-        //  - 둘 다 없으면 기존처럼 체력 진행률로 선형 근사
-        let timeRatio = progress;
-        if (typeof p.timeRatio === "number") {
-            timeRatio = p.timeRatio;
-        } else if (typeof p.sec === "number" && config.baseSec > 0) {
-            timeRatio = p.sec / config.baseSec;
-        }
-        if (p.line === 0) timeRatio = 1; // 클리어 지점은 항상 전체 시간 = 요약 카드와 동일
-        const elapsedSec = Math.round(totalSec * timeRatio);
+        const elapsedSec = Math.round(totalSec * progress);
 
         return {
             line: p.line,
@@ -256,7 +244,6 @@ function getLineCutRows(menu, gateKey, totalSec, fullTank, fullOne, fullBlood) {
             tank: Math.round((fullTank || 0) * progress),
             one: Math.round((fullOne || 0) * progress),
             blood: Math.round((fullBlood || 0) * progress),
-            hasRealTime: (typeof p.timeRatio === "number") || (typeof p.sec === "number"),
             elapsedSec
         };
     });
@@ -288,16 +275,11 @@ function makeLineCutTimelineHtml(menu, gateKey, totalSec, fullTank, fullOne, ful
     // DPS = 피해량 / 전분시간 (요약 카드와 같은 식). 구간 시간을 줄 수 비율로 근사하므로 모든 줄에서 같은 값이 나옴
     const dpsOf = (full) => totalSec > 0 ? floorTo1(Math.floor(full || 0) / totalSec) : 0;
     const fmtShareG = (v) => Number.isInteger(v) ? String(v) : Number(v).toFixed(1);
-    // 구간별 DPS: 해당 구간까지의 누적 피해량 / 누적 시간 (종막·모르둠 EX와 동일한 방식)
-    // 구간 시간 데이터가 없는 줄은 기존처럼 전체 DPS 사용
-    const segDps = (dmg, full, r) => (r && r.hasRealTime && r.elapsedSec > 0)
-        ? floorTo1(Math.floor(dmg || 0) / r.elapsedSec)
-        : dpsOf(full);
-    const triG = (cls, label, dmg, full, r) => `
+    const triG = (cls, label, dmg, full) => `
                         <div class="lc-tri ${cls}">
                             <span class="lc-tri-label">${label}${lineShares && lineShares[cls] != null ? ` <em>${fmtShareG(lineShares[cls])}%</em>` : ""}</span>
-                            <span class="lc-tri-value is-dps"><span class="lc-tri-cap">피해<span class="sm-hide">량</span></span>${fmt(dmg)}<span class="lc-dps-unit">억</span></span>
-                            <span class="lc-tri-dps">DPS ${segDps(dmg, full, r).toFixed(1)}억</span>
+                            <span class="lc-tri-value is-dps"><span class="lc-tri-cap">DPS</span>${dpsOf(full).toFixed(1)}<span class="lc-dps-unit">억</span></span>
+                            <span class="lc-tri-dps">피해<span class="sm-hide">량</span> ${fmt(dmg)}억</span>
                         </div>`;
 
     const items = rows.map((r, idx) => {
@@ -327,14 +309,14 @@ function makeLineCutTimelineHtml(menu, gateKey, totalSec, fullTank, fullOne, ful
                 <div class="line-cut-body">
                     <div class="line-cut-label-row">
                         <span class="line-cut-line-num">${lineLabel}</span>
-                        <span class="line-cut-time">누적 ${timeLabel}${r.hasRealTime ? "" : " (근사)"}</span>
+                        <span class="line-cut-time">누적 ${timeLabel} (근사)</span>
                     </div>
                     ${r.desc ? `<div class="line-cut-desc">${r.desc}</div>` : ""}
                    
                     <div class="line-cut-card">
-                        ${triG("tank", tankLabel, r.tank, fullTank, r)}
-                        ${triG("one", "1인분", r.one, fullOne, r)}
-                        ${triG("blood", bloodLabel, r.blood, fullBlood, r)}
+                        ${triG("tank", tankLabel, r.tank, fullTank)}
+                        ${triG("one", "1인분", r.one, fullOne)}
+                        ${triG("blood", bloodLabel, r.blood, fullBlood)}
                     </div>
                 </div>
             </div>
@@ -3122,7 +3104,6 @@ function makePrecisionSummary(rowTank, rowOne, rowBlood, getDmgFn, totalSec, men
 
    
     const dpsLabel = isSupport ? "조력 DPS" : "DPS";
-    const dmgLabel = isSupport ? "조력피해" : "피해량";
 
     const makeCard = (key, labelCls, cardCls, dpsCls, defaultShare, row) => {
         const dmg = row ? Math.floor(getDmgFn(row)) : 0;
@@ -3132,7 +3113,7 @@ function makePrecisionSummary(rowTank, rowOne, rowBlood, getDmgFn, totalSec, men
         const supportMark = isSupport
             ? `<span class="precision-summary-support" title="서폿 기준" aria-label="서폿 기준">✚</span>`
             : "";
-        // 피해량을 크게, DPS는 아래 알약으로 (라벨과 지분은 한 줄)
+        // 사람들이 먼저 보는 건 DPS이므로 DPS를 크게, 피해량은 아래 알약으로 (라벨과 지분은 한 줄)
         return `
             <div class="precision-summary-card ${cardCls}">
                 ${supportMark}
@@ -3141,10 +3122,10 @@ function makePrecisionSummary(rowTank, rowOne, rowBlood, getDmgFn, totalSec, men
                     <span class="precision-summary-share">${fmtShare(shareVal)}%</span>
                 </div>
                 <div class="precision-summary-dps-line">
-                    <span class="precision-summary-dpscap ${labelCls}">${dmgLabel}</span>
-                    <span class="precision-summary-dps-main">${fmt(dmg)}</span><span class="precision-summary-unit">억</span>
+                    <span class="precision-summary-dpscap ${labelCls}">${dpsLabel}</span>
+                    <span class="precision-summary-dps-main">${dps}</span><span class="precision-summary-unit">억</span>
                 </div>
-                <div class="precision-summary-dmg-pill ${dpsCls}">${dpsLabel} ${dps}억</div>
+                <div class="precision-summary-dmg-pill ${dpsCls}">피해량 ${fmt(dmg)}억</div>
             </div>
         `;
     };
