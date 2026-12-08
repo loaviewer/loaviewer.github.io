@@ -294,10 +294,9 @@ function makeLineCutTimelineHtml(menu, gateKey, totalSec, fullTank, fullOne, ful
         ? floorTo1(Math.floor(dmg || 0) / r.elapsedSec)
         : dpsOf(full);
     const triG = (cls, label, dmg, full, r) => `
-                        <div class="lc-tri ${cls}">
+                        <div class="lc-tri ${cls}" style="min-height:0;height:auto;padding-bottom:14px;align-self:start">
                             <span class="lc-tri-label">${label}${lineShares && lineShares[cls] != null ? ` <em>${fmtShareG(lineShares[cls])}%</em>` : ""}</span>
                             <span class="lc-tri-value is-dps"><span class="lc-tri-cap">피해<span class="sm-hide">량</span></span>${fmt(dmg)}<span class="lc-dps-unit">억</span></span>
-                            <span class="lc-tri-dps">DPS ${segDps(dmg, full, r).toFixed(1)}억</span>
                         </div>`;
 
     const items = rows.map((r, idx) => {
