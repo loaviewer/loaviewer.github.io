@@ -4331,7 +4331,9 @@ function enablePrecisionAdSlot() {
     const aside = document.querySelector(".right-column");
     if (!timeCard || !aside) return;
 
-
+    // 수직 광고는 이제 사이드 안이 아니라 화면 좌우 고정 레일(common.js의
+    // anchor-side-rail)에서 표시하므로, 여기서는 더 이상 삽입하지 않는다.
+    // 예전에 삽입했던 사이드 내부 광고 슬롯이 남아있다면 정리한다.
     const oldAdSlot = document.getElementById("precisionAdSlot");
     if (oldAdSlot) oldAdSlot.style.display = "none";
     const oldAdSlot2 = document.getElementById("precisionAdSlot2");
