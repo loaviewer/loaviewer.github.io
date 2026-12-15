@@ -54,7 +54,8 @@ import {
     renderTable,
     positionPrecisionSwitchThumbs,
     setCurrentExtremeRaid,
-    setCurrentCombo
+    setCurrentCombo,
+    precisionBannerHtml
 } from "./index.js";
 
 
@@ -1256,27 +1257,20 @@ function makeJongmakMiniHero(meta) {
     const level = JONGMAK_EX_LEVELS[meta.diffKey] || "-";
     const miniBattleIconsHtml = buildMiniBattleIconsHtml("jongmak", meta.diffKey, "gate1", currentRoleMode);
     const miniLoadoutBlock = miniBattleIconsHtml ? `
-                <div class="bi-mini-loadout-inline">
                     ${makeRoleBadgeHtml()}
                     ${miniBattleIconsHtml}
-                </div>
     ` : "";
-    const custom = isJongmakEstherCustom();
-    return `
-        <div class="p-hero p-mini-hero hero-jongmak">
-            <div class="p-mini-hero-row">
-                <div class="p-mini-hero-left">
-                    <div class="p-hero-icon p-hero-icon-sm">👑</div>
-                    <span class="p-mini-hero-title">종막 EX</span>
-                    <span class="p-mini-diff-badge diff-${meta.diffKey}">${diffLabel}</span>
-                    <span class="p-mini-gate-badge">${meta.gateName}</span>
-                    <span class="p-mini-level-badge">${level}</span>
-                    <button type="button" class="jm-es-open-btn" data-jm-open-es>✦ <span class="jm-es-full">에스더 사용 입력하기</span><span class="jm-es-short">에스더</span>${custom ? '<i class="jm-es-dot" title="사용자 입력 적용 중"></i>' : ""}</button>
-                </div>
-                ${miniLoadoutBlock}
-            </div>
-        </div>
-    `;
+    return precisionBannerHtml({
+        menu: "jongmak",
+        title: "종막 EX",
+        artBadge: "8인 레이드",
+        badgesHtml: `
+            <span class="pb-pill pb-diff diff-${meta.diffKey}">${diffLabel}</span>
+            <span class="pb-pill pb-gate">${meta.gateName}</span>
+            <span class="pb-pill pb-level lv-${meta.diffKey === "normal" ? "green" : meta.diffKey === "hard" ? "gold" : "purple"}">${level}</span>`,
+        metaHtml: `<span>클리어 시간을 입력하면 딜지분별 피해량·DPS가 실시간 반영됩니다</span>`,
+        loadoutHtml: miniLoadoutBlock ? `<div class="bi-mini-loadout-inline">${miniLoadoutBlock}</div>` : ""
+    });
 }
 
 // 보스 정보 패널 (왼쪽 도넛: 2-1/2-2/2-3 체력 비중, 오른쪽 범례 / 상세보기: 체력 요약 + 에스더)
@@ -1452,15 +1446,15 @@ function renderJongmakExtreme(totalSec, raidGroupHtml) {
     const data = getJongmakLive(meta.diffKey);
     const shares = data.shares;
 
+    const esBtn = `<button type="button" class="jm-es-open-btn" data-jm-open-es>✦ <span class="jm-es-full">에스더 사용 입력하기</span><span class="jm-es-short">에스더</span>${isJongmakEstherCustom() ? '<i class="jm-es-dot" title="사용자 입력 적용 중"></i>' : ""}</button>`;
     const topRowBlock = `
-        <div class="mordum-top-row">
-            <div class="mordum-controls-col">
-                <div class="precision-control compact-precision-control mordum-ex-controls">
-                    ${raidGroupHtml}
-                    ${makeExtremeDiffGroupHtml(meta, JONGMAK_EX_LEVELS)}
-                </div>
+        <div class="precision-layout-split">
+            <div class="precision-control compact-precision-control mordum-ex-controls">
+                ${raidGroupHtml}
+                ${makeExtremeDiffGroupHtml(meta, JONGMAK_EX_LEVELS)}
             </div>
             ${makeJongmakBossInfoPanel(meta.diffKey)}
+            <div class="jm-es-left">${esBtn}</div>
         </div>
     `;
 
@@ -1589,12 +1583,10 @@ export function renderExtremeSection(totalSec) {
 
     // 벨가르딘처럼 레이드/난이도 선택을 한 카드로 묶고 폭을 넓힘 (오른쪽은 보스 정보)
     const topRowBlock = `
-        <div class="mordum-top-row">
-            <div class="mordum-controls-col">
-                <div class="precision-control compact-precision-control mordum-ex-controls">
-                    ${raidGroupHtml}
-                    ${diffGroupHtml}
-                </div>
+        <div class="precision-layout-split">
+            <div class="precision-control compact-precision-control mordum-ex-controls">
+                ${raidGroupHtml}
+                ${diffGroupHtml}
             </div>
             ${makeMordumBossInfoPanel(meta.diffKey)}
         </div>

@@ -69,6 +69,168 @@ export function setCurrentCombo(v) { currentCombo = v; }
 
 
 
+/* =============================================
+   딜지분 표 범위 접기/펼치기
+   - 처음에는 강투컷(row-30) ~ 잔혈컷(row-40) 행만 보이고,
+     그 위/아래 행은 점선 바를 눌러 각각 펼친다.
+   - 행 순서 기준이라 4인·8인·서폿(강조컷~잔조컷) 모두 같은 규칙으로 동작한다.
+   ============================================= */
+let precisionRangeState = { key: "", top: false, bottom: false };
+
+function applyPrecisionTableRange() {
+    const tbody = document.querySelector("#dataTable tbody");
+    if (!tbody) return;
+
+    const rows = Array.from(tbody.querySelectorAll(":scope > tr"));
+    const firstKey = rows.findIndex(r => r.classList.contains("row-30"));
+    let lastKey = -1;
+    rows.forEach((r, i) => { if (r.classList.contains("row-40")) lastKey = i; });
+    if (firstKey < 0 || lastKey < 0 || lastKey < firstKey) return;
+
+    // 레이드·난이도·관문·역할이 바뀌면 다시 접힌 상태로 시작
+    const stateKey = `${currentMenu}|${currentCombo}|${currentRoleMode}`;
+    if (precisionRangeState.key !== stateKey) {
+        precisionRangeState = { key: stateKey, top: false, bottom: false };
+    }
+
+    const topRows = rows.slice(0, firstKey);
+    const bottomRows = rows.slice(lastKey + 1);
+
+    const makeBar = (side, list, anchor, before) => {
+        const tr = document.createElement("tr");
+        tr.className = `range-bar range-bar-${side}`;
+        const td = document.createElement("td");
+        td.colSpan = 3;
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "range-bar-btn";
+        const open = precisionRangeState[side];
+        const arrow = side === "top" ? "▲" : "▼";
+        btn.setAttribute("aria-expanded", open ? "true" : "false");
+        btn.textContent = open ? `${arrow} 닫기` : `${arrow} 열기`;
+        btn.addEventListener("click", () => {
+            precisionRangeState[side] = !precisionRangeState[side];
+            // 표를 다시 그리지 않고 현재 표에서만 토글
+            list.forEach(r => { r.classList.toggle("range-hidden", !precisionRangeState[side]); });
+            const o = precisionRangeState[side];
+            btn.setAttribute("aria-expanded", o ? "true" : "false");
+            btn.textContent = o ? `${arrow} 닫기` : `${arrow} 열기`;
+        });
+        td.appendChild(btn);
+        tr.appendChild(td);
+        tbody.insertBefore(tr, before);
+    };
+
+    topRows.forEach(r => { r.classList.add("range-extra"); r.classList.toggle("range-hidden", !precisionRangeState.top); });
+    bottomRows.forEach(r => { r.classList.add("range-extra"); r.classList.toggle("range-hidden", !precisionRangeState.bottom); });
+
+    if (topRows.length) makeBar("top", topRows, null, rows[0]);
+    if (bottomRows.length) makeBar("bottom", bottomRows, null, null);
+}
+
+/* 클리어 타임 + 클리어 보상을 한 묶음으로 만들어 스크롤 시 같이 따라오게 함 */
+function syncPrecisionSideStack(bodySlot) {
+    const grid = document.querySelector(".content-grid");
+    const timeCard = document.getElementById("timeCard");
+    if (!grid || !timeCard) return;
+
+    const reward = bodySlot.querySelector(".precision-reward-standalone");
+    let col = document.getElementById("precisionSideCol");
+
+    // 데스크톱(좌 설정 / 우 결과 배치)에서만 묶음을 사용. 모바일은 원래 순서 그대로 둠
+    if (!window.matchMedia("(min-width:1100px)").matches) {
+        if (col) {
+            const aside = grid.querySelector(".right-column");
+            if (aside && timeCard.parentNode !== aside) aside.insertBefore(timeCard, aside.firstChild);
+            col.remove();
+        }
+        return;
+    }
+
+    // 설정 블록이 없는 화면(익스트림 등)은 기존 배치 유지 (보상 박스가 없는 가디언은 클리어 타임만 묶음)
+    if (!bodySlot.querySelector(".precision-layout-split")) return;
+
+    if (!col) {
+        col = document.createElement("div");
+        col.id = "precisionSideCol";
+        col.className = "precision-side-col";
+        const stack = document.createElement("div");
+        stack.className = "precision-side-stack";
+        col.appendChild(stack);
+        grid.insertBefore(col, grid.firstChild);
+    }
+    const stack = col.querySelector(".precision-side-stack");
+    if (timeCard.parentNode !== stack) stack.appendChild(timeCard);
+    // 설정 블록 안의 보조 패널(익스트림 보스 정보 등)은 클리어 타임 위로 배치
+    stack.querySelectorAll(".precision-left-extra").forEach(el => el.remove());
+    bodySlot.querySelectorAll(":scope > .precision-layout-split > :not(.precision-control):not(.precision-reward-standalone)")
+        .forEach(el => { el.classList.add("precision-left-extra"); stack.insertBefore(el, timeCard); });
+    stack.querySelectorAll(".precision-reward-standalone").forEach(el => el.remove());
+    if (reward) stack.appendChild(reward);
+}
+
+/* =============================================
+   클리어 타임 카드 개선 (−/+ · ±10/30초 · 기본값으로)
+   기존 id(minutes, seconds, timeDisplay, timeBaseLabel 등)와 이벤트는 그대로 유지
+   ============================================= */
+function shiftClearTime(deltaSec) {
+    if (currentMenu === "simple" || currentMenu === "raid-simple") return;
+    const total = Math.max(1, getTotalSeconds() + deltaSec);
+    document.getElementById("minutes").value = Math.floor(total / 60);
+    document.getElementById("seconds").value = total % 60;
+    updateTimeDisplay();
+    renderTable();
+}
+
+function resetClearTimeToDefault() {
+    if (currentMenu === "simple" || currentMenu === "raid-simple") return;
+    setBaseTimeByMenu(currentMenu, typeof currentCombo === "string" ? currentCombo.split("_")[1] : undefined);
+    renderTable();
+}
+
+function enhanceTimeCard() {
+    const card = document.getElementById("timeCard");
+    if (!card || card.dataset.enhanced === "1") return;
+    const label = card.querySelector(".side-label");
+    const display = document.getElementById("timeDisplay");
+    const base = document.getElementById("timeBaseLabel");
+    if (!label || !display || !base) return;
+    card.dataset.enhanced = "1";
+
+    const mk = (cls, text, aria, onClick) => {
+        const b = document.createElement("button");
+        b.type = "button";
+        b.className = cls;
+        b.textContent = text;
+        if (aria) b.setAttribute("aria-label", aria);
+        b.addEventListener("click", onClick);
+        return b;
+    };
+
+    // 머리줄: CLEAR TIME + 기본값으로
+    const head = document.createElement("div");
+    head.className = "tc-head";
+    label.parentNode.insertBefore(head, label);
+    head.appendChild(label);
+    head.appendChild(mk("tc-reset", "기본값으로", "기본 클리어 타임으로 되돌리기", resetClearTimeToDefault));
+
+    // 큰 시간 양옆 −/+ (1초)
+    const adj = document.createElement("div");
+    adj.className = "tc-adjust";
+    display.parentNode.insertBefore(adj, display);
+    adj.appendChild(mk("tc-round", "−", "1초 감소", () => shiftClearTime(-1)));
+    adj.appendChild(display);
+    adj.appendChild(mk("tc-round", "+", "1초 증가", () => shiftClearTime(1)));
+
+    // 빠른 조정 칩
+    const chips = document.createElement("div");
+    chips.className = "tc-chips";
+    [[-30, "−30초"], [-10, "−10초"], [10, "+10초"], [30, "+30초"]].forEach(([d, t]) => {
+        chips.appendChild(mk("tc-chip", t, `${t} 조정`, () => shiftClearTime(d)));
+    });
+    base.parentNode.insertBefore(chips, base.nextSibling);
+}
+
 export function setMainContentWithAdPreservation(heroHtml, miniHeroHtml, bodyHtml) {
     const mainContent = document.getElementById("mainContent");
     const heroSlot = document.getElementById("precisionHeroSlot"); // 이제 content-grid 바깥(HTML에 이미 존재)
@@ -101,6 +263,20 @@ export function setMainContentWithAdPreservation(heroHtml, miniHeroHtml, bodyHtm
     if (bigHeroSlot) bigHeroSlot.innerHTML = heroHtml;
     if (miniHeroSlot) miniHeroSlot.innerHTML = miniHeroHtml;
     bodySlot.innerHTML = bodyHtml;
+
+    // B-2 레이아웃: 왼쪽 설정(난이도·관문·보상) / 오른쪽 결과(요약·표)로 나누기 위해
+    // 설정 블록(.precision-layout-split)을 제외한 나머지를 하나의 결과 컬럼으로 묶음
+    if (bodySlot.querySelector(":scope > .precision-layout-split")) {
+        const wrap = document.createElement("div");
+        wrap.className = "precision-results-col";
+        Array.from(bodySlot.children).forEach((c) => {
+            if (!c.classList.contains("precision-layout-split")) wrap.appendChild(c);
+        });
+        bodySlot.appendChild(wrap);
+    }
+
+    syncPrecisionSideStack(bodySlot);
+    applyPrecisionTableRange();
 }
 
 
@@ -353,7 +529,7 @@ export function buildSummaryAndDetailHtml(menu, gateKey, raidName, meta, tableRo
     // (나메는 택틱 정리 자료의 실측 체력이라 배지 없음 / 하드·노말은 나메 비율로 추정한 값)
     const estBadgeHtml = (menu === "jongmak" && meta && meta.diffKey !== "nightmare") ? `<div class="precision-table-badge jm-est-badge" title="하드/노말의 2-3·발악 체력은 인게임에 표시되지 않아 나메 비율로 추정한 값입니다">2-3·발악 추정 포함</div>` : "";
     const titleText = `${raidName} ${meta.title.replace(/\s*\(.+\)/, "")} ${meta.gateName}`;
-    const sectionDivider = `<div class="precision-section-divider"><span>딜지분 상세보기</span></div>`;
+    const sectionDivider = "";
 
     const headLabels = isSupport
         ? { share: "조력지분", dmg: "조력피해/억", dps: "조력 DPS" }
@@ -818,20 +994,9 @@ function getAttrEmoji(text, cls) {
     return attrIconHtml(attrKeyFromText(text));
 }
 
-function getWeakAttrEmojiOnly(text, cls) {
-    if (!cls || !cls.startsWith("attr-")) return "";
-    if (text.includes("속성 없음") || text.includes("취약 없음")) return "";
-    return getAttrEmoji(text, cls);
-}
-
 function getGuardianElementEmojiFromWeakness(attrText) {
     return attrIconHtml(attrKeyFromWeakness(attrText), "attr-ico-boss");
 }
-
-function getRaidElementEmojiFromAttr(attrText) {
-    return attrIconHtml(attrKeyFromWeakness(attrText), "attr-ico-boss");
-}
-
 
 /* =============================================
    시간 관련 함수
@@ -1338,65 +1503,6 @@ function simpleRaidHeroHtml() {
 
 
 
-function simpleLevelMiniHeroHtml() {
-    return `
-        <div class="p-hero p-mini-hero hero-simple-neutral">
-            <div class="p-mini-hero-row">
-                <div class="p-mini-hero-left">
-                    <span class="p-hero-kicker" style="margin-bottom:0;">PRECISION · LEVEL</span>
-                    <span class="p-mini-hero-divider"></span>
-                    <div class="p-hero-icon p-hero-icon-sm">💠</div>
-                    <span class="p-mini-hero-title" id="simpleMiniHeroLevelTitle">${currentSimpleLevel}</span>
-                </div>
-                <div class="simple-mini-hero-stats level-range-stats">
-                    <div class="simple-mini-hero-badge badge-accent">
-                        <span class="badge-label">레벨 범위</span>
-                        <span class="badge-value">1710~1780</span>
-                    </div>
-                    <div class="simple-mini-hero-badge badge-purple">
-                        <span class="badge-label">우선순위</span>
-                        <span class="badge-value">골드 3개</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    `;
-}
-
-function simpleRaidMiniHeroHtml() {
-    const meta = simpleRaidMeta[currentSimpleRaid];
-    if (!meta) return "";
-
-    const eng = simpleRaidKickerMap[currentSimpleRaid] || "";
-
-    return `
-        <div class="p-hero p-mini-hero hero-simple-neutral">
-            <div class="p-mini-hero-row">
-                <div class="p-mini-hero-left">
-                    <span class="p-hero-kicker" style="margin-bottom:0;" id="simpleMiniHeroRaidKicker">PRECISION · ${eng}</span>
-                    <span class="p-mini-hero-divider"></span>
-                    <div class="p-hero-icon p-hero-icon-sm">${meta.icon}</div>
-                    <span class="p-mini-hero-title" id="simpleMiniHeroRaidTitle">${meta.label}</span>
-                </div>
-                <div class="simple-mini-hero-stats">
-                    <div class="simple-mini-hero-badge badge-accent">
-                        <span class="badge-label">레이드 유형</span>
-                        <span class="badge-value" id="simpleMiniHeroRaidSummary">${meta.summary}</span>
-                    </div>
-                    <div class="simple-mini-hero-badge badge-purple">
-                        <span class="badge-label">인원</span>
-                        <span class="badge-value" id="simpleMiniHeroRaidSub">${meta.sub}</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    `;
-}
-
-
-
-
-
 /* =============================================
    탭 렌더링
    ============================================= */
@@ -1429,7 +1535,7 @@ el.innerHTML = `
  <!-- 그라데이션 구분선 (정밀계산과 동일 여백) -->
 <div class="divider common-divider-bottom" style="margin-top:40px;margin-bottom:70px;"><hr class="divider-line"></div>
 
-${simpleLevelMiniHeroHtml()}
+${simpleHubHtml("level", levels)}
 
     <div class="simple-grid-layout">
 
@@ -1437,16 +1543,7 @@ ${simpleLevelMiniHeroHtml()}
 
 
                 <div class="simple-controls-col simple-grid-left">
-                    <div class="simple-level-tabs">
-                        ${levels.map(lv => `
-                            <button class="simple-level-tab ${currentSimpleLevel === lv ? "active" : ""}" data-simple-level="${lv}">
-                                <span class="simple-level-tab-main">${lv}</span>
-                                <span class="simple-level-tab-sub">레이드</span>
-                            </button>
-                        `).join("")}
-                    </div>
-                    ${makeRoleToggleHtml()}
-
+                    
                     <div class="simple-cards-full" id="simpleCardsFull"></div>
                 </div><!-- // .simple-grid-left 닫힘 -->
 
@@ -1474,6 +1571,8 @@ el.querySelectorAll(".simple-level-tab[data-simple-level]").forEach(btn => {
 
         const miniHeroVal = document.getElementById("simpleMiniHeroLevelTitle");
         if (miniHeroVal) miniHeroVal.textContent = currentSimpleLevel;
+        const shLevelHub = el.querySelector(".sh");
+        if (shLevelHub) shLevelHub.dataset.theme = currentSimpleLevel;
 
   
 
@@ -1509,7 +1608,7 @@ el.innerHTML = `
 
    
 
-${simpleRaidMiniHeroHtml()}
+${simpleHubHtml("raid", raids)}
 
     <div class="simple-grid-layout">
 
@@ -1517,19 +1616,7 @@ ${simpleRaidMiniHeroHtml()}
 
 
 
-                    <div class="simple-level-tabs">
-                        ${raids.map(key => {
-                            const meta = simpleRaidMeta[key];
-                            return `
-                                <button class="simple-level-tab simple-raid-tab ${currentSimpleRaid === key ? "active" : ""}" data-simple-raid="${key}">
-                                    <span class="simple-level-tab-main">${meta.label}</span>
-                                    <span class="simple-level-tab-sub">${meta.sub}</span>
-                                </button>
-                            `;
-                        }).join("")}
-                    </div>
-                    ${makeRoleToggleHtml()}
-
+                    
                     <div class="simple-cards-full" id="simpleCardsFull"></div>
                 </div><!-- // .simple-grid-left 닫힘 -->
 
@@ -1562,6 +1649,8 @@ el.querySelectorAll(".simple-raid-tab[data-simple-raid]").forEach(btn => {
         const miniSub = document.getElementById("simpleMiniHeroRaidSub");
         if (miniKicker && meta) miniKicker.textContent = `PRECISION · ${simpleRaidKickerMap[currentSimpleRaid] || ""}`;
         if (miniTitle && meta) miniTitle.textContent = meta.label;
+        const shRaidHub = el.querySelector(".sh");
+        if (shRaidHub) shRaidHub.dataset.theme = currentSimpleRaid;
         if (miniSummary && meta) miniSummary.textContent = meta.summary;
         if (miniSub && meta) miniSub.textContent = meta.sub; 
 
@@ -1741,69 +1830,8 @@ export function renderShareCell(share, menu) {
     `;
 }
 
-function renderHead() {
-    document.getElementById("tableHead").innerHTML = "<tr><th>딜지분</th><th>피해/억</th><th>DPS</th></tr>";
-}
-
-function renderComingSoon(title, desc) {
-    document.getElementById("mainContent").innerHTML = `<div class="coming-soon"><h3>${title}</h3><p>${desc}</p></div>`;
-}
-
-function ensureTableWrap() {
-    document.getElementById("mainContent").innerHTML =
-        '<div class="table-wrap" id="tableWrap"><table id="dataTable"><thead id="tableHead"></thead><tbody id="tableBody"></tbody></table></div>';
-}
-
-
-
-
 // 페이지 로드 시 최초 1회만 붙잡아두는 전역 참조.
 // HTML에 없다면 동적으로 직접 빌드하여 소실을 방지합니다.
-let persistentAuctionCalcEl = null;
-
-function getAuctionCalcEl() {
-    if (!persistentAuctionCalcEl) {
-        // 1. 먼저 HTML에 이미 경매 계산기가 존재하는지 찾아봅니다.
-        let el = document.querySelector(".auction-calc") || document.querySelector(".side-auction-link");
-        
-        // 2. [완벽 해결] HTML에 경매 계산기 태그가 없다면, JS가 똑같은 디자인으로 즉석 빌드합니다!
-        if (!el) {
-            el = document.createElement("a");
-            
-            // 현재 폴더 위치(루트 / 인지 dps / 인지)에 맞춰 올바른 상대 경로 지정
-            if (window.location.pathname === "/" || window.location.pathname === "/index.html" || window.location.pathname === "/index") {
-                el.href = "./tools/auction.html";
-            } else {
-                el.href = "../tools/auction.html";
-            }
-            
-            el.className = "side-card side-auction-link";
-            
-            // 기존 HTML에 선언되어 있던 럭셔리한 인라인 스타일 그대로 적용
-            el.style.display = "flex";
-            el.style.flexDirection = "column";
-            el.style.alignItems = "center";
-            el.style.justifyContent = "center";
-            el.style.gap = "6px";
-            el.style.padding = "12px";
-            el.style.textDecoration = "none";
-            el.style.color = "inherit";
-            el.style.borderColor = "rgba(247,202,84,.18)";
-            el.style.transition = "all .2s";
-            el.style.height = "119px";
-            
-            // 구조 삽입
-            el.innerHTML = `
-                <div style="font-size:24px;">🔨</div>
-                <div style="font-size:14px;font-weight:900;color:#f7ca54;">경매 계산기</div>
-                <div style="font-size:11px;color:#667085;text-align:center;line-height:1.45;">실시간 각인서 시세 +<br>손익분기점 계산</div>
-            `;
-        }
-        persistentAuctionCalcEl = el;
-    }
-    return persistentAuctionCalcEl;
-}
-
 
 function getCurrentDpsPageKey() {
     const match = window.location.pathname.match(/\/dps\/(level|raid|serka|belgardin|cathedral|guardian|extreme)(\.html)?$/);
@@ -1817,6 +1845,75 @@ function getAuctionHref() {
         return "./tools/auction.html";
     }
     return "../tools/auction.html";
+}
+
+/* =============================================
+   간편보기 통합 헤더 (미니 히어로 + 역할 토글 + 바로가기 + 탭) · C안
+   ============================================= */
+const SH_ICON_SYNERGY = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h10M4 18h6"/></svg>';
+const SH_ICON_AUCTION = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4l6 6-8 8-6-6zM4 20l4-4"/></svg>';
+const SH_ICON_DEALER = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 17.5 3 6V3h3l11.5 11.5M13 19l6-6M16 16l4 4M9.5 17.5 21 6V3h-3L6.5 14.5M11 19l-6-6M8 16l-4 4"/></svg>';
+const SH_ICON_SUPPORT = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>';
+
+function simpleHubRoleHtml() {
+    const isDealer = currentRoleMode === "dealer";
+    return `
+        <div class="sh-role" role="group" aria-label="역할 선택">
+            <button type="button" class="role-toggle-btn sh-role-dealer ${isDealer ? "active" : ""}" data-role="dealer" aria-label="딜러 잔혈컷">잔혈컷${SH_ICON_DEALER}</button>
+            <button type="button" class="role-toggle-btn sh-role-support ${!isDealer ? "active" : ""}" data-role="support" aria-label="서폿 잔조컷">잔조컷${SH_ICON_SUPPORT}</button>
+        </div>
+    `;
+}
+
+function simpleHubHtml(mode, keys) {
+    const isRaid = mode === "raid";
+    const meta = isRaid ? simpleRaidMeta[currentSimpleRaid] : null;
+    if (isRaid && !meta) return "";
+
+    const icon = isRaid ? meta.icon : "💠";
+    const title = isRaid
+        ? `<span id="simpleMiniHeroRaidTitle">${meta.label}</span>`
+        : `<span id="simpleMiniHeroLevelTitle">${currentSimpleLevel}</span> 레이드`;
+    const pill = isRaid ? "레이드별 보기" : "레벨별 보기";
+    const metaLine = isRaid
+        ? `<span>레이드 유형 <b class="sh-c-blue" id="simpleMiniHeroRaidSummary">${meta.summary}</b></span><i>·</i>
+           <span>인원 <b class="sh-c-gold" id="simpleMiniHeroRaidSub">${meta.sub}</b></span><i>·</i>
+           <span>강투 · 1인분 · 잔혈 컷 비교</span>`
+        : `<span>레벨 범위 <b class="sh-c-blue">1710~1780</b></span><i>·</i>
+           <span>우선순위 <b class="sh-c-gold">골드 3개</b></span><i>·</i>
+           <span>강투 · 1인분 · 잔혈 컷 비교</span>`;
+
+    const tabs = keys.map(k => {
+        if (isRaid) {
+            const m = simpleRaidMeta[k];
+            return `<button type="button" class="simple-level-tab simple-raid-tab sh-tab ${currentSimpleRaid === k ? "active" : ""}" data-simple-raid="${k}">
+                        <span class="sh-tab-main">${m.label}</span><span class="sh-tab-sub">${m.sub}</span>
+                    </button>`;
+        }
+        return `<button type="button" class="simple-level-tab sh-tab ${currentSimpleLevel === k ? "active" : ""}" data-simple-level="${k}">
+                    <span class="sh-tab-main">${k}</span>
+                </button>`;
+    }).join("");
+
+    return `
+        <section class="sh ${isRaid ? "sh-raid" : "sh-level"}" data-theme="${isRaid ? currentSimpleRaid : currentSimpleLevel}">
+            <div class="sh-top">
+                <div class="sh-ico" aria-hidden="true">${icon}</div>
+                <div class="sh-head">
+                    <div class="sh-title-row">
+                        <h2 class="sh-title"><span class="sh-mode">${pill}</span><span class="sh-colon">:</span><span class="sh-main">${title}</span></h2>
+                    </div>
+                    <div class="sh-meta">${metaLine}</div>
+                </div>
+                <div class="sh-actions">
+                    ${simpleHubRoleHtml()}
+                    <a class="sh-util" data-modal="synergy" href="${QUICK_MOVE_SYNERGY_LINK.href}">${SH_ICON_SYNERGY}${QUICK_MOVE_SYNERGY_LINK.label}</a>
+                    <a class="sh-util" data-modal="auction" href="${getAuctionHref()}">${SH_ICON_AUCTION}경매계산기</a>
+                </div>
+            </div>
+            <nav class="sh-tabs" aria-label="${isRaid ? "레이드 선택" : "레벨 선택"}">${tabs}</nav>
+        </section>
+    `;
 }
 
 let persistentQuickMoveEl = null;
@@ -1904,89 +2001,6 @@ function setClearTimeDisabled(disabled) {
    ============================================= */
 
 
-function goldBarHtml(card) {
-    if (!card.gold && !card.bindGold) return "";
-
-    if (card.bindGold && !card.gold) {
-        return `
-            <div class="simple-goldbar">
-                <div class="gold-item">
-                    <div class="gold-item-label">
-                        <img src="https://cdn-lostark.game.onstove.com/efui_iconatlas/money/money_16.png" class="icon" alt="">
-                        <span class="gold-bind-label">귀속 골드</span>
-                    </div>
-                    <div class="gold-item-value gold-bind-value">${card.bindGold}</div>
-                </div>
-            </div>
-        `;
-    }
-
-    if (currentSimpleLevel === "egir-ex" || currentSimpleLevel === "abr-ex") {
-        let orb = 0;
-        if (card.title && card.title.includes("노말")) orb = 150;
-        else if (card.title) orb = 200;
-
-        return `
-            <div class="simple-goldbar">
-                <div class="gold-item">
-                    <div class="gold-item-label">
-                        <img src="https://cdn-lostark.game.onstove.com/efui_iconatlas/money/money_4.png" class="icon" alt="">
-                        <span class="gold-clear-label">클리어 골드</span>
-                    </div>
-                    <div class="gold-item-value gold-clear-value">${card.gold}</div>
-                </div>
-                <div class="gold-item">
-                    <div class="gold-item-label">
-                        <img src="../img/wing_orb.png" class="icon" alt="">
-                        <span class="gold-bind-label">재료</span>
-                    </div>
-                    <div class="gold-item-value gold-bind-value">x${orb}</div>
-                </div>
-            </div>
-        `;
-    }
-
-    if (card.bindGold) {
-        return `
-            <div class="simple-goldbar">
-                <div class="gold-item">
-                    <div class="gold-item-label">
-                        <img src="https://cdn-lostark.game.onstove.com/efui_iconatlas/money/money_4.png" class="icon" alt="">
-                        <span class="gold-clear-label">클리어 골드</span>
-                    </div>
-                    <div class="gold-item-value gold-clear-value">${card.gold}</div>
-                </div>
-                <div class="gold-operator">+</div>
-                <div class="gold-item">
-                    <div class="gold-item-label">
-                        <img src="https://cdn-lostark.game.onstove.com/efui_iconatlas/money/money_16.png" class="icon" alt="">
-                        <span class="gold-bind-label">귀속 골드</span>
-                    </div>
-                    <div class="gold-item-value gold-bind-value">${card.bindGold}</div>
-                </div>
-                <div class="gold-operator">=</div>
-                <div class="gold-total">
-                    <div class="gold-total-label">합계</div>
-                    <div class="gold-total-value">${card.total}</div>
-                </div>
-            </div>
-        `;
-    }
-
-    return `
-        <div class="simple-goldbar">
-            <div class="gold-item">
-                <div class="gold-item-label">
-                    <img src="https://cdn-lostark.game.onstove.com/efui_iconatlas/money/money_4.png" class="icon" alt="">
-                    <span class="gold-clear-label">클리어 골드</span>
-                </div>
-                <div class="gold-item-value gold-clear-value">${card.gold}</div>
-            </div>
-        </div>
-    `;
-}
-
-
 /* =============================================
    칸분리형 HTML
    ============================================= */
@@ -2052,88 +2066,117 @@ function parseSimpleRangeParts(rangeText, cardTitle) {
 /* =============================================
    간편보기 카드 HTML
    ============================================= */
+/* =============================================
+   간편보기 카드 (신규 디자인 · 일러스트형)
+   ============================================= */
+const SC_IMG_BASE = "https://loaviewer.github.io/img/";
+const SC_RAID_INFO = [
+    { key: "세르카",   name: "세르카",     img: "serca.webp",     type: "Shadow Raid",  members: "4인 레이드" },
+    { key: "성당",     name: "지평의 성당", img: "cathedral.webp", type: "Abyss Raid",   members: "4인 레이드" },
+    { key: "벨가르딘", name: "벨가르딘",   img: "belgardin.webp", type: "Shadow Raid",  members: "8인 레이드" },
+    { key: "4막",      name: "4막",        img: "act4.webp",      type: "Kazeros Raid", members: "8인 레이드" },
+    { key: "종막",     name: "종막",        img: "finale.webp",    type: "Kazeros Raid", members: "8인 레이드" }
+];
+
+function getScRaidInfo(title = "") {
+    const info = SC_RAID_INFO.find(r => title.includes(r.key));
+    let diff = "", diffCls = "";
+    if (title.includes("나메")) { diff = "나메"; diffCls = "nm"; }
+    else if (title.includes("하드")) { diff = "하드"; diffCls = "hard"; }
+    else if (title.includes("노말")) { diff = "노말"; diffCls = "normal"; }
+    else {
+        const m = title.match(/(\d+)단계/);
+        if (m) { diff = `${m[1]}단계`; diffCls = `stage stage-${m[1]}`; }
+    }
+    return {
+        key: info ? info.img.replace(".webp", "") : "",
+        name: info ? info.name : title,
+        img: info ? SC_IMG_BASE + info.img : "",
+        type: info ? info.type : "",
+        members: info ? info.members : "",
+        diff, diffCls
+    };
+}
+
+function scFormatNum(n) {
+    return Number(n).toLocaleString("ko-KR");
+}
+
+function scGoldHtml(card) {
+    if (!card.gold && !card.bindGold) return "";
+    if (card.bindGold && !card.gold) {
+        return `<div class="sc-gold"><span class="dot"></span><span class="muted">귀속 골드</span><span>${card.bindGold}</span></div>`;
+    }
+    if (card.bindGold) {
+        return `<div class="sc-gold"><span class="dot"></span><span>클리어 골드 ${card.total || card.gold}</span><span class="muted">(거래 ${card.gold} + 귀속 ${card.bindGold})</span></div>`;
+    }
+    return `<div class="sc-gold"><span class="dot"></span><span>클리어 골드 ${card.gold}</span></div>`;
+}
+
 function simpleCardHtml(card) {
+    const info = getScRaidInfo(card.title);
+    const isSupportModeCard = currentRoleMode === "support";
+    const tankLabel = isSupportModeCard ? "강조컷" : "강투컷";
+    const bloodLabel = isSupportModeCard ? "잔조컷" : "잔혈컷";
+    const roleMul = getRoleMultiplier();
+
     const rows = card.rows.map(r => {
         const badges = (r.badges || []).map(b => {
             const icon = getAttrEmoji(b.text, b.cls);
-            return `<span class="badge ${b.cls}">${icon ? icon + " " : ""}${b.text}</span>`;
+            return `<span class="badge ${b.cls || ""}">${icon}${b.text}</span>`;
         }).join("");
-
-      
+        const gateLabel = /관$/.test(r.gate) ? `${r.gate}문` : r.gate;
         const isPreparing = r.range === "준비중";
-        const rawRangeParts = parseSimpleRangeParts(r.range, card.title);
-        const roleMul = getRoleMultiplier();
-        const rangeParts = rawRangeParts
-            ? {
-                tank: Math.round(rawRangeParts.tank * roleMul),
-                one: Math.round(rawRangeParts.one * roleMul),
-                blood: Math.round(rawRangeParts.blood * roleMul)
-            }
-            : null;
-        const hasTripleRange = !!rangeParts && !isPreparing;
+        const raw = isPreparing ? null : parseSimpleRangeParts(r.range, card.title);
 
+        const head = `
+            <td>
+                <div class="gate-name">${gateLabel}${r.boss ? ` <span class="gate-boss">${r.boss}</span>` : ""}</div>
+                ${badges ? `<div class="gate-sub">${badges}</div>` : ""}
+                ${r.dpscut ? `<div class="gate-dps">${r.dpscut}</div>` : ""}
+            </td>`;
 
+        if (!raw) {
+            return `<tr>${head}<td colspan="3"><span class="val-prep">${r.range}</span></td></tr>`;
+        }
 
-         const isSupportModeCard = currentRoleMode === "support";
-        const tankLabel = isSupportModeCard ? "강조" : "강투";
-        const bloodLabel = isSupportModeCard ? "잔조" : "잔혈";
-
-        const rangeHtml = hasTripleRange
-            ? `
-                <div class="triple-range">
-                    <div class="triple-part tank">
-                        <span class="t-label">${tankLabel}</span>
-                        <span class="t-value">${rangeParts.tank}</span>
-                    </div>
-                    <div class="triple-part one">
-                        <span class="t-label">1인분</span>
-                        <span class="t-value">${rangeParts.one}</span>
-                    </div>
-                    <div class="triple-part blood">
-                        <span class="t-label">${bloodLabel}</span>
-                        <span class="t-value">${rangeParts.blood}</span>
-                    </div>
-                </div>
-            `
-            : `<span class="range-b ${isPreparing ? "preparing" : ""}">${r.range}</span>`;
-
-
-
+        const v = k => scFormatNum(Math.round(raw[k] * roleMul));
         return `
-            <div class="simple-row ${hasTripleRange ? "has-triple-range" : ""}" style="${isPreparing ? "min-height:56px;align-items:center;" : ""}">
-                <div class="simple-row-left">
-                    <span class="gate-b">${r.gate}</span>
-                    <span class="boss-b">${r.boss}</span>
-                    <span class="simple-badges">${badges}</span>
-                </div>
-
-                <div style="text-align:right;">
-                    ${rangeHtml}
-                    ${r.dpscut ? `<div style="font-size:14px;color:#d4bf8a;font-style:italic;margin-top:3px;">${r.dpscut}</div>` : ""}
-                </div>
-            </div>
-        `;
+            <tr>
+                ${head}
+                <td><span class="val tank">${v("tank")}<span class="unit">억</span></span></td>
+                <td><span class="val one">${v("one")}<span class="unit">억</span></span></td>
+                <td><span class="val blood">${v("blood")}<span class="unit">억</span></span></td>
+            </tr>`;
     }).join("");
 
     return `
-        <article class="simple-card ${card.theme}">
-            <div class="simple-left">
-                <div class="simple-node">${card.node}</div>
-            </div>
-
-            <div class="simple-right">
-                <div class="simple-head">
-                    <div class="simple-mobile-title-pack">
-                        <span class="simple-mobile-node">${card.node}</span>
-                        <span class="simple-mobile-name">${card.title}</span>
+        <article class="sc ${card.theme || ""}${info.key ? ` sc-raid-${info.key}` : ""}">
+            <div class="sc-art">
+                ${info.img ? `<img src="${info.img}" alt="${info.name}" width="384" height="512" loading="lazy" decoding="async">` : ""}
+                <div class="sc-art-meta">
+                    <div class="sc-title-row">
+                        <div class="sc-title">${info.name}</div>
+                        ${info.diff ? `<span class="diff-pill ${info.diffCls}">${info.diff}</span>` : ""}
                     </div>
-
-                    <h3 class="simple-title">${card.title}</h3>
-                    <div class="simple-kind">피해/억</div>
+                    ${info.type ? `<div class="sc-type">${info.type}</div>` : ""}
+                    <div class="sc-badges">
+                        <span class="meta-pill level">${card.node}</span>
+                        ${info.members ? `<span class="meta-pill members">${info.members}</span>` : ""}
+                    </div>
                 </div>
-
-                <div class="simple-rows">${rows}</div>
-                ${goldBarHtml(card)}
+            </div>
+            <div class="sc-panel">
+                <table class="sc-table">
+                    <thead><tr>
+                        <th>관문</th>
+                        <th class="tank">${tankLabel}</th>
+                        <th class="one">1인분</th>
+                        <th class="blood">${bloodLabel}</th>
+                    </tr></thead>
+                    <tbody>${rows}</tbody>
+                </table>
+                ${scGoldHtml(card)}
             </div>
         </article>
     `;
@@ -2520,9 +2563,16 @@ function updatePartyDpsDisplay() {
     }
 
     const val = getPartyDpsValue();
-    el.innerHTML = val !== null
-        ? `파티 DPS : <span class="party-dps-value">${fmtPartyDps(val)}</span>`
-        : '파티 DPS : <span class="party-dps-value">-</span>';
+    if (val === null) {
+        el.innerHTML = '파티 DPS : <span class="party-dps-value">-</span>';
+        return;
+    }
+    // 1인분 DPS = 파티 DPS × 1인분 지분 (요약 카드의 1인분 DPS와 같은 기준, 소수 첫째 자리 내림)
+    const shareMenu = currentMenu === "extreme" ? currentExtremeRaid : currentMenu;
+    const onePct = getPrecisionShares(shareMenu).one;
+    const oneDps = floorTo1(val * onePct / 100).toFixed(1);
+    el.innerHTML = `파티 DPS : <span class="party-dps-value">${fmtPartyDps(val)}</span>` +
+        `<span class="party-dps-one">(1인분 : ${oneDps}억)</span>`;
 }
 
 
@@ -2577,31 +2627,42 @@ function makeGuardianHero(tier, boss, bossInfo) {
     `;
 }
 
+/* 가디언 토벌 보스 이미지: https://loaviewer.github.io/img/g/이름.webp */
+const GUARDIAN_IMG_NAME = {
+    "루멘칼리고": "Lumen",
+    "가르가디스": "Gargadeth",
+    "스콜라키아": "Skolakia",
+    "크라티오스": "Krathios",
+    "아게오로스": "Argeos",
+    "드렉탈라스": "Drextalas",
+    "소나벨": "Sonavel",
+    "베스칼": "Veskal",
+    "쿤겔라니움": "Kungelanium",
+    "하누마탄": "Hanumatan",
+    "데스칼루다": "Deskaluda",
+    "이그렉시온": "Igrexion",
+    "벨가누스": "Velganos",
+    "아카테스": "Achates",
+    "엘버하스틱": "Alberhastic"
+};
+
+function getGuardianImgSrc(boss) {
+    const name = GUARDIAN_IMG_NAME[boss];
+    return name ? `${PB_IMG_BASE}g/${name}.webp` : "";
+}
+
 function makeGuardianMiniHero(tier, boss, bossInfo) {
     const bossElementEmoji = getGuardianElementEmojiFromWeakness(bossInfo.attr.text);
-
-    return `
-        <div class="p-hero p-mini-hero hero-guardian">
-            <div class="p-mini-hero-row">
-                <div class="p-mini-hero-left">
-                    <span class="p-hero-kicker" style="margin-bottom:0;">PRECISION · GUARDIAN RAID</span>
-                    <span class="p-mini-hero-divider"></span>
-                    <div class="p-hero-icon p-hero-icon-sm">🐉</div>
-                    <span class="p-mini-hero-title">가디언 토벌</span>
-                </div>
-                <div class="p-mini-hero-stats">
-                    <div>
-                        <div class="p-stat-label" style="margin-bottom:0;">입장 레벨</div>
-                        <div class="p-mini-hero-title">${tier}</div>
-                    </div>
-                    <div>
-                        <div class="p-stat-label" style="margin-bottom:0;">보스명</div>
-                        <div class="p-mini-hero-title">${bossElementEmoji} ${boss}</div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    `;
+    return precisionBannerHtml({
+        menu: "guardian",
+        imgSrc: `${PB_IMG_BASE}g/gato.webp`,
+        title: "가디언 토벌",
+        badgesHtml: `
+            <span class="pb-pill pb-level ${pbLevelColorCls(tier)}">${tier}</span>
+            <span class="pb-pill pb-gate">${GUARDIAN_STAGE_NAME[tier] || ""}</span>
+            <span class="pb-pill pb-gate">${bossElementEmoji} ${boss}</span>`,
+        metaHtml: `<span>레벨과 보스를 선택하면 해당 가디언의 딜지분과 DPS를 확인할 수 있습니다</span>`
+    });
 }
 
 
@@ -2969,23 +3030,71 @@ export function makeRaidPrecisionHero(menu, meta, currentDiff) {
     `;
 }
 
+/* =============================================
+   정밀계산 통합 배너 헤더 (B-2안: 일러스트 + 제목 + 로드아웃 + 바로가기 + 레이드 탭)
+   ============================================= */
+const PB_IMG_BASE = "https://loaviewer.github.io/img/";
+const PB_ART = {
+    serka: "serca.webp",
+    cathedral: "cathedral.webp",
+    belgardin: "belgardin.webp",
+    // 익스트림(모르둠 EX · 종막 EX)은 이미지 하나를 공용으로 사용
+    mordum: "ex.webp",
+    jongmak: "ex.webp"
+};
+
+/* 난이도/입장 레벨 색 → 정밀계산 헤더·가디언 일러스트의 레벨 뱃지 색 (난이도 버튼 색과 동일) */
+function pbLevelColorCls(key) {
+    if (key === "normal" || key === "1730") return "lv-green";
+    if (key === "hard" || key === "1750") return "lv-gold";
+    return "lv-purple";
+}
+
+export function precisionBannerHtml({ menu, title, titleHtml, badgesHtml, metaHtml, loadoutHtml, extraHtml, imgSrc, artBadge }) {
+    const current = getCurrentDpsPageKey();
+    const tabs = QUICK_MOVE_PRECISION_GROUP.map((key) => {
+        const page = QUICK_MOVE_PAGES[key];
+        if (!page) return "";
+        const active = key === current;
+        const disabled = page.disabled || !page.href;
+        return disabled
+            ? `<span class="pb-tab disabled" aria-disabled="true">${page.label}</span>`
+            : `<a class="pb-tab ${active ? "active" : ""}" href="${page.href}"${active ? ' aria-current="page"' : ""}>${page.label}</a>`;
+    }).join("");
+
+    const artSrc = imgSrc || (PB_ART[menu] ? `${PB_IMG_BASE}${PB_ART[menu]}` : "");
+    // 이미지 파일이 아직 없는 경우(신규 보스 등)에는 깨진 아이콘 대신 빈 공백으로 둠
+    const art = artSrc
+        ? `<img src="${artSrc}" alt="${title}" width="384" height="512" decoding="async" onerror="this.remove()">`
+        : "";
+
+    return `
+        <section class="pb pb-menu-${menu}">
+            <div class="pb-main">
+                <div class="pb-art" aria-hidden="${art ? "false" : "true"}">${art}<span class="pb-art-fade"></span>${artBadge ? `<span class="pb-art-badge">${artBadge}</span>` : ""}</div>
+                <div class="pb-info">
+                    <div class="pb-title-row">${titleHtml || `<h2 class="pb-title">${title}</h2>`}${badgesHtml || ""}</div>
+                    <div class="pb-meta">${metaHtml || ""}</div>
+                    ${loadoutHtml ? `<div class="pb-loadout">${loadoutHtml}</div>` : ""}
+                    ${extraHtml ? `<div class="pb-extra">${extraHtml}</div>` : ""}
+                </div>
+                <div class="pb-actions">
+                    <a class="sh-util" data-modal="synergy" href="${QUICK_MOVE_SYNERGY_LINK.href}">${SH_ICON_SYNERGY}${QUICK_MOVE_SYNERGY_LINK.label}</a>
+                    <a class="sh-util" data-modal="auction" href="${getAuctionHref()}">${SH_ICON_AUCTION}경매계산기</a>
+                </div>
+            </div>
+            <nav class="pb-tabs" aria-label="레이드 선택">${tabs}</nav>
+        </section>
+    `;
+}
+
 export function makeRaidMiniHero(menu, meta) {
-    const isSerka = menu === "serka";
-    const isCathedral = menu === "cathedral";
-    const isMordum = menu === "mordum";
     const raidTitle = getRaidDisplayName(menu);
-    const themeClass = isSerka ? "hero-serka" : (isCathedral ? "hero-cathedral" : (isMordum ? "hero-mordum" : "hero-belgardin"));
-    const icon = isSerka ? "🧹" : (isCathedral ? "⛪" : (isMordum ? "⚡" : "🧛"));
 
     const entryLevelMatch = meta.title.match(/\((\d+)\)/);
     const entryLevel = entryLevelMatch ? entryLevelMatch[1] : "-";
     const diffLabel = meta.title.replace(/\s*\(.+\)/, "");
     const gateLabel = meta.gateName;
-
-
-
-
-    const patchBadgeHtml = "";
 
     const miniBattleIconsHtml = buildMiniBattleIconsHtml(menu, meta.diffKey, meta.gateKey, currentRoleMode);
     const miniLoadoutBlock = miniBattleIconsHtml ? `
@@ -2995,22 +3104,18 @@ export function makeRaidMiniHero(menu, meta) {
                 </div>
     ` : "";
 
-    return `
-        <div class="p-hero p-mini-hero ${themeClass}">
-            <div class="p-mini-hero-row">
-                <div class="p-mini-hero-left">
-                    <div class="p-hero-icon p-hero-icon-sm">${icon}</div>
-                    <span class="p-mini-hero-title">${raidTitle}</span>
-                    <span class="p-mini-diff-badge diff-${meta.diffKey}">${diffLabel}</span>
-                    <span class="p-mini-gate-badge">${gateLabel}</span>
-                    <span class="p-mini-level-badge">${entryLevel}</span>
-                    ${patchBadgeHtml}
-                </div>
-
-                ${miniLoadoutBlock}
-            </div>
-        </div>
-    `;
+    const memberText = RAID_MEMBER_COUNT[menu] ? `${RAID_MEMBER_COUNT[menu]} 레이드` : "";
+    return precisionBannerHtml({
+        menu,
+        title: raidTitle,
+        badgesHtml: `
+            <span class="pb-pill pb-diff diff-${meta.diffKey}">${diffLabel}</span>
+            <span class="pb-pill pb-gate">${gateLabel}</span>
+            <span class="pb-pill pb-level ${pbLevelColorCls(meta.diffKey)}">${entryLevel}</span>`,
+        artBadge: memberText,
+        metaHtml: `${memberText ? `<span class="pb-member-text">${memberText}</span><i class="pb-member-text">·</i>` : ""}<span>클리어 시간을 입력하면 딜지분별 피해량·DPS가 실시간 반영됩니다</span>`,
+        loadoutHtml: miniLoadoutBlock
+    });
 }
 
 
@@ -3019,6 +3124,26 @@ export function makeRaidMiniHero(menu, meta) {
 /* =============================================
    가디언 컨트롤
    ============================================= */
+/* 가디언 토벌: 맵 이름 / 잔영 단계 */
+const GUARDIAN_MAP_NAME = {
+    "루멘칼리고": "메마른 절규의 땅",
+    "소나벨": "메마른 절규의 땅",
+    "데스칼루다": "메마른 절규의 땅",
+    "엘버하스틱": "메마른 절규의 땅",
+    "가르가디스": "그늘진 침묵의 늪",
+    "크라티오스": "그늘진 침묵의 늪",
+    "베스칼": "짙은 안개 능선",
+    "벨가누스": "짙은 안개 능선",
+    "스콜라키아": "조각난 선혈의 흉터",
+    "아게오로스": "길 잃은 허무의 땅",
+    "드렉탈라스": "빛바랜 망각의 폐허",
+    "쿤겔라니움": "혹한의 안식처",
+    "하누마탄": "어그러진 안개의 숲",
+    "이그렉시온": "검붉은 대지의 상흔",
+    "아카테스": "붉은 모래 사막"
+};
+const GUARDIAN_STAGE_NAME = { "1730": "잔영 1단계", "1750": "잔영 2단계", "1770": "잔영 3단계" };
+
 function makeGuardianControl(tier, boss, bossList, availList, bossInfo) {
     const oldBosses = ["루멘칼리고","가르가디스","스콜라키아","크라티오스","아게오로스","드렉탈라스","소나벨","베스칼"];
 
@@ -3029,7 +3154,8 @@ function makeGuardianControl(tier, boss, bossList, availList, bossInfo) {
 
         return `
             <div class="guardian-tier-chip ${isActive ? `${cls} active` : ""}" data-tier="${t}">
-                <span class="guardian-tier-chip-text">${t}</span>
+                <span class="guardian-tier-chip-text">${GUARDIAN_STAGE_NAME[t]}</span>
+                <span class="guardian-tier-chip-sub">${t}</span>
             </div>
         `;
     }).join("");
@@ -3038,7 +3164,7 @@ function makeGuardianControl(tier, boss, bossList, availList, bossInfo) {
         const m = gatoMeta[b];
         const isActive = b === boss;
         const isAvail = availList.includes(b);
-        const baseEmoji = getGuardianElementEmojiFromWeakness(m.attr.text);
+        const baseEmoji = getGuardianElementEmojiFromWeakness(m.attr.text) || "🔘";
 
         return `
             <div class="guardian-dropdown-item ${isActive ? "gd-active" : ""} ${isAvail ? "" : "pending"}" data-boss="${b}">
@@ -3059,15 +3185,31 @@ function makeGuardianControl(tier, boss, bossList, availList, bossInfo) {
 
     const oldItems = bossList.filter(b => oldBosses.includes(b)).map(makeDropdownItem).join("");
     const newItems = bossList.filter(b => !oldBosses.includes(b)).map(makeDropdownItem).join("");
-    const triggerEmoji = getGuardianElementEmojiFromWeakness(bossInfo.attr.text);
+    const triggerEmoji = getGuardianElementEmojiFromWeakness(bossInfo.attr.text) || "🔘";
 
     // 요청 반영: [1730][1750][1770] 티어 버튼을 한 줄로, 그 아래 줄에 보스 선택 드롭다운을 배치
     // (guardian-inline-row를 1열로 강제 → 상단 guardian-top-tools(티어+시간버튼), 하단 guardian-select-inline(드롭다운) 순서로 쌓임)
     return `
         <div class="precision-control guardian-inline-control">
+            <div class="gd-art">
+                ${getGuardianImgSrc(boss) ? `<img src="${getGuardianImgSrc(boss)}" alt="${boss}" width="384" height="512" decoding="async" onerror="this.remove()">` : ""}
+                <span class="gd-art-fade"></span>
+                ${GUARDIAN_MAP_NAME[boss] ? `<span class="gd-art-map"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></svg>${GUARDIAN_MAP_NAME[boss]}</span>` : ""}
+                <div class="gd-art-meta">
+                    <div class="gd-art-title-row">
+                        <span class="gd-art-title">${boss}</span>
+                        <span class="gd-art-tier ${pbLevelColorCls(tier)}">${tier}</span>
+                    </div>
+                    <div class="gd-art-badges">
+                        ${makeBadge(bossInfo.type.text, bossInfo.type.cls)}
+                        ${makeBadge(bossInfo.attr.text, bossInfo.attr.cls)}
+                    </div>
+                </div>
+            </div>
             <div class="guardian-inline-row" style="display:grid;grid-template-columns:1fr;gap:12px;">
-                <div class="guardian-top-tools">
-                    <div class="guardian-tier-inline" style="display:grid;grid-template-columns:repeat(3, minmax(0,1fr));gap:8px;">
+                <div class="guardian-top-tools precision-inline-group">
+                    <div class="precision-control-label">입장 레벨 선택</div>
+                    <div class="guardian-tier-inline">
                         ${tierChecks}
                     </div>
 
@@ -3076,7 +3218,8 @@ function makeGuardianControl(tier, boss, bossList, availList, bossInfo) {
                     </button>
                 </div>
 
-                <div class="guardian-select-inline">
+                <div class="guardian-select-inline precision-inline-group">
+                    <div class="precision-control-label">몬스터 선택</div>
                     <div class="guardian-dropdown">
                         <div class="guardian-dropdown-trigger compact">
                             <div class="gd-trigger-name">
@@ -3121,11 +3264,11 @@ function makePrecisionSummary(rowTank, rowOne, rowBlood, getDmgFn, totalSec, men
 
    
     const dpsLabel = isSupport ? "조력 DPS" : "DPS";
-    const dmgLabel = isSupport ? "조력피해" : "피해량";
 
     const makeCard = (key, labelCls, cardCls, dpsCls, defaultShare, row) => {
         const dmg = row ? Math.floor(getDmgFn(row)) : 0;
         const dps = row ? floorTo1(dmg / totalSec).toFixed(1) : "-";
+        const dmgText = String(fmt(dmg));
         const shareVal = (isSupport && row && row.share !== undefined) ? row.share : defaultShare;
         // 서폿 모드: 카드 우측 위에 초록 + 표시
         const supportMark = isSupport
@@ -3139,9 +3282,8 @@ function makePrecisionSummary(rowTank, rowOne, rowBlood, getDmgFn, totalSec, men
                     <span class="precision-summary-label ${labelCls}">${labels[key]}</span>
                     <span class="precision-summary-share">${fmtShare(shareVal)}%</span>
                 </div>
-                <div class="precision-summary-dps-line">
-                    <span class="precision-summary-dpscap ${labelCls}">${dmgLabel}</span>
-                    <span class="precision-summary-dps-main">${fmt(dmg)}</span><span class="precision-summary-unit">억</span>
+                <div class="precision-summary-dps-line" data-len="${dmgText.length}">
+                    <span class="precision-summary-dps-main">${dmgText}</span><span class="precision-summary-unit">억</span>
                 </div>
                 <div class="precision-summary-dmg-pill ${dpsCls}">${dpsLabel} ${dps}억</div>
             </div>
@@ -3313,9 +3455,8 @@ setMainContentWithAdPreservation(
     makeGuardianHero(tier, boss, bossInfo),
     makeGuardianMiniHero(tier, boss, bossInfo),
     `
-    ${makeGuardianControl(tier, boss, bossList, availList, bossInfo)}
+    <div class="precision-layout-split">${makeGuardianControl(tier, boss, bossList, availList, bossInfo)}</div>
 
-    <div class="precision-section-divider"><span>가디언 토벌 딜지분 상세보기</span></div>
     ${makeRoleToggleHtml()}
 
     <div class="coming-soon"><h3>${boss} 준비중</h3><p>해당 보스의 가디언 토벌 데이터는 순차적으로 공개됩니다.</p></div>
@@ -3376,10 +3517,9 @@ setMainContentWithAdPreservation(
     makeGuardianHero(tier, boss, bossInfo),
     makeGuardianMiniHero(tier, boss, bossInfo),
     `
-    ${makeGuardianControl(tier, boss, bossList, availList, bossInfo)}                               
+    <div class="precision-layout-split">${makeGuardianControl(tier, boss, bossList, availList, bossInfo)}</div>                               
 
 
-    <div class="precision-section-divider"><span>가디언 토벌 딜지분 상세보기</span></div>
 
     ${makeRoleToggleHtml()}
     ${makePrecisionSummary(row30, row33, row40, effectiveGetDmg, totalSec, "guardian", isSupportGuardian)}
@@ -3409,7 +3549,14 @@ setMainContentWithAdPreservation(
         // 레벨 체크 이벤트
         document.querySelectorAll(".guardian-tier-chip[data-tier]").forEach(el => {
             el.addEventListener("click", () => {
-                currentGuardianTier = el.dataset.tier;
+                const nextTier = el.dataset.tier;
+                if (nextTier === currentGuardianTier) return;
+                // 같은 가디언을 유지한 채 입장 레벨만 변경 (레벨마다 따로 기억하던 보스 선택이 덮어쓰지 않도록)
+                const keepBoss = getCurrentGuardianBoss();
+                currentGuardianTier = nextTier;
+                if (getGuardianBossListByTier(nextTier).includes(keepBoss)) {
+                    setCurrentGuardianBoss(keepBoss);
+                }
                 renderTable();
             });
         });
@@ -3754,7 +3901,7 @@ async function loadCSV() {
             renderTable();
 
             if (statusEl) {
-                statusEl.textContent = "연동 완료";
+                statusEl.textContent = "";
                 statusEl.style.display = "block";
                 setTimeout(() => { statusEl.style.display = "none"; }, 2000);
             }
@@ -4293,8 +4440,9 @@ function enableSimpleAdSlot() {
 
     if (!gridRight) return;
 
-    if (quickMove) {
-        gridRight.insertBefore(quickMove, gridRight.firstElementChild || null);
+    // 간편보기에서는 빠른 이동 박스를 쓰지 않음 (우측 상단 바로가기로 대체)
+    if (quickMove && quickMove.parentNode) {
+        quickMove.parentNode.removeChild(quickMove);
     }
 
     if (window.getComputedStyle(gridRight).display === "none") {
@@ -4307,7 +4455,6 @@ function enableSimpleAdSlot() {
 function disableSimpleAdSlot() {
     const timeCard = document.getElementById("timeCard");
     const quickMove = getQuickMoveEl();
-    const aside = document.querySelector(".right-column");
 
     if (timeCard) timeCard.style.display = "";
 
@@ -4315,9 +4462,9 @@ function disableSimpleAdSlot() {
     const infoCard = infoHintEl ? infoHintEl.closest(".side-card") : null;
     if (infoCard) infoCard.style.display = "none";
 
-    if (aside && quickMove) {
-        const afterTimeCard = timeCard ? timeCard.nextSibling : (aside.firstElementChild || null);
-        aside.insertBefore(quickMove, afterTimeCard);
+    // 빠른 이동 박스는 제거 (상단 배너의 레이드 탭 + 바로가기 버튼으로 대체)
+    if (quickMove && quickMove.parentNode) {
+        quickMove.parentNode.removeChild(quickMove);
     }
 }
 
@@ -4341,5 +4488,11 @@ function enablePrecisionAdSlot() {
 
 
 
+enhanceTimeCard();
+try {
+    window.matchMedia("(min-width:1100px)").addEventListener("change", () => {
+        if (currentMenu !== "simple" && currentMenu !== "raid-simple") renderTable();
+    });
+} catch (e) {}
 loadCSV();
 acUpdate();
