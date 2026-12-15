@@ -178,6 +178,11 @@
             }
         }
     </style>
+
+
+
+
+
 </head>
 <body class="mobile-content-mode">
     <div id="common-shell"></div>
@@ -271,10 +276,12 @@
                 <ul>
                     <li><span class="doc-accent">GitHub Pages</span> — 웹사이트 호스팅</li>
                     <li><span class="doc-accent">Cloudtype</span> — 백엔드 프록시 서버 호스팅 (로스트아크 오픈 API 키를 클라이언트에 노출하지 않고 안전하게 관리하기 위한 중계 서버)</li>
+                    <li><span class="doc-accent">Upstash</span> — 일부 아이템 히스토리 기록 정보 저장 및 백엔드 데이터 처리</li>
                     <li><span class="doc-accent">Google Sheets</span> — 일부 데이터 관리</li>
                     <li><span class="doc-accent">GoatCounter</span> — 방문 통계 분석 (개인 식별 없는 경량 분석 도구)</li>
                     <li><span class="doc-accent">Supabase</span> — 직업 각인 토너먼트 참여 기록(전적) 저장 및 관리</li>
                     <li><span class="doc-accent">Lost Ark Open API</span> — ㈜스마일게이트가 제공하는 공식 게임 데이터(공지, 이벤트, 콘텐츠 일정 등) 조회</li>
+                    <li><span class="doc-accent">Google AdSense</span> — 서비스 운영 및 유지 비용 충당을 위한 광고 게재</li>
                 </ul>
 
                 <p>
@@ -289,6 +296,10 @@
                     보호하면서 해당 데이터를 중계하는 역할만 수행합니다.
                     캐릭터 조회 시 입력한 캐릭터명은 API 요청에 사용되며, 이 과정에서 이용자 개인정보(계정 · 실명 등)는
                     전송되거나 수집되지 않습니다.
+                </p>
+                <p>
+                    일부 아이템 시세 및 히스토리 기록 정보는 안정적인 데이터 제공과 백엔드 처리를 위해
+                    Upstash에 저장·관리되며, 해당 데이터 역시 게임 내 공개 수치로 이용자 개인을 식별할 수 있는 정보는 포함하지 않습니다.
                 </p>
                 <p>
                     직업 각인 토너먼트에서 발생하는 참여 기록(선택한 각인, 참여 시각 등)은
@@ -307,9 +318,11 @@
 
                 <div class="doc-info-box">
                     <p>
-                        본 사이트는 현재 구글 애드센스(Google AdSense) 심사를 진행 중이며,
-                        승인 전까지는 광고가 게재되지 않습니다.
-                        추후 광고가 게재될 경우, 관련 쿠키 사용 및 광고 서비스 정보를 본 페이지에 업데이트하여 안내합니다.
+                        본 사이트는 서비스 운영 및 유지 비용 충당을 위해 구글 애드센스(Google AdSense) 광고를 게재하고 있습니다.
+                        구글을 포함한 제3자 광고 제공업체는 이용자의 이전 방문 기록을 바탕으로 맞춤형 광고를 제공하기 위해 쿠키(Cookie)를 사용할 수 있습니다.
+                        이용자는
+                        <a class="doc-inline-link" href="https://google.com" target="_blank" rel="noopener noreferrer">구글 광고 설정 페이지</a>를
+                        통해 맞춤형 광고를 해제하거나, 브라우저 설정에서 쿠키 저장을 거부할 수 있습니다.
                     </p>
                 </div>
 
@@ -353,7 +366,7 @@
                 <h2>10. 시행일</h2>
                 <p>
                     본 개인정보처리방침은 <span class="doc-accent">2026년 8월 4일</span>부터 적용됩니다.
-                    (최종 내용 보완: <span class="doc-accent">2026년 11월 30일</span>)
+                    (최종 내용 보완: <span class="doc-accent">2026년 12월 15일</span>)
                 </p>
 
                 <div class="doc-link-row">
@@ -371,6 +384,7 @@
             </div>
         </div>
     </div>
+
 
     <script>
         function goBackSmart() {
