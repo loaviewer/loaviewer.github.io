@@ -8913,7 +8913,7 @@ body.jm-ep-dragging, body.jm-ep-dragging * { cursor: grabbing !important; user-s
 .sc .gate-sub .badge{display:inline-flex;align-items:center;gap:3px;height:18px;padding:0 6px;border-radius:5px;font-size:10px;font-weight:700;border:1px solid rgba(255,255,255,.08);background:rgba(255,255,255,.04);color:#b6c0d4;margin:0}
 .sc .gate-sub .badge .attr-ico{width:12px;height:12px;flex:none;object-fit:contain}
 .sc .gate-dps{margin-top:3px;font-size:11px;color:#d4bf8a;font-style:italic}
-.sc .val{font-size:20px;font-weight:900;font-variant-numeric:tabular-nums;letter-spacing:-.3px;line-height:1.1}
+.sc .val{font-size:20px;font-weight:900;font-variant-numeric:tabular-nums;letter-spacing:-.3px;line-height:1.1;white-space:nowrap}
 .sc .val .unit{margin-left:2px;font-size:11px;font-weight:800;opacity:.72}
 .sc .val.tank{color:var(--sc-tank)}
 .sc .val.one{color:var(--sc-one)}
@@ -8934,9 +8934,10 @@ body.jm-ep-dragging, body.jm-ep-dragging * { cursor: grabbing !important; user-s
   .sc-art{min-height:170px;border-right:none;border-bottom:1px solid rgba(255,255,255,.06)}
   .sc-art img{object-position:center 30%}
   .sc.sc-raid-cathedral .sc-art img{object-position:center 18%}
-  .sc .val{font-size:16px}
-  .sc-table th:first-child{width:40%}
-  .sc-table td,.sc-table th{padding-left:6px;padding-right:6px}
+  .sc .val{font-size:15px}
+  .sc .val .unit{margin-left:1px;font-size:10px}
+  .sc-table th:first-child{width:36%}
+  .sc-table td,.sc-table th{padding-left:3px;padding-right:3px}
   .sc .gate-name{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
   .sc .gate-sub .badge{padding:0 5px}
 }
@@ -9014,10 +9015,12 @@ body.jm-ep-dragging, body.jm-ep-dragging * { cursor: grabbing !important; user-s
 .sh .sh-tab.active .sh-tab-sub{color:#d9b45a}
 @media(max-width:768px){
   .sh-top{padding:14px 14px 12px;gap:12px}
-  .sh-actions{width:100%}
-  .sh-role{flex:1}
-  .sh .role-toggle-btn{flex:1;justify-content:center}
-  .sh-util{min-height:40px;padding:0 10px;font-size:12px}
+  .sh-actions{width:100%;flex-wrap:nowrap;gap:6px}
+  .sh-role{flex:1 1 0;min-width:0}
+  .sh .role-toggle-btn{flex:1;justify-content:center;min-height:36px;padding:0 6px;gap:4px;font-size:12px}
+  .sh .role-toggle-btn svg{width:13px;height:13px}
+  .sh-util{flex:none;min-height:42px;padding:0 9px;gap:5px;font-size:12px}
+  .sh-util svg{width:13px;height:13px}
   .sh .sh-tab{min-width:64px}
   .sh-tab-main{font-size:14px}
 }
