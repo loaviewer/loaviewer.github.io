@@ -8934,11 +8934,11 @@ body.jm-ep-dragging, body.jm-ep-dragging * { cursor: grabbing !important; user-s
   .sc-art{min-height:170px;border-right:none;border-bottom:1px solid rgba(255,255,255,.06)}
   .sc-art img{object-position:center 30%}
   .sc.sc-raid-cathedral .sc-art img{object-position:center 18%}
-  .sc .val{font-size:14px}
-  .sc .val .unit{margin-left:1px;font-size:9.5px}
-  .sc-table th:first-child{width:43%}
-  .sc-table td,.sc-table th{padding-left:3px;padding-right:3px}
-  .sc-table td:first-child,.sc-table th:first-child{padding-left:8px}
+  .sc .val{font-size:13.5px;letter-spacing:-.4px}
+  .sc .val .unit{margin-left:1px;font-size:9px}
+  .sc-table th:first-child{width:47%}
+  .sc-table td,.sc-table th{padding-left:0;padding-right:0}
+  .sc-table td:first-child,.sc-table th:first-child{padding-left:8px;padding-right:4px}
   .sc .gate-name{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
   .sc .gate-sub{gap:3px}
   .sc .gate-sub .badge{flex:none;white-space:nowrap;padding:0 4px;font-size:9.5px;gap:2px}
