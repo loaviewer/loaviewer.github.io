@@ -9220,11 +9220,13 @@ body.jm-ep-dragging, body.jm-ep-dragging * { cursor: grabbing !important; user-s
 @media(max-width:768px){
   .guardian-inline-control{z-index:120}
   .guardian-inline-control .gd-art-map{max-width:calc(100% - 20px)}
-  .guardian-inline-control .guardian-top-tools{display:grid !important;grid-template-columns:minmax(0,1fr) auto;align-items:stretch;gap:10px}
-  .guardian-inline-control .guardian-top-tools > .precision-control-label{grid-column:1 / -1;margin:0}
+  /* 라벨 → 잔영 단계 버튼(전체 폭) → 클리어 타임 입력 버튼 순으로 세로 배치 */
+  .guardian-inline-control .guardian-top-tools{display:grid !important;grid-template-columns:minmax(0,1fr);align-items:stretch;gap:10px}
+  .guardian-inline-control .guardian-top-tools > .precision-control-label{margin:0}
   .guardian-inline-control .guardian-tier-inline{min-width:0}
-  .guardian-inline-control .guardian-tier-chip-text{font-size:12px}
-  .guardian-inline-control .guardian-mobile-time-btn{align-self:stretch;white-space:nowrap}
+  .guardian-inline-control .guardian-tier-chip{padding:6px 2px}
+  .guardian-inline-control .guardian-tier-chip-text{font-size:13px}
+  .guardian-inline-control .guardian-mobile-time-btn{min-height:44px;white-space:nowrap}
   .guardian-dropdown .guardian-dropdown-list{z-index:400}
   .guardian-dropdown .gd-item-badges{grid-template-columns:48px 112px;grid-auto-flow:column}
   .guardian-dropdown .gd-item-badges > *{padding-left:4px;padding-right:4px}
