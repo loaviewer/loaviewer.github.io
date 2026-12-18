@@ -1149,3 +1149,13 @@ html{scrollbar-gutter:stable}                 /* 스크롤바가 나중에 생�
     text-align:center!important;
   }
 }
+
+/* 모바일 메인: 카오스게이트/필드보스 카드 내용이 카드 높이(160px)를 넘쳐 아래가 잘리던 문제 수정
+   헤더(제목+시간+타이머 배지) 3줄 + 배너 52 + 보상줄 34 + 패딩 = 약 176px 필요 → 180px로 확보 */
+@media (max-width:760px){
+  .loaviewer-section .card-grid{ grid-auto-rows:180px; }
+  .loaviewer-section .card{ height:180px!important; min-height:180px!important; }
+  .loaviewer-section .card-sm .card-header{ margin-bottom:6px; gap:4px 6px; }
+  .loaviewer-section .card-sm .badge-timer{ min-width:0!important; padding:3px 7px; line-height:1.4; }
+  .loaviewer-section .card-sm .reward-section{ margin-top:6px; }
+}
