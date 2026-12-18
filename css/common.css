@@ -1603,3 +1603,26 @@ body.standalone-dps-page:not(.lvs-ready):not([data-no-subhero]) #common-shell { 
 .gnb-drawer-link:has(.loaview-menu-badge){overflow:visible}
 .gnb-drawer-link>.loaview-menu-badge{top:-7px;right:-4px;transform:none}
 
+
+
+/* ============================================================
+   메가 메뉴 카드: OP/호감 총경기 + 한 해 분석표 (맨 오른쪽 빈 칸, 광고 없음)
+   - li 가 .gnb-nav-list 안에 있어서 카드 위에 마우스가 있어도 메뉴가 닫히지 않음
+   - 1100px 미만에서는 숨김(모바일은 드로어 메뉴의 "한 해 분석표" 링크 사용)
+   ============================================================ */
+.gnb-mega-card{display:none;list-style:none}
+@media(min-width:1100px){
+  .gnb-mega-card{position:absolute;z-index:3;right:24px;top:100%;margin-top:28px;width:160px;box-sizing:border-box;padding:12px 12px 12px;border-radius:14px;
+    background:linear-gradient(180deg,rgba(232,184,75,.10),rgba(255,255,255,.025));border:1px solid rgba(232,184,75,.28);
+    box-shadow:0 10px 24px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.06)}
+  .gnb-nav-list:hover .gnb-mega-card,.gnb-nav-list:has(:focus-visible) .gnb-mega-card{display:block}
+  .gmc-k{margin-bottom:9px;font-size:9px;font-weight:900;letter-spacing:1.6px;color:#c9a14a;white-space:nowrap}
+  .gmc-stat{display:flex;flex-direction:column;gap:2px;margin-bottom:7px;padding:7px 10px;border-radius:9px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.06)}
+  .gmc-stat span{font-size:10px;font-weight:800;color:#8b96ad}
+  .gmc-stat b{font-size:16px;font-weight:900;line-height:1.1;color:#fff;font-variant-numeric:tabular-nums}
+  .gmc-stat.op b{color:#bdf26a}
+  .gmc-stat.fv b{color:#fdba74}
+  .gmc-btn{display:flex;align-items:center;justify-content:center;gap:5px;height:34px;margin-top:9px;border-radius:9px;text-decoration:none;white-space:nowrap;
+    font-size:12px;font-weight:900;color:#1a1300;background:linear-gradient(135deg,var(--gold),#c99527);box-shadow:0 6px 16px rgba(232,184,75,.18);transition:transform .15s ease,opacity .15s ease}
+  .gmc-btn:hover{transform:translateY(-1px);opacity:.94}
+}
