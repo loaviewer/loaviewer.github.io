@@ -112,12 +112,12 @@ button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
 .vt-item{position:relative;margin-bottom:14px;padding:16px 18px;border-radius:18px;background:linear-gradient(180deg,rgba(255,255,255,.045),rgba(255,255,255,.015));border:1px solid var(--line)}
 .vt-item .dot{position:absolute;left:-46px;top:16px;width:36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:15px;font-weight:900;color:#1a1300;
   background:linear-gradient(180deg,#ffe27a,#ffc400);box-shadow:0 0 16px rgba(255,200,0,.5)}
-.vt-item.tmp .dot{background:linear-gradient(180deg,#ffb27a,#ff7a3c);box-shadow:0 0 16px rgba(255,120,60,.5)}
+.vt-item[data-kind="temp"] .dot{background:linear-gradient(180deg,#ffb27a,#ff7a3c);box-shadow:0 0 16px rgba(255,120,60,.5)}
 .vt-item.open .dot{background:rgb(var(--op));box-shadow:0 0 16px rgba(var(--op),.5);font-size:13px}
 .vt-item .r1{display:flex;align-items:center;gap:10px}
 .vt-item .d{font-size:24px;font-weight:900}
 .vt-item .k{padding:2px 10px;border-radius:99px;font-size:11px;font-weight:800;color:#ffe799;background:rgba(255,215,0,.1);border:1px solid rgba(255,215,0,.22)}
-.vt-item.tmp .k{color:#ffb88a;background:rgba(255,140,70,.1);border-color:rgba(255,140,70,.25)}
+.vt-item[data-kind="temp"] .k{color:#ffb88a;background:rgba(255,140,70,.1);border-color:rgba(255,140,70,.25)}
 .vt-item h4{margin-top:8px;font-size:16px;font-weight:900}
 .vt-item p{margin-top:5px;font-size:13px;line-height:1.6;color:var(--muted);font-weight:600}
 .vt-item.open{padding:12px 18px}.vt-item.open .d{font-size:17px}
@@ -213,7 +213,11 @@ html.mob .dual{grid-template-columns:1fr;gap:0}
 html.mob .dual .tag,html.mob .hrow.hh{display:none}
 html.mob.m-op .slide .dual>.fv,html.mob.m-op .slide .tcol.fv,html.mob.m-op .slide .hrow>.hcell.fv{display:none}
 html.mob.m-fv .slide .dual>.op,html.mob.m-fv .slide .tcol.op,html.mob.m-fv .slide .hrow>.hcell.op{display:none}
-html.mob .hrow{grid-template-columns:44px 1fr}
+html.mob .hrow{grid-template-columns:44px minmax(0,1fr)}
+html.mob .hrow>.mo{grid-column:1}
+html.mob .hrow>.hcell{grid-column:2;min-width:0;position:relative}
+html.mob .hcell .st{position:absolute;right:8px;top:7px;left:auto}
+html.mob .hcell[hidden],html.mob .dual>[hidden],html.mob .tcol[hidden]{display:none!important}
 html.mob .dual[style*="margin-left"]{margin-left:0!important;grid-template-columns:1fr!important}
 html.mob .slide .tcol .tag{display:flex}
 html.mob .sl-title{font-size:26px}
@@ -380,7 +384,7 @@ function buildSlides(DD){
 
   /* 2. 패치 타임라인 */
   const items = [`<div class="vt-item open anim" style="--i:2"><span class="dot">▶</span><div class="r1"><span class="d">4/7</span><span class="k">오픈</span><b style="font-size:15px">직각 토너먼트 오픈</b></div></div>`]
-    .concat(PATCHES.map((p,i)=>`<div class="vt-item${p.kind==="임시"?" tmp":""} anim" style="--i:${i+3}"><span class="dot">${i+1}</span>
+    .concat(PATCHES.map((p,i)=>`<div class="vt-item anim" data-kind="${p.kind==="임시"?"temp":"reg"}" style="--i:${i+3}"><span class="dot">${i+1}</span>
       <div class="r1"><span class="d">${p.label}</span><span class="k">${p.kind} 패치</span></div><h4>${p.title}</h4><p>${p.sum}</p></div>`));
   S.push({title:"패치 타임라인", html: head("패치 타임라인","올해의 <em>밸런스 패치</em> 5번","<div class='anim' style='--i:2;margin-top:10px'><span class='chip gold'>정기 4 · 임시 1</span></div>") + `<div class="vt">${items.join("")}</div>`});
 
@@ -536,6 +540,9 @@ function syncTabs(){
   const root = document.documentElement;
   root.classList.toggle("m-op", MT==="op"); root.classList.toggle("m-fv", MT==="fv");
   document.querySelectorAll("#mtabs button").forEach(b=>b.classList.toggle("on", b.dataset.t===MT));
+  const mobNow = document.documentElement.classList.contains("mob");
+  document.querySelectorAll(".hrow>.hcell.op,.dual>.op,.tcol.op").forEach(e=>{ e.hidden = mobNow && MT==="fv"; });
+  document.querySelectorAll(".hrow>.hcell.fv,.dual>.fv,.tcol.fv").forEach(e=>{ e.hidden = mobNow && MT==="op"; });
   const has = els[idx] && els[idx].querySelector(".dual,.hrow,.tcol");
   $("#mtabs").style.visibility = has ? "visible" : "hidden";
 }
@@ -544,7 +551,7 @@ function fit(){
   const mob = W <= 760 || H <= 520;
   if(mob !== MOB){
     MOB = mob; document.documentElement.classList.toggle("mob", mob);
-    if(DD) render();
+    if(DD) render(); else syncTabs();
   }
   if(mob){
     stage.style.transform = "none"; stage.style.left = "0px"; stage.style.top = "0px";
