@@ -1150,12 +1150,33 @@ html{scrollbar-gutter:stable}                 /* 스크롤바가 나중에 생�
   }
 }
 
-/* 모바일 메인: 카오스게이트/필드보스 카드 내용이 카드 높이(160px)를 넘쳐 아래가 잘리던 문제 수정
-   헤더(제목+시간+타이머 배지) 3줄 + 배너 52 + 보상줄 34 + 패딩 = 약 176px 필요 → 180px로 확보 */
+/* ===== 모바일 메인 카드 정리 (카오스게이트/필드보스/모험 섬) ===== */
 @media (max-width:760px){
-  .loaviewer-section .card-grid{ grid-auto-rows:180px; }
-  .loaviewer-section .card{ height:180px!important; min-height:180px!important; }
-  .loaviewer-section .card-sm .card-header{ margin-bottom:6px; gap:4px 6px; }
-  .loaviewer-section .card-sm .badge-timer{ min-width:0!important; padding:3px 7px; line-height:1.4; }
+  /* 카드 높이 통일: 세 카드 모두 150px 고정 → 데이터 로딩 전후에도 밀림 없음 */
+  .loaviewer-section .card-grid{ grid-auto-rows:150px; row-gap:10px; }
+  .loaviewer-section .card{ height:150px!important; min-height:150px!important; }
+
+  /* 상단 두 카드(카오스게이트/필드보스): 제목 왼쪽, 상태 배지는 우측 위에 작게 한 줄로 */
+  .loaviewer-section .card-sm{ padding:12px 10px!important; }
+  .loaviewer-section .card-sm .card-header{
+    flex-wrap:nowrap; align-items:flex-start; gap:4px;
+    height:30px!important; min-height:30px!important; margin-bottom:6px;
+  }
+  .loaviewer-section .card-sm .card-header-left{ flex:1 1 0; min-width:0; }
+  .loaviewer-section .card-sm .card-title{ font-size:10.5px; overflow:hidden; text-overflow:ellipsis; }
+  .loaviewer-section .card-sm .start-time-text{ font-size:9px; margin-top:1px; }
+  .loaviewer-section .card-sm .badge-timer{
+    flex:0 0 auto; margin:0; min-width:0!important;
+    font-size:8px!important; line-height:1.3; padding:2px 5px!important; border-radius:5px;
+  }
   .loaviewer-section .card-sm .reward-section{ margin-top:6px; }
+
+  /* 모험 섬 카드: 아이템 아래 빈 공간 제거 + 섬 카드 간격 정리 */
+  .loaviewer-section #island-card .card-header{ margin-bottom:8px; }
+  .loaviewer-section .island-card-unit{ gap:6px; }
+  .loaviewer-section .island-card-unit .reward-section{ margin-top:0; }
+
+  /* 카드 아래 구분선까지의 여백 축소 */
+  .lv-divider{ margin-top:4px!important; }
+  .loaviewer-section .card-grid{ margin-bottom:0; }
 }
