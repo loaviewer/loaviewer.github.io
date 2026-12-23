@@ -798,8 +798,7 @@ a{text-decoration:none;color:inherit;}
 .week-cal-day.is-today .wd,
 .week-cal-day.is-today .md{color:#fff;}
 /* 골드섬 있는 날: 날짜 금색 (오전/오후 중 1번이라도 해당되면) */
-.week-cal-day.has-gold .md,
-.week-cal-day.is-today.has-gold .md{color:#ffd24a;text-shadow:0 0 10px rgba(255,200,60,.55);}
+/* 골드섬 날짜 색상 제거됨 */
 @media(max-width:900px){
   .section-head-schedule{
     flex-direction:column;
@@ -1179,4 +1178,285 @@ html{scrollbar-gutter:stable}                 /* 스크롤바가 나중에 생�
   /* 카드 아래 구분선까지의 여백 축소 */
   .lv-divider{ margin-top:4px!important; }
   .loaviewer-section .card-grid{ margin-bottom:0; }
+}
+
+
+/* ===== 스케줄 콘텐츠 (2부) ===== */
+.loaviewer-section{position:relative;z-index:2;overflow:visible;}
+.section-head-schedule{position:relative;z-index:3;}
+.sched-toolbar{
+  display:flex;align-items:center;justify-content:space-between;gap:12px;
+  margin:0 0 14px;flex-wrap:wrap;
+}
+.sched-toolbar-left{display:flex;align-items:center;gap:10px;flex-wrap:wrap;}
+.sched-pill{
+  display:inline-flex;align-items:center;height:28px;padding:0 12px;border-radius:999px;
+  background:linear-gradient(135deg,rgba(91,156,245,.18),rgba(155,126,240,.12));
+  border:1px solid rgba(125,211,252,.25);color:#9fd4ff;font-size:11px;font-weight:800;letter-spacing:.4px;
+}
+.sched-toolbar-desc{font-size:12px;color:#7a869e;font-weight:600;}
+.sched-updated{font-size:11px;color:#6f7b96;font-variant-numeric:tabular-nums;}
+
+.sched-grid{
+  display:grid;
+  grid-template-columns:repeat(5, minmax(0, 1fr));
+  gap:10px;
+  padding:8px 0 12px;
+  overflow:visible;
+}
+@media (max-width:1100px){
+  .sched-grid{grid-template-columns:repeat(5, minmax(140px, 1fr)); overflow-x:auto;}
+}
+@media (max-width:720px){
+  .sched-grid{grid-template-columns:repeat(5, minmax(150px, 1fr));}
+}
+
+@media (max-width:900px){
+  
+}
+
+.sched-card{
+  position:relative;overflow:hidden;border-radius:18px;min-height:132px;
+  border:1px solid rgba(255,255,255,.08);
+  background:#0d121a;
+  cursor:pointer;
+  transition:transform .18s ease, border-color .18s ease, box-shadow .18s ease;
+}
+.sched-card:hover{
+  transform:translateY(-4px) scale(1.03);
+  border-color:rgba(125,211,252,.32);
+  box-shadow:0 14px 30px rgba(0,0,0,.45);
+  z-index:5;
+}
+.sched-card.is-active{
+  border-color:rgba(232,184,75,.5);
+  box-shadow:0 0 0 1px rgba(232,184,75,.22), 0 12px 28px rgba(0,0,0,.4);
+  z-index:4;
+}
+.sched-card-bg{
+  position:absolute;inset:0;
+  background-size:cover;background-position:center;
+}
+.sched-card-art{
+  position:absolute;right:-2%;top:50%;transform:translateY(-52%);
+  width:52%;height:78%;
+  background-size:contain;background-repeat:no-repeat;background-position:center right;
+  opacity:.72;filter:drop-shadow(0 10px 18px rgba(0,0,0,.4));
+  pointer-events:none;
+}
+.sched-card-shade{
+  position:absolute;inset:0;
+  background:linear-gradient(180deg,rgba(6,10,16,.15) 0%, rgba(6,10,16,.55) 45%, rgba(6,10,16,.92) 100%);
+}
+.sched-card-body{
+  position:relative;z-index:1;height:100%;min-height:132px;overflow:hidden;
+  display:flex;flex-direction:column;justify-content:flex-end;padding:14px 14px 14px;
+}
+.sched-card-name{
+  font-size:15px;font-weight:900;color:#fff;letter-spacing:-.2px;
+  text-shadow:0 2px 10px rgba(0,0,0,.55);
+  margin-bottom:8px;
+}
+.sched-card-status{
+  display:inline-flex;align-items:center;gap:6px;
+  width:fit-content;max-width:100%;
+  height:28px;padding:0 10px;border-radius:9px;
+  font-size:12px;font-weight:800;font-variant-numeric:tabular-nums;
+  background:rgba(0,0,0,.45);border:1px solid rgba(255,255,255,.1);color:#dbe7ff;
+  backdrop-filter:blur(6px);
+}
+.sched-card-status.is-live{
+  color:#1a1300;background:linear-gradient(135deg,#f0c75e,#d7a53a);
+  border-color:transparent;
+}
+.sched-card-status.is-soon{
+  color:#c8f7d4;border-color:rgba(52,211,153,.25);background:rgba(16,40,30,.55);
+}
+.sched-card-status.is-later{
+  color:#c7d2e5;background:rgba(20,24,34,.55);
+}
+
+.sched-detail{
+  margin-top:14px;border-radius:18px;border:1px solid rgba(255,255,255,.08);
+  background:linear-gradient(180deg,#101622 0%, #0c1118 100%);
+  overflow:hidden;
+}
+.sched-detail-inner{
+  display:grid;grid-template-columns:180px 1fr auto;gap:16px;align-items:center;padding:14px;
+}
+@media (max-width:720px){
+  .sched-detail-inner{grid-template-columns:1fr; }
+}
+.sched-detail-media{
+  width:100%;aspect-ratio:16/10;border-radius:12px;background:#0a0e14 center/cover no-repeat;
+  border:1px solid rgba(255,255,255,.06);
+}
+.sched-detail-name{font-size:18px;font-weight:900;color:#fff;margin-bottom:6px;}
+.sched-detail-meta{font-size:13px;color:#9fb0cc;font-weight:700;margin-bottom:6px;}
+.sched-detail-note{font-size:12px;color:#7a869e;line-height:1.55;}
+.sched-detail-close{
+  width:36px;height:36px;border-radius:10px;border:1px solid rgba(255,255,255,.08);
+  background:rgba(255,255,255,.04);color:#c7d2e5;font-size:20px;cursor:pointer;
+}
+.sched-detail-close:hover{background:rgba(255,255,255,.08);color:#fff;}
+
+.sched-empty{
+  grid-column:1/-1;padding:28px;text-align:center;color:#7a869e;font-size:13px;
+  border:1px dashed rgba(255,255,255,.08);border-radius:16px;
+}
+
+.sched-detail-rewards{margin-top:12px;}
+.sched-rewards-label{font-size:11px;font-weight:800;color:#8fa0bc;letter-spacing:.4px;margin-bottom:8px;}
+.sched-rewards-list{display:flex;flex-wrap:wrap;gap:6px;}
+.sched-reward-chip{
+  display:inline-flex;align-items:center;height:26px;padding:0 10px;border-radius:8px;
+  background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);
+  color:#d5deef;font-size:11px;font-weight:700;
+}
+.sched-detail-media{
+  background-size:contain !important;background-repeat:no-repeat !important;background-position:center !important;
+  background-color:rgba(255,255,255,.03);
+}
+
+.sched-reward-chip{
+  display:inline-flex;align-items:center;gap:6px;height:30px;padding:0 10px 0 6px;border-radius:9px;
+  background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);
+  color:#d5deef;font-size:11px;font-weight:700;
+}
+.sched-reward-icon{
+  width:22px;height:22px;object-fit:contain;border-radius:5px;
+  background:rgba(0,0,0,.25);
+}
+
+/* 2부 안내 팝업 */
+body.popup-open{overflow:hidden;}
+.part2-popup{position:fixed;inset:0;z-index:9999;display:flex;align-items:center;justify-content:center;padding:20px;}
+.part2-popup[hidden]{display:none !important;}
+.part2-popup-backdrop{
+  position:absolute;inset:0;
+  background:radial-gradient(ellipse at 50% 30%, rgba(91,80,180,.35), rgba(4,8,14,.82) 55%);
+  backdrop-filter:blur(8px);
+}
+.part2-popup-panel{
+  position:relative;z-index:1;width:min(460px,100%);
+  background:
+    linear-gradient(145deg, rgba(124,92,255,.12), transparent 40%),
+    linear-gradient(180deg,#171e2c 0%, #0f141e 100%);
+  border:1px solid rgba(167,139,250,.28);
+  border-radius:20px;
+  box-shadow:0 28px 70px rgba(0,0,0,.6), 0 0 0 1px rgba(255,255,255,.04) inset;
+  padding:0 0 18px;overflow:hidden;
+}
+.part2-popup-hero{
+  padding:22px 22px 14px;
+  background:linear-gradient(120deg, rgba(99,102,241,.22), rgba(56,189,248,.10) 55%, transparent);
+  border-bottom:1px solid rgba(255,255,255,.06);
+}
+.part2-popup-x{
+  position:absolute;top:12px;right:12px;width:34px;height:34px;border-radius:10px;
+  border:1px solid rgba(255,255,255,.1);background:rgba(0,0,0,.25);
+  color:#e2e8f0;font-size:20px;cursor:pointer;line-height:1;z-index:2;
+}
+.part2-popup-x:hover{background:rgba(255,255,255,.1);color:#fff;}
+.part2-popup-badge{
+  display:inline-flex;height:24px;padding:0 10px;border-radius:999px;align-items:center;
+  font-size:10px;font-weight:800;letter-spacing:.7px;color:#e9d5ff;
+  background:linear-gradient(90deg,rgba(168,85,247,.25),rgba(56,189,248,.18));
+  border:1px solid rgba(192,132,252,.35);margin-bottom:10px;
+}
+.part2-popup-title{margin:0;font-size:19px;font-weight:900;color:#fff;letter-spacing:-.3px;}
+.part2-popup-body{margin:0;padding:16px 22px 4px;font-size:13.5px;line-height:1.7;color:#b6c2d6;}
+.part2-popup-body .accent{color:#c4b5fd;font-weight:800;}
+.part2-popup-body .hl{
+  color:#fde68a;font-weight:800;
+  background:linear-gradient(90deg,rgba(250,204,21,.12),transparent);
+  padding:1px 4px;border-radius:4px;
+}
+.part2-popup-actions{display:flex;justify-content:flex-end;gap:8px;flex-wrap:wrap;padding:14px 22px 0;}
+.part2-btn{
+  height:38px;padding:0 16px;border-radius:11px;font-size:13px;font-weight:800;cursor:pointer;border:1px solid transparent;
+}
+.part2-btn.ghost{background:rgba(255,255,255,.03);border-color:rgba(255,255,255,.12);color:#c7d2e5;}
+.part2-btn.ghost:hover{background:rgba(255,255,255,.07);color:#fff;}
+.part2-btn.primary{
+  background:linear-gradient(135deg,#8b5cf6,#6366f1 50%,#38bdf8);
+  color:#fff;border:none;box-shadow:0 8px 22px rgba(99,102,241,.35);
+}
+.part2-btn.primary:hover{filter:brightness(1.08);}
+.sched-reward-fallback{
+  width:22px;height:22px;border-radius:5px;display:inline-flex;align-items:center;justify-content:center;
+  background:rgba(139,92,246,.25);color:#e9d5ff;font-size:10px;font-weight:800;
+}
+
+
+.sched-kind-tag{
+  display:inline-flex;align-items:center;height:18px;padding:0 6px;margin-right:6px;
+  border-radius:6px;font-size:10px;font-weight:800;vertical-align:middle;
+  background:rgba(248,113,113,.18);color:#fecaca;border:1px solid rgba(248,113,113,.3);
+}
+.sched-rewards-hint{font-weight:600;color:#6f7b96;font-size:10px;margin-left:6px;}
+.sched-reward-swatch{
+  width:18px;height:18px;border-radius:5px;flex-shrink:0;
+  background:linear-gradient(135deg,rgba(255,255,255,.2),rgba(255,255,255,.05));
+  border:1px solid rgba(255,255,255,.12);
+}
+.tone-red .sched-reward-swatch{background:linear-gradient(135deg,#f87171,#b91c1c);}
+.tone-blue .sched-reward-swatch{background:linear-gradient(135deg,#60a5fa,#1d4ed8);}
+.tone-green .sched-reward-swatch{background:linear-gradient(135deg,#4ade80,#15803d);}
+.tone-violet .sched-reward-swatch{background:linear-gradient(135deg,#c084fc,#6b21a8);}
+.tone-purple .sched-reward-swatch{background:linear-gradient(135deg,#a78bfa,#5b21b6);}
+.tone-pink .sched-reward-swatch{background:linear-gradient(135deg,#f0abfc,#a21caf);}
+.tone-cyan .sched-reward-swatch{background:linear-gradient(135deg,#22d3ee,#0e7490);}
+.tone-orange .sched-reward-swatch{background:linear-gradient(135deg,#fb923c,#c2410c);}
+.tone-gold .sched-reward-swatch{background:linear-gradient(135deg,#fbbf24,#b45309);}
+.tone-gray .sched-reward-swatch{background:linear-gradient(135deg,#94a3b8,#475569);}
+
+.sched-note-text{font-size:12.5px;color:#b6c2d6;line-height:1.55;margin-bottom:6px;}
+.sched-note-sub{font-size:11.5px;color:#8fa0bc;margin-bottom:8px;}
+.sched-entry-box{
+  margin-top:10px;padding:10px 12px;border-radius:12px;
+  background:rgba(248,113,113,.06);border:1px solid rgba(248,113,113,.18);
+}
+.sched-entry-title{font-size:11px;font-weight:800;color:#fecaca;margin-bottom:6px;letter-spacing:.3px;}
+.sched-entry-list{margin:0;padding-left:16px;color:#d5deef;font-size:12px;line-height:1.55;}
+.sched-entry-list li{margin:2px 0;}
+.sched-tier-box{margin-top:12px;}
+.sched-tier-table{
+  display:grid;gap:4px;max-height:200px;overflow:auto;padding-right:4px;
+  border:1px solid rgba(255,255,255,.06);border-radius:10px;padding:8px;
+  background:rgba(0,0,0,.2);
+}
+.sched-tier-row{
+  display:flex;align-items:center;gap:10px;padding:5px 8px;border-radius:8px;
+  background:rgba(255,255,255,.02);
+}
+.sched-tier-n{
+  flex:0 0 52px;font-size:11px;font-weight:800;color:#c4b5fd;
+}
+.sched-tier-p{font-size:11.5px;color:#b6c2d6;}
+.sched-tier-p b{color:#e8eef8;font-weight:800;}
+.sched-tier-foot{margin-top:6px;font-size:10.5px;color:#6f7b96;}
+
+.sched-card-body{overflow:hidden;}
+.sched-card-name{
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%;
+}
+.sched-card-status{
+  max-width:100%;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+}
+.sched-card-badges{
+  position:absolute;top:10px;left:10px;right:10px;z-index:2;
+  display:flex;flex-wrap:wrap;gap:4px;pointer-events:none;
+}
+.sched-card.is-boss .sched-card-body{padding-top:36px;}
+.sched-week-tag{
+  display:inline-flex;align-items:center;height:18px;padding:0 6px;
+  border-radius:6px;font-size:10px;font-weight:800;
+  background:rgba(251,191,36,.16);color:#fde68a;border:1px solid rgba(251,191,36,.3);
+}
+.sched-kind-tag{
+  display:inline-flex;align-items:center;height:18px;padding:0 6px;
+  border-radius:6px;font-size:10px;font-weight:800;
+  background:rgba(248,113,113,.18);color:#fecaca;border:1px solid rgba(248,113,113,.3);
 }
