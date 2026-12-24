@@ -48,7 +48,7 @@ export let currentCombo = "hard_gate1";
 let currentGatoBoss = "루멘칼리고";
 let currentGato1750Boss = "루멘칼리고";
 let currentGato1770Boss = "루멘칼리고";
-let currentSimpleLevel = "1770";
+let currentSimpleLevel = "1765";
 let currentGuardianTier = "1770";
 let acMembers = 4;
 let currentSimpleRaid = "belgardin";
@@ -231,6 +231,47 @@ function enhanceTimeCard() {
     base.parentNode.insertBefore(chips, base.nextSibling);
 }
 
+// 가디언 토벌: 기존 배치는 그대로 두고 흐림 + 중앙 안내만 덧씌움 (다른 메뉴에서는 해제)
+function syncGuardianWip() {
+    const on = currentMenu === "guardian";
+    // 이전에 흐리게 한 요소는 먼저 모두 해제
+    document.querySelectorAll("[data-guardian-wip]").forEach(el => {
+        el.style.filter = el.style.opacity = el.style.pointerEvents = el.style.userSelect = "";
+        el.inert = false;
+        delete el.dataset.guardianWip;
+    });
+
+    if (on) {
+        const done = [];
+        const dim = el => {
+            if (!el || done.some(d => d.contains(el))) return;
+            // display:contents 요소는 흐림이 적용되지 않으므로 자식에게 적용
+            if (getComputedStyle(el).display === "contents") { Array.from(el.children).forEach(dim); return; }
+            el.dataset.guardianWip = "1";
+            el.style.filter = "blur(4px)";
+            el.style.opacity = "0.65";
+            el.style.pointerEvents = "none";
+            el.style.userSelect = "none";
+            el.inert = true;
+            done.push(el);
+        };
+        // 본문(설정·결과), 왼쪽으로 옮겨진 묶음, 클리어 타임 카드
+        const body = document.getElementById("precisionBodySlot");
+        Array.from(body ? body.children : []).forEach(dim);
+        dim(document.getElementById("precisionSideCol"));
+        dim(document.getElementById("timeCard"));
+    }
+
+    let notice = document.getElementById("guardianWipNotice");
+    if (!on) { notice?.remove(); return; }
+    if (notice) return;
+    notice = document.createElement("div");
+    notice.id = "guardianWipNotice";
+    notice.textContent = "현재 페이지는 가디언 프론티어 작업 예정입니다.";
+    notice.style.cssText = "position:fixed;left:50%;top:55%;transform:translate(-50%,-50%);z-index:999;width:max-content;max-width:90vw;box-sizing:border-box;padding:22px 30px;border-radius:14px;background:rgba(15,17,26,.94);border:1px solid #f7ca54;color:#fff;font-size:18px;font-weight:700;text-align:center;word-break:keep-all;pointer-events:none;";
+    document.body.appendChild(notice);
+}
+
 export function setMainContentWithAdPreservation(heroHtml, miniHeroHtml, bodyHtml) {
     const mainContent = document.getElementById("mainContent");
     const heroSlot = document.getElementById("precisionHeroSlot"); // 이제 content-grid 바깥(HTML에 이미 존재)
@@ -277,6 +318,7 @@ export function setMainContentWithAdPreservation(heroHtml, miniHeroHtml, bodyHtm
 
     syncPrecisionSideStack(bodySlot);
     applyPrecisionTableRange();
+    syncGuardianWip();
 }
 
 
@@ -1134,7 +1176,7 @@ if (currentMenu === "raid-simple") {
 function applyMenuFromQuery() {
     if (isStandaloneLevelPage) {
         currentMenu = "simple";
-        currentSimpleLevel = "1750";
+        currentSimpleLevel = "1740";
         document.querySelectorAll(".menu-item").forEach(btn => btn.classList.remove("active"));
         document.querySelector('.menu-item[data-menu="simple"]')?.classList.add("active");
         setBaseTimeByMenu(currentMenu);
@@ -1236,7 +1278,7 @@ if (currentMenu === "serka") {
 } else if (currentMenu === "raid-simple") {
     currentSimpleRaid = "cathedral";
 } else if (currentMenu === "simple" && currentSimpleLevel !== "egir-ex" && currentSimpleLevel !== "abr-ex") {
-    currentSimpleLevel = "1750";
+    currentSimpleLevel = "1740";
 }
 
         document.querySelectorAll(".menu-item").forEach(btn => {
@@ -1311,7 +1353,7 @@ function simpleHeroHtml() {
 
                     <div class="simple-hero-stat">
                         <div class="simple-hero-stat-label">LEVEL RANGE</div>
-                        <div class="simple-hero-stat-value">1710 ~ 1780</div>
+                        <div class="simple-hero-stat-value">1710 ~ 1790</div>
                         <div class="simple-hero-stat-sub">추가 레이드는 아래 펼치기</div>
                     </div>
                 </div>
@@ -1325,7 +1367,7 @@ function simpleHeroHtml() {
    ============================================= */
 
 function getSimpleCardMapByTitle() {
-    const orderedLevels = ["1710", "1720", "1730", "1740", "1750", "1770", "1780"];
+    const orderedLevels = ["1710", "1715", "1720", "1730", "1740", "1765", "1790"];
     const map = {};
 
     orderedLevels.forEach(level => {
@@ -1508,6 +1550,7 @@ function simpleRaidHeroHtml() {
    ============================================= */
 
 function renderTabs() {
+    clampCathedralCombo();
     const el = document.getElementById("tabs");
     el.classList.remove("simple-tabs");
 
@@ -1518,7 +1561,7 @@ function renderTabs() {
             return;
         }
 
-        const levels = ["1710", "1720", "1730", "1740", "1750", "1770", "1780"];
+        const levels = ["1710", "1715", "1720", "1730", "1740", "1765", "1790"];
 
        
 
@@ -1679,6 +1722,46 @@ function clearAllData() {
     parsedData.gato1730 = {};
     parsedData.gato1750 = {};
     parsedData.gato1770 = {};
+}
+
+/* 23일 패치 기준 하드코딩 (normal=하드, hard=마스터, nightmare=나이트메어)
+   hp: [1관, 2관] 원 단위, sup: 서폿 1명 초당 딜 */
+const RAID_HP = {
+    belgardin: { supports: 2, sec: [600, 780], shares: [10, 30, 16.6],
+        normal:    { sup: 5000000,  hp: [1796602325518, 1979707460876] },
+        hard:      { sup: 12000000, hp: [4195221574955, 4622772026024] },
+        nightmare: { sup: 25000000, hp: [8416987875259, 9274840091708] } },
+    serka: { supports: 1, sec: [600, 600], shares: [25, 50, 33],
+        normal:    { sup: 4000000, hp: [652255861101, 775988399593] },
+        hard:      { sup: 4000000, hp: [1485235640443, 1767021360458] },
+        nightmare: { sup: 4000000, hp: [3192315474225, 3797965595082] } },
+    cathedral: { supports: 1, sec: [600, 600], shares: [25, 50, 33],
+        normal:    { sup: 4000000, hp: [580292671815 + 37510746508, 608534156675] },
+        hard:      { sup: 4000000, hp: [1367907381549 + 88613130457, 1434490511863] } }
+};
+
+function fillHardcodedRaids() {
+    Object.entries(RAID_HP).forEach(([raid, cfg]) => {
+        const [min, max, one] = cfg.shares;
+        const shares = [];
+        for (let p = min; p <= max; p++) shares.push(p);
+        if (!shares.includes(one)) shares.push(one);
+        shares.sort((a, b) => a - b);
+        parsedData[raid] = { normal: [], hard: [], nightmare: [] };
+        ["normal", "hard", "nightmare"].forEach(diff => {
+            const d = cfg[diff];
+            if (!d) return;
+            const net = d.hp.map((hp, i) => hp - d.sup * cfg.supports * cfg.sec[i]);
+            const dmg = (i, share) => Math.floor(net[i] * Math.round(share * 10) / 1000 / 1e8);
+            parsedData[raid][diff] = shares.map(share => ({ share, g1: dmg(0, share), g2: dmg(1, share) }));
+        });
+    });
+}
+
+function clampCathedralCombo() {
+    if (currentMenu === "cathedral" && currentCombo.startsWith("nightmare_")) {
+        currentCombo = currentCombo.replace("nightmare_", "hard_");
+    }
 }
 
 function parseBlock(lines, startRow, target) {
@@ -1879,7 +1962,7 @@ function simpleHubHtml(mode, keys) {
         ? `<span>레이드 유형 <b class="sh-c-blue" id="simpleMiniHeroRaidSummary">${meta.summary}</b></span><i>·</i>
            <span>인원 <b class="sh-c-gold" id="simpleMiniHeroRaidSub">${meta.sub}</b></span><i>·</i>
            <span>강투 · 1인분 · 잔혈 컷 비교</span>`
-        : `<span>레벨 범위 <b class="sh-c-blue">1710~1780</b></span><i>·</i>
+        : `<span>레벨 범위 <b class="sh-c-blue">1710~1790</b></span><i>·</i>
            <span>우선순위 <b class="sh-c-gold">골드 3개</b></span><i>·</i>
            <span>강투 · 1인분 · 잔혈 컷 비교</span>`;
 
@@ -2082,6 +2165,7 @@ function getScRaidInfo(title = "") {
     const info = SC_RAID_INFO.find(r => title.includes(r.key));
     let diff = "", diffCls = "";
     if (title.includes("나메")) { diff = "나메"; diffCls = "nm"; }
+    else if (title.includes("마스터")) { diff = "마스터"; diffCls = "hard"; }
     else if (title.includes("하드")) { diff = "하드"; diffCls = "hard"; }
     else if (title.includes("노말")) { diff = "노말"; diffCls = "normal"; }
     else {
@@ -2661,7 +2745,7 @@ function makeGuardianMiniHero(tier, boss, bossInfo) {
             <span class="pb-pill pb-level ${pbLevelColorCls(tier)}">${tier}</span>
             <span class="pb-pill pb-gate">${GUARDIAN_STAGE_NAME[tier] || ""}</span>
             <span class="pb-pill pb-gate">${bossElementEmoji} ${boss}</span>`,
-        metaHtml: `<span>레벨과 보스를 선택하면 해당 가디언의 딜지분과 DPS를 확인할 수 있습니다</span>`
+        metaHtml: `<span style="color:#f7ca54;font-weight:700">가디언 프론티어 작업중 입니다.</span>`
     });
 }
 
@@ -2677,6 +2761,27 @@ function getRewardDataSource(menu) {
     return null;
 }
 
+// 아이템 등급별 배경색
+const REWARD_GRADE_BG = {
+    "일반": "background:linear-gradient(135deg,#232323,#575757)",
+    "영웅": "background:linear-gradient(135deg,#261331,#480d5d)",
+    "전설": "background:linear-gradient(135deg,#362003,#9e5f04)",
+    "고대": "background:linear-gradient(135deg,#3d3325,#dcc999)"
+};
+
+// 클리어 골드를 거래 가능 / 귀속으로 나눠 표시
+function clearGoldLines(data) {
+    const toN = v => Number(String(v || "0").replace(/,/g, ""));
+    const bind = toN(data.bindGold);
+    const trade = toN(data.gold) - bind;
+    const line = (label, value, color) => value > 0 ? `
+        <div class="rw-currency">
+            <div class="rw-currency-left"><img class="rw-currency-icon" src="https://cdn-lostark.game.onstove.com/efui_iconatlas/money/money_4.png" alt="${label}"><span style="color:${color}">${label}</span></div>
+            <span class="rw-gold" style="color:${color}">${value.toLocaleString()}</span>
+        </div>` : "";
+    return line("거래 가능 골드", trade, "#f7ca54") + line("귀속 골드", bind, "#ff8fab");
+}
+
 function makeRewardWidget(menu, comboKey) {
     const dataSource = getRewardDataSource(menu);
     const data = dataSource ? dataSource[comboKey] : null;
@@ -2687,7 +2792,7 @@ function makeRewardWidget(menu, comboKey) {
     const moreBtnId = `rewardMoreBtn_${menu}`;
 
     const itemSlots = (items) => items.map(item =>
-        `<div class="rw-slot" title="${item.name}"><img src="${item.src}" alt="${item.name}" loading="lazy"><span class="rw-count">${item.count}</span></div>`
+        `<div class="rw-slot" title="${item.name}" style="${REWARD_GRADE_BG[item.grade] || ""}"><img src="${item.src}" alt="${item.name}" loading="lazy"><span class="rw-count">${item.count}</span></div>`
     ).join("");
 
     const goldLine = (gold) => gold ? `
@@ -2706,7 +2811,7 @@ function makeRewardWidget(menu, comboKey) {
         <div class="rw-widget" id="${widgetId}">
             <div class="rw-title">클리어 보상</div>
             <div class="rw-grid">${itemSlots(data.clearItems)}</div>
-            ${goldLine(data.gold)}
+            ${clearGoldLines(data)}
             ${shardLine(data.shard)}
 
             <div class="rw-more-area">
@@ -2731,7 +2836,7 @@ function makeRewardWidgetMobile(menu, comboKey) {
     const moreBtnId = `mobileRewardMoreBtn_${menu}`;
 
     const itemSlots = (items) => items.map(item =>
-        `<div class="rw-slot" title="${item.name}"><img src="${item.src}" alt="${item.name}" loading="lazy"><span class="rw-count">${item.count}</span></div>`
+        `<div class="rw-slot" title="${item.name}" style="${REWARD_GRADE_BG[item.grade] || ""}"><img src="${item.src}" alt="${item.name}" loading="lazy"><span class="rw-count">${item.count}</span></div>`
     ).join("");
 
     const goldLine = (gold) => gold ? `
@@ -2756,7 +2861,7 @@ function makeRewardWidgetMobile(menu, comboKey) {
         <div class="rw-widget mobile-rw-widget">
             <div class="rw-title">클리어 보상</div>
             <div class="rw-grid">${itemSlots(data.clearItems)}</div>
-            ${goldLine(data.gold)}
+            ${clearGoldLines(data)}
             ${shardLine(data.shard)}
 
             <div class="rw-more-area">
@@ -2952,15 +3057,14 @@ export function makeRaidPrecisionHero(menu, meta, currentDiff) {
 
     const pills = isSerka
         ? [
-            { key: "normal", text: "노말 · 1710" },
-            { key: "hard", text: "하드 · 1730" },
-            { key: "nightmare", text: "나메 · 1740" }
+            { key: "normal", text: "하드 · 1715" },
+            { key: "hard", text: "마스터 · 1740" },
+            { key: "nightmare", text: "나메 · 1765" }
         ]
         : isCathedral
         ? [
-            { key: "normal", text: "1단계 · 1700" },
-            { key: "hard", text: "2단계 · 1720" },
-            { key: "nightmare", text: "3단계 · 1750" }
+            { key: "normal", text: "하드 · 1715" },
+            { key: "hard", text: "마스터 · 1740" }
         ]
         : isMordum
         ? [
@@ -2969,9 +3073,9 @@ export function makeRaidPrecisionHero(menu, meta, currentDiff) {
             { key: "nightmare", text: "나메 · 1780" }
         ]
         : [
-            { key: "normal", text: "노말 · 1750" },
-            { key: "hard", text: "하드 · 1770" },
-            { key: "nightmare", text: "나메 · 1780" }
+            { key: "normal", text: "하드 · 1740" },
+            { key: "hard", text: "마스터 · 1765" },
+            { key: "nightmare", text: "나메 · 1790" }
         ];
 
     const heroBattleIconsHtml = buildHeroBattleIconsHtml(menu, meta.diffKey, meta.gateKey, currentRoleMode, gateLabel);
@@ -3307,6 +3411,8 @@ initJongmakEsEvents();
    메인 테이블 렌더링
    ============================================= */
 export function renderTable() {
+    clampCathedralCombo();
+    syncGuardianWip();
     // 종막 에스더 입력 팝업은 종막 화면에서만 보이도록 (다른 화면으로 가면 숨김, 돌아오면 다시 표시)
     const _jmEs = document.getElementById("jmEsPopup");
     if (_jmEs && !(currentMenu === "extreme" && currentExtremeRaid === "jongmak")) { _jmEs.style.display = "none"; setJongmakEsScrollLock(false); }
@@ -3637,20 +3743,19 @@ if (currentMenu === "serka" || currentMenu === "cathedral" || currentMenu === "b
 
     const groups = currentMenu === "serka"
         ? [
-            { diffKey: "normal", label: "노말", level: "1710", cls: "pd-green" },
-            { diffKey: "hard", label: "하드", level: "1730", cls: "pd-gold" },
-            { diffKey: "nightmare", label: "나메", level: "1740", cls: "pd-purple" }
+            { diffKey: "normal", label: "하드", level: "1715", cls: "pd-green" },
+            { diffKey: "hard", label: "마스터", level: "1740", cls: "pd-gold" },
+            { diffKey: "nightmare", label: "나메", level: "1765", cls: "pd-purple" }
         ]
         : currentMenu === "cathedral"
         ? [
-            { diffKey: "normal", label: "1단계", level: "1700", cls: "pd-green" },
-            { diffKey: "hard", label: "2단계", level: "1720", cls: "pd-gold" },
-            { diffKey: "nightmare", label: "3단계", level: "1750", cls: "pd-purple" }
+            { diffKey: "normal", label: "하드", level: "1715", cls: "pd-green" },
+            { diffKey: "hard", label: "마스터", level: "1740", cls: "pd-gold" }
         ]
         : [
-            { diffKey: "normal", label: "노말", level: "1750", cls: "pd-green" },
-            { diffKey: "hard", label: "하드", level: "1770", cls: "pd-gold" },
-            { diffKey: "nightmare", label: "나메", level: "1780", cls: "pd-purple" }
+            { diffKey: "normal", label: "하드", level: "1740", cls: "pd-green" },
+            { diffKey: "hard", label: "마스터", level: "1765", cls: "pd-gold" },
+            { diffKey: "nightmare", label: "나메", level: "1790", cls: "pd-purple" }
         ];
 
     const currentDiff = currentCombo.split("_")[0];
@@ -3869,9 +3974,7 @@ async function loadCSV() {
             const cachedLines = cachedCsv.split(/\r?\n/);
 
             clearAllData();
-            parseCathedral(cachedLines);
-            parseSerka(cachedLines);
-            parseBelgardin(cachedLines);
+            fillHardcodedRaids();
             parseGato1730(cachedLines);
             parseGato1750(cachedLines);
             parseGato1770(cachedLines);
@@ -3882,6 +3985,7 @@ async function loadCSV() {
             }
         }
 
+        fillHardcodedRaids();
         const resp = await fetch(CSV_URL);
         const csvText = await resp.text();
         const lines = csvText.split(/\r?\n/);
@@ -3889,9 +3993,7 @@ async function loadCSV() {
         localStorage.setItem(CACHE_KEY, csvText);
 
         clearAllData();
-        parseCathedral(lines);
-        parseSerka(lines);
-        parseBelgardin(lines);
+        fillHardcodedRaids();
         parseGato1730(lines);
         parseGato1750(lines);
         parseGato1770(lines);
@@ -4032,7 +4134,7 @@ document.querySelectorAll(".menu-item").forEach(btn => {
 
         if (menu === "simple") {
             currentMenu = "simple";
-            currentSimpleLevel = "1750";
+            currentSimpleLevel = "1740";
         }
         else if (menu === "raid-simple") {
             currentMenu = "raid-simple";

@@ -10,37 +10,37 @@ export const raidMeta = {
     serka: {
         normal_gate1: {
             diffKey: "normal", gateKey: "gate1",
-            title: "노말 (1710)", gateName: "1관",
+            title: "하드 (1715)", gateName: "1관",
             type: { text: "인간", cls: "type-human" },
             attr: { text: "속성 없음", cls: "attr-none" }
         },
         normal_gate2: {
             diffKey: "normal", gateKey: "gate2",
-            title: "노말 (1710)", gateName: "2관",
+            title: "하드 (1715)", gateName: "2관",
             type: { text: "고대", cls: "type-ancient" },
             attr: { text: "성속성 취약", cls: "attr-holy" }
         },
         hard_gate1: {
             diffKey: "hard", gateKey: "gate1",
-            title: "하드 (1730)", gateName: "1관",
+            title: "마스터 (1740)", gateName: "1관",
             type: { text: "인간", cls: "type-human" },
             attr: { text: "속성 없음", cls: "attr-none" }
         },
         hard_gate2: {
             diffKey: "hard", gateKey: "gate2",
-            title: "하드 (1730)", gateName: "2관",
+            title: "마스터 (1740)", gateName: "2관",
             type: { text: "고대", cls: "type-ancient" },
             attr: { text: "성속성 취약", cls: "attr-holy" }
         },
         nightmare_gate1: {
             diffKey: "nightmare", gateKey: "gate1",
-            title: "나메 (1740)", gateName: "1관",
+            title: "나이트메어 (1765)", gateName: "1관",
             type: { text: "인간", cls: "type-human" },
             attr: { text: "속성 없음", cls: "attr-none" }
         },
         nightmare_gate2: {
             diffKey: "nightmare", gateKey: "gate2",
-            title: "나메 (1740)", gateName: "2관",
+            title: "나이트메어 (1765)", gateName: "2관",
             type: { text: "고대", cls: "type-ancient" },
             attr: { text: "성속성 취약", cls: "attr-holy" }
         }
@@ -48,37 +48,37 @@ export const raidMeta = {
     cathedral: {
         normal_gate1: {
             diffKey: "normal", gateKey: "gate1",
-            title: "1단계 (1700)", gateName: "1관",
+            title: "하드 (1715)", gateName: "1관",
             type: { text: "인간", cls: "type-human" },
             attr: { text: "암속성 취약", cls: "attr-dark" }
         },
         normal_gate2: {
             diffKey: "normal", gateKey: "gate2",
-            title: "1단계 (1700)", gateName: "2관",
+            title: "하드 (1715)", gateName: "2관",
             type: { text: "인간", cls: "type-human" },
             attr: { text: "암속성 취약", cls: "attr-dark" }
         },
         hard_gate1: {
             diffKey: "hard", gateKey: "gate1",
-            title: "2단계 (1720)", gateName: "1관",
+            title: "마스터 (1740)", gateName: "1관",
             type: { text: "인간", cls: "type-human" },
             attr: { text: "암속성 취약", cls: "attr-dark" }
         },
         hard_gate2: {
             diffKey: "hard", gateKey: "gate2",
-            title: "2단계 (1720)", gateName: "2관",
+            title: "마스터 (1740)", gateName: "2관",
             type: { text: "인간", cls: "type-human" },
             attr: { text: "암속성 취약", cls: "attr-dark" }
         },
         nightmare_gate1: {
             diffKey: "nightmare", gateKey: "gate1",
-            title: "3단계 (1750)", gateName: "1관",
+            title: "나이트메어 없음", gateName: "1관",
             type: { text: "인간", cls: "type-human" },
             attr: { text: "암속성 취약", cls: "attr-dark" }
         },
         nightmare_gate2: {
             diffKey: "nightmare", gateKey: "gate2",
-            title: "3단계 (1750)", gateName: "2관",
+            title: "나이트메어 없음", gateName: "2관",
             type: { text: "인간", cls: "type-human" },
             attr: { text: "암속성 취약", cls: "attr-dark" }
         }
@@ -86,37 +86,37 @@ export const raidMeta = {
     belgardin: {
         normal_gate1: {
             diffKey: "normal", gateKey: "gate1",
-            title: "노말 (1750)", gateName: "1관",
+            title: "하드 (1740)", gateName: "1관",
             type: { text: "인간", cls: "type-human" },
             attr: { text: "성속성 취약", cls: "attr-holy" }
         },
         normal_gate2: {
             diffKey: "normal", gateKey: "gate2",
-            title: "노말 (1750)", gateName: "2관",
+            title: "하드 (1740)", gateName: "2관",
             type: { text: "고대", cls: "type-ancient" },
             attr: { text: "성속성 취약", cls: "attr-holy" }
         },
         hard_gate1: {
             diffKey: "hard", gateKey: "gate1",
-            title: "하드 (1770)", gateName: "1관",
+            title: "마스터 (1765)", gateName: "1관",
             type: { text: "인간", cls: "type-human" },
             attr: { text: "성속성 취약", cls: "attr-holy" }
         },
         hard_gate2: {
             diffKey: "hard", gateKey: "gate2",
-            title: "하드 (1770)", gateName: "2관",
+            title: "마스터 (1765)", gateName: "2관",
             type: { text: "고대", cls: "type-ancient" },
             attr: { text: "성속성 취약", cls: "attr-holy" }
         },
         nightmare_gate1: {
             diffKey: "nightmare", gateKey: "gate1",
-            title: "나메 (1780)", gateName: "1관",
+            title: "나이트메어 (1790)", gateName: "1관",
             type: { text: "인간", cls: "type-human" },
             attr: { text: "성속성 취약", cls: "attr-holy" }
         },
         nightmare_gate2: {
             diffKey: "nightmare", gateKey: "gate2",
-            title: "나메 (1780)", gateName: "2관",
+            title: "나이트메어 (1790)", gateName: "2관",
             type: { text: "고대", cls: "type-ancient" },
             attr: { text: "성속성 취약", cls: "attr-holy" }
         }
@@ -133,7 +133,7 @@ export const raidMeta = {
             },
             hard_gate1: {
                 diffKey: "hard", gateKey: "gate1",
-                title: "하드 (1770)", gateName: "1관",
+                title: "마스터 (1765)", gateName: "1관",
                 type: { text: "고대", cls: "type-ancient" },
                 attr: { text: "토속성 취약", cls: "attr-earth" },
                 phase2: { type: { text: "정령", cls: "type-spirit" }, attr: { text: "속성 없음", cls: "attr-none" } },
@@ -141,7 +141,7 @@ export const raidMeta = {
             },
             nightmare_gate1: {
                 diffKey: "nightmare", gateKey: "gate1",
-                title: "나메 (1780)", gateName: "1관",
+                title: "나이트메어 (1790)", gateName: "1관",
                 type: { text: "고대", cls: "type-ancient" },
                 attr: { text: "토속성 취약", cls: "attr-earth" },
                 phase2: { type: { text: "정령", cls: "type-spirit" }, attr: { text: "속성 없음", cls: "attr-none" } },
@@ -473,12 +473,34 @@ export const simpleData = {
                 gold: "32,000", bindGold: "16,000", total: "48,000"
             },
             {
-                theme: "b-green", title: "세르카 노말", node: "1710",
+                theme: "b-green", title: "4막 노말", node: "1700",
                 rows: [
-                    { gate: "1관", boss: "세르카", badges: [{ text: "인간", cls: "type-human" }], range: "1100 - 1480" },
-                    { gate: "2관", boss: "코르부스", badges: [{ text: "고대", cls: "type-ancient" }, { text: "성속성 취약", cls: "attr-holy" }], range: "1430 - 1900" }
+                    { gate: "1관", boss: "에키드나", badges: [{ text: "악마", cls: "type-demon" }], range: "740 - 990" },
+                    { gate: "2관", boss: "아르모체", badges: [{ text: "고대", cls: "type-ancient" }, { text: "화속성 취약", cls: "attr-fire" }], range: "950 - 1270" }
+                ],
+                gold: "27,000", bindGold: "13,500", total: "40,500"
+            }
+        ]
+    },
+    1715: {
+        sectionTitle: "1715 레이드",
+        intro: "<i>해당 레벨대에 입장할수있는 레이드를 나열하였습니다.</i>",
+        cards: [
+            {
+                theme: "b-green", title: "종막 노말", node: "1710",
+                rows: [
+                    { gate: "1관", boss: "카제로스", badges: [{ text: "대악마", cls: "type-archdemon" }], range: "1190 - 1590" },
+                    { gate: "2관", boss: "카제로스", badges: [{ text: "대악마", cls: "type-archdemon" }], range: "1050 - 1400" }
                 ],
                 gold: "32,000", bindGold: "16,000", total: "48,000"
+            },
+            {
+                theme: "b-green", title: "세르카 하드", node: "1715",
+                rows: [
+                    { gate: "1관", boss: "세르카", badges: [{ text: "인간", cls: "type-human" }], range: "1949 - 2599" },
+                    { gate: "2관", boss: "코르부스", badges: [{ text: "고대", cls: "type-ancient" }, { text: "성속성 취약", cls: "attr-holy" }], range: "2320 - 3094" }
+                ],
+                gold: "10,500", bindGold: "31,500", total: "42,000"
             },
             {
                 theme: "b-green", title: "4막 노말", node: "1700",
@@ -489,36 +511,19 @@ export const simpleData = {
                 gold: "27,000", bindGold: "13,500", total: "40,500"
             },
             {
-                theme: "b-gray", title: "성당 1단계", node: "1700",
+                theme: "b-green", title: "성당 하드", node: "1715",
                 rows: [
-                    { gate: "1관", boss: "대주교", badges: [{ text: "인간", cls: "type-human" }, { text: "암속성 취약", cls: "attr-dark" }], range: "994 - 1326" },
-                    { gate: "2관", boss: "광신의 인도자", badges: [{ text: "인간", cls: "type-human" }, { text: "암속성 취약", cls: "attr-dark" }], range: "937 - 1250" }
+                    { gate: "1관", boss: "대주교", badges: [{ text: "인간", cls: "type-human" }, { text: "암속성 취약", cls: "attr-dark" }], range: "1846 - 2461" },
+                    { gate: "2관", boss: "광신의 인도자", badges: [{ text: "인간", cls: "type-human" }, { text: "암속성 취약", cls: "attr-dark" }], range: "1818 - 2424" }
                 ],
-                gold: "", bindGold: "30,000", total: ""
+                gold: "", bindGold: "40,000", total: ""
             }
         ]
     },
-
     1720: {
         sectionTitle: "1720 레이드",
         intro: "<i>해당 레벨대에 입장할수있는 레이드를 나열하였습니다.</i>",
         cards: [
-            {
-                theme: "b-gold", title: "4막 하드", node: "1720",
-                rows: [
-                    { gate: "1관", boss: "에키드나", badges: [{ text: "악마", cls: "type-demon" }], range: "1425 - 1900" },
-                    { gate: "2관", boss: "아르모체", badges: [{ text: "고대", cls: "type-ancient" }, { text: "화속성 취약", cls: "attr-fire" }], range: "1575 - 2100" }
-                ],
-                gold: "38,000", bindGold: "", total: ""
-            },
-            {
-                theme: "b-gold", title: "성당 2단계", node: "1720",
-                rows: [
-                    { gate: "1관", boss: "대주교", badges: [{ text: "인간", cls: "type-human" }, { text: "암속성 취약", cls: "attr-dark" }], range: "2161 - 2882" },
-                    { gate: "2관", boss: "광신의 인도자", badges: [{ text: "인간", cls: "type-human" }, { text: "암속성 취약", cls: "attr-dark" }], range: "2089 - 2786" }
-                ],
-                gold: "", bindGold: "40,000", total: ""
-            },
             {
                 theme: "b-green", title: "종막 노말", node: "1710",
                 rows: [
@@ -528,29 +533,36 @@ export const simpleData = {
                 gold: "32,000", bindGold: "16,000", total: "48,000"
             },
             {
-                theme: "b-gray", title: "세르카 노말", node: "1710",
+                theme: "b-green", title: "세르카 하드", node: "1715",
                 rows: [
-                    { gate: "1관", boss: "세르카", badges: [{ text: "인간", cls: "type-human" }], range: "1100 - 1480" },
-                    { gate: "2관", boss: "코르부스", badges: [{ text: "고대", cls: "type-ancient" }, { text: "성속성 취약", cls: "attr-holy" }], range: "1430 - 1900" }
+                    { gate: "1관", boss: "세르카", badges: [{ text: "인간", cls: "type-human" }], range: "1949 - 2599" },
+                    { gate: "2관", boss: "코르부스", badges: [{ text: "고대", cls: "type-ancient" }, { text: "성속성 취약", cls: "attr-holy" }], range: "2320 - 3094" }
                 ],
-                gold: "32,000", bindGold: "16,000", total: "48,000"
+                gold: "10,500", bindGold: "31,500", total: "42,000"
+            },
+            {
+                theme: "b-green", title: "성당 하드", node: "1715",
+                rows: [
+                    { gate: "1관", boss: "대주교", badges: [{ text: "인간", cls: "type-human" }, { text: "암속성 취약", cls: "attr-dark" }], range: "1846 - 2461" },
+                    { gate: "2관", boss: "광신의 인도자", badges: [{ text: "인간", cls: "type-human" }, { text: "암속성 취약", cls: "attr-dark" }], range: "1818 - 2424" }
+                ],
+                gold: "", bindGold: "40,000", total: ""
+            },
+            {
+                theme: "b-gold", title: "4막 하드", node: "1720",
+                rows: [
+                    { gate: "1관", boss: "에키드나", badges: [{ text: "악마", cls: "type-demon" }], range: "1425 - 1900" },
+                    { gate: "2관", boss: "아르모체", badges: [{ text: "고대", cls: "type-ancient" }, { text: "화속성 취약", cls: "attr-fire" }], range: "1575 - 2100" }
+                ],
+                gold: "38,000", bindGold: "", total: ""
             }
         ]
     },
-
     1730: {
         sectionTitle: "1730 레이드",
         intro: "<i>해당 레벨대에 입장할수있는 레이드를 나열하였습니다.</i>",
         cards: [
             {
-                theme: "b-gold", title: "세르카 하드", node: "1730",
-                rows: [
-                    { gate: "1관", boss: "세르카", badges: [{ text: "인간", cls: "type-human" }], range: "2300 - 3070" },
-                    { gate: "2관", boss: "코르부스", badges: [{ text: "고대", cls: "type-ancient" }, { text: "성속성 취약", cls: "attr-holy" }], range: "2980 - 3970" }
-                ],
-                gold: "44,000", bindGold: "", total: ""
-            },
-            {
                 theme: "b-gold", title: "종막 하드", node: "1730",
                 rows: [
                     { gate: "1관", boss: "카제로스", badges: [{ text: "대악마", cls: "type-archdemon" }], range: "2025 - 2700" },
@@ -559,35 +571,58 @@ export const simpleData = {
                 gold: "48,000", bindGold: "", total: ""
             },
             {
+                theme: "b-green", title: "세르카 하드", node: "1715",
+                rows: [
+                    { gate: "1관", boss: "세르카", badges: [{ text: "인간", cls: "type-human" }], range: "1949 - 2599" },
+                    { gate: "2관", boss: "코르부스", badges: [{ text: "고대", cls: "type-ancient" }, { text: "성속성 취약", cls: "attr-holy" }], range: "2320 - 3094" }
+                ],
+                gold: "10,500", bindGold: "31,500", total: "42,000"
+            },
+            {
+                theme: "b-green", title: "성당 하드", node: "1715",
+                rows: [
+                    { gate: "1관", boss: "대주교", badges: [{ text: "인간", cls: "type-human" }, { text: "암속성 취약", cls: "attr-dark" }], range: "1846 - 2461" },
+                    { gate: "2관", boss: "광신의 인도자", badges: [{ text: "인간", cls: "type-human" }, { text: "암속성 취약", cls: "attr-dark" }], range: "1818 - 2424" }
+                ],
+                gold: "", bindGold: "40,000", total: ""
+            },
+            {
                 theme: "b-gold", title: "4막 하드", node: "1720",
                 rows: [
                     { gate: "1관", boss: "에키드나", badges: [{ text: "악마", cls: "type-demon" }], range: "1425 - 1900" },
                     { gate: "2관", boss: "아르모체", badges: [{ text: "고대", cls: "type-ancient" }, { text: "화속성 취약", cls: "attr-fire" }], range: "1575 - 2100" }
                 ],
                 gold: "38,000", bindGold: "", total: ""
-            },
-            {
-                theme: "b-gray", title: "성당 2단계", node: "1720",
-                rows: [
-                    { gate: "1관", boss: "대주교", badges: [{ text: "인간", cls: "type-human" }, { text: "암속성 취약", cls: "attr-dark" }], range: "2161 - 2882" },
-                    { gate: "2관", boss: "광신의 인도자", badges: [{ text: "인간", cls: "type-human" }, { text: "암속성 취약", cls: "attr-dark" }], range: "2089 - 2786" }
-                ],
-                gold: "", bindGold: "40,000", total: ""
             }
         ]
     },
-
     1740: {
         sectionTitle: "1740 레이드",
         intro: "<i>해당 레벨대에 입장할수있는 레이드를 나열하였습니다.</i>",
         cards: [
             {
-                theme: "b-purple", title: "세르카 나메", node: "1740",
+                theme: "b-gold", title: "세르카 마스터", node: "1740",
                 rows: [
-                    { gate: "1관", boss: "세르카", badges: [{ text: "인간", cls: "type-human" }], range: "3580 - 4770" },
-                    { gate: "2관", boss: "코르부스", badges: [{ text: "고대", cls: "type-ancient" }, { text: "성속성 취약", cls: "attr-holy" }], range: "4620 - 6160" }
+                    { gate: "1관", boss: "세르카", badges: [{ text: "인간", cls: "type-human" }], range: "4448 - 5931" },
+                    { gate: "2관", boss: "코르부스", badges: [{ text: "고대", cls: "type-ancient" }, { text: "성속성 취약", cls: "attr-holy" }], range: "5293 - 7058" }
                 ],
-                gold: "54,000", bindGold: "", total: ""
+                gold: "25,000", bindGold: "25,000", total: "50,000"
+            },
+            {
+                theme: "b-gold", title: "성당 마스터", node: "1740",
+                rows: [
+                    { gate: "1관", boss: "대주교", badges: [{ text: "인간", cls: "type-human" }, { text: "암속성 취약", cls: "attr-dark" }], range: "4362 - 5816" },
+                    { gate: "2관", boss: "광신의 인도자", badges: [{ text: "인간", cls: "type-human" }, { text: "암속성 취약", cls: "attr-dark" }], range: "4296 - 5728" }
+                ],
+                gold: "", bindGold: "50,000", total: ""
+            },
+            {
+                theme: "b-green", title: "벨가르딘 하드", node: "1740",
+                rows: [
+                    { gate: "1관", boss: "벨가르딘", badges: [{ text: "인간", cls: "type-human" }, { text: "성속성 취약", cls: "attr-holy" }], range: "2685 - 2972 - 3581" },
+                    { gate: "2관", boss: "페투스", badges: [{ text: "고대", cls: "type-ancient" }, { text: "성속성 취약", cls: "attr-holy" }], range: "2957 - 3273 - 3943" }
+                ],
+                gold: "25,000", bindGold: "25,000", total: "50,000"
             },
             {
                 theme: "b-gold", title: "종막 하드", node: "1730",
@@ -604,29 +639,36 @@ export const simpleData = {
                     { gate: "2관", boss: "아르모체", badges: [{ text: "고대", cls: "type-ancient" }, { text: "화속성 취약", cls: "attr-fire" }], range: "1575 - 2100" }
                 ],
                 gold: "38,000", bindGold: "", total: ""
-            },
-            {
-                theme: "b-gray", title: "성당 2단계", node: "1720",
-                rows: [
-                    { gate: "1관", boss: "대주교", badges: [{ text: "인간", cls: "type-human" }, { text: "암속성 취약", cls: "attr-dark" }], range: "2161 - 2882" },
-                    { gate: "2관", boss: "광신의 인도자", badges: [{ text: "인간", cls: "type-human" }, { text: "암속성 취약", cls: "attr-dark" }], range: "2089 - 2786" }
-                ],
-                gold: "", bindGold: "40,000", total: ""
             }
         ]
     },
-
-    1750: {
-        sectionTitle: "1750 레이드",
+    1765: {
+        sectionTitle: "1765 레이드",
         intro: "<i>해당 레벨대에 입장할수있는 레이드를 나열하였습니다.</i>",
         cards: [
             {
-                theme: "b-purple", title: "세르카 나메", node: "1740",
+                theme: "b-purple", title: "세르카 나메", node: "1765",
                 rows: [
-                    { gate: "1관", boss: "세르카", badges: [{ text: "인간", cls: "type-human" }], range: "3580 - 4770" },
-                    { gate: "2관", boss: "코르부스", badges: [{ text: "고대", cls: "type-ancient" }, { text: "성속성 취약", cls: "attr-holy" }], range: "4620 - 6160" }
+                    { gate: "1관", boss: "세르카", badges: [{ text: "인간", cls: "type-human" }], range: "9569 - 12759" },
+                    { gate: "2관", boss: "코르부스", badges: [{ text: "고대", cls: "type-ancient" }, { text: "성속성 취약", cls: "attr-holy" }], range: "11386 - 15182" }
                 ],
-                gold: "54,000", bindGold: "", total: ""
+                gold: "48,000", bindGold: "16,000", total: "64,000"
+            },
+            {
+                theme: "b-gold", title: "벨가르딘 마스터", node: "1765",
+                rows: [
+                    { gate: "1관", boss: "벨가르딘", badges: [{ text: "인간", cls: "type-human" }, { text: "성속성 취약", cls: "attr-holy" }], range: "6271 - 6940 - 8361" },
+                    { gate: "2관", boss: "페투스", badges: [{ text: "고대", cls: "type-ancient" }, { text: "성속성 취약", cls: "attr-holy" }], range: "6906 - 7642 - 9208" }
+                ],
+                gold: "46,500", bindGold: "15,500", total: "62,000"
+            },
+            {
+                theme: "b-gold", title: "성당 마스터", node: "1740",
+                rows: [
+                    { gate: "1관", boss: "대주교", badges: [{ text: "인간", cls: "type-human" }, { text: "암속성 취약", cls: "attr-dark" }], range: "4362 - 5816" },
+                    { gate: "2관", boss: "광신의 인도자", badges: [{ text: "인간", cls: "type-human" }, { text: "암속성 취약", cls: "attr-dark" }], range: "4296 - 5728" }
+                ],
+                gold: "", bindGold: "50,000", total: ""
             },
             {
                 theme: "b-gold", title: "종막 하드", node: "1730",
@@ -637,23 +679,7 @@ export const simpleData = {
                 gold: "48,000", bindGold: "", total: ""
             },
             {
-                theme: "b-orange", title: "성당 3단계", node: "1750",
-                rows: [
-                    { gate: "1관", boss: "대주교", badges: [{ text: "인간", cls: "type-human" }, { text: "암속성 취약", cls: "attr-dark" }], range: "3650 - 4866" },
-                    { gate: "2관", boss: "광신의 인도자", badges: [{ text: "인간", cls: "type-human" }, { text: "암속성 취약", cls: "attr-dark" }], range: "3594 - 4792" }
-                ],
-                gold: "", bindGold: "50,000", total: ""
-            },
-            {
-                theme: "b-green", title: "벨가르딘 노말", node: "1750",
-                rows: [
-                    { gate: "1관", boss: "벨가르딘", badges: [{ text: "인간", cls: "type-human" }, { text: "성속성 취약", cls: "attr-holy" }], range: "2601 - 2879 - 3469" },
-                    { gate: "2관", boss: "페투스", badges: [{ text: "고대", cls: "type-ancient" }, { text: "성속성 취약", cls: "attr-holy" }], range: "2917 - 3228 - 3889" }
-                ],
-                gold: "50,000", bindGold: "", total: ""
-            },
-            {
-                theme: "b-gray", title: "4막 하드", node: "1720",
+                theme: "b-gold", title: "4막 하드", node: "1720",
                 rows: [
                     { gate: "1관", boss: "에키드나", badges: [{ text: "악마", cls: "type-demon" }], range: "1425 - 1900" },
                     { gate: "2관", boss: "아르모체", badges: [{ text: "고대", cls: "type-ancient" }, { text: "화속성 취약", cls: "attr-fire" }], range: "1575 - 2100" }
@@ -662,57 +688,49 @@ export const simpleData = {
             }
         ]
     },
-
-    1770: {
-        sectionTitle: "1770 레이드",
-        intro: "<i>해당 레벨대에 입장할수있는 레이드를 나열하였습니다. (벨가르딘 하드 딜컷은 확인 후 업데이트 예정)</i>",
+    1790: {
+        sectionTitle: "1790 레이드",
+        intro: "<i>해당 레벨대에 입장할수있는 레이드를 나열하였습니다.</i>",
         cards: [
             {
-                theme: "b-orange", title: "벨가르딘 하드", node: "1770",
+                theme: "b-purple", title: "벨가르딘 나메", node: "1790",
                 rows: [
-                    { gate: "1관", boss: "벨가르딘", badges: [{ text: "인간", cls: "type-human" }, { text: "성속성 취약", cls: "attr-holy" }], range: "4142 - 4584 - 5523" },
-                    { gate: "2관", boss: "페투스", badges: [{ text: "고대", cls: "type-ancient" }, { text: "성속성 취약", cls: "attr-holy" }], range: "4689 - 5189 - 6252" }
-                ],
-                gold: "62,000", bindGold: "", total: ""
-            },
-            {
-                theme: "b-purple", title: "세르카 나메", node: "1740",
-                rows: [
-                    { gate: "1관", boss: "세르카", badges: [{ text: "인간", cls: "type-human" }], range: "3580 - 4770" },
-                    { gate: "2관", boss: "코르부스", badges: [{ text: "고대", cls: "type-ancient" }, { text: "성속성 취약", cls: "attr-holy" }], range: "4620 - 6160" }
-                ],
-                gold: "54,000", bindGold: "", total: ""
-            },
-            {
-                theme: "b-orange", title: "성당 3단계", node: "1750",
-                rows: [
-                    { gate: "1관", boss: "대주교", badges: [{ text: "인간", cls: "type-human" }, { text: "암속성 취약", cls: "attr-dark" }], range: "3650 - 4866" },
-                    { gate: "2관", boss: "광신의 인도자", badges: [{ text: "인간", cls: "type-human" }, { text: "암속성 취약", cls: "attr-dark" }], range: "3594 - 4792" }
-                ],
-                gold: "", bindGold: "50,000", total: ""
-            }
-        ]
-    },
-
-    1780: {
-        sectionTitle: "1780 레이드",
-        intro: "<i>해당 레벨대에 입장할수있는 레이드를 나열하였습니다. (벨가르딘 나메 딜컷은 확인 후 업데이트 예정)</i>",
-        cards: [
-            {
-                theme: "b-purple", title: "벨가르딘 나메", node: "1780",
-                rows: [
-                    { gate: "1관", boss: "벨가르딘", badges: [{ text: "인간", cls: "type-human" }, { text: "성속성 취약", cls: "attr-holy" }], range: "7412 - 8203 - 9883" },
-                    { gate: "2관", boss: "페투스", badges: [{ text: "고대", cls: "type-ancient" }, { text: "성속성 취약", cls: "attr-holy" }], range: "8391 - 9286 - 11188" }
+                    { gate: "1관", boss: "벨가르딘", badges: [{ text: "인간", cls: "type-human" }, { text: "성속성 취약", cls: "attr-holy" }], range: "12580 - 13922 - 16773" },
+                    { gate: "2관", boss: "페투스", badges: [{ text: "고대", cls: "type-ancient" }, { text: "성속성 취약", cls: "attr-holy" }], range: "13853 - 15331 - 18471" }
                 ],
                 gold: "75,000", bindGold: "", total: ""
             },
             {
-                theme: "b-orange", title: "벨가르딘 하드", node: "1770",
+                theme: "b-purple", title: "세르카 나메", node: "1765",
                 rows: [
-                    { gate: "1관", boss: "벨가르딘", badges: [{ text: "인간", cls: "type-human" }, { text: "성속성 취약", cls: "attr-holy" }], range: "4142 - 4584 - 5523" },
-                    { gate: "2관", boss: "페투스", badges: [{ text: "고대", cls: "type-ancient" }, { text: "성속성 취약", cls: "attr-holy" }], range: "4689 - 5189 - 6252" }
+                    { gate: "1관", boss: "세르카", badges: [{ text: "인간", cls: "type-human" }], range: "9569 - 12759" },
+                    { gate: "2관", boss: "코르부스", badges: [{ text: "고대", cls: "type-ancient" }, { text: "성속성 취약", cls: "attr-holy" }], range: "11386 - 15182" }
                 ],
-                gold: "25,000", bindGold: "", total: ""
+                gold: "48,000", bindGold: "16,000", total: "64,000"
+            },
+            {
+                theme: "b-gold", title: "성당 마스터", node: "1740",
+                rows: [
+                    { gate: "1관", boss: "대주교", badges: [{ text: "인간", cls: "type-human" }, { text: "암속성 취약", cls: "attr-dark" }], range: "4362 - 5816" },
+                    { gate: "2관", boss: "광신의 인도자", badges: [{ text: "인간", cls: "type-human" }, { text: "암속성 취약", cls: "attr-dark" }], range: "4296 - 5728" }
+                ],
+                gold: "", bindGold: "50,000", total: ""
+            },
+            {
+                theme: "b-gold", title: "종막 하드", node: "1730",
+                rows: [
+                    { gate: "1관", boss: "카제로스", badges: [{ text: "대악마", cls: "type-archdemon" }], range: "2025 - 2700" },
+                    { gate: "2관", boss: "카제로스", badges: [{ text: "대악마", cls: "type-archdemon" }, { text: "신", cls: "type-divine" }], range: "3375 - 4490" }
+                ],
+                gold: "48,000", bindGold: "", total: ""
+            },
+            {
+                theme: "b-gold", title: "4막 하드", node: "1720",
+                rows: [
+                    { gate: "1관", boss: "에키드나", badges: [{ text: "악마", cls: "type-demon" }], range: "1425 - 1900" },
+                    { gate: "2관", boss: "아르모체", badges: [{ text: "고대", cls: "type-ancient" }, { text: "화속성 취약", cls: "attr-fire" }], range: "1575 - 2100" }
+                ],
+                gold: "38,000", bindGold: "", total: ""
             }
         ]
     }
@@ -730,21 +748,21 @@ export const simpleRaidMeta = {
         sub: "4인 레이드",
         icon: "⛪",
         summary: "어비스 레이드",
-        titles: ["성당 3단계", "성당 2단계", "성당 1단계"]
+        titles: ["성당 마스터", "성당 하드"]
     },
     serka: {
         label: "세르카",
         sub: "4인 레이드",
         icon: "🧹",
         summary: "그림자 레이드",
-        titles: ["세르카 나메", "세르카 하드", "세르카 노말"]
+        titles: ["세르카 나메", "세르카 마스터", "세르카 하드"]
     },
     belgardin: {
         label: "벨가르딘",
         sub: "8인 레이드",
         icon: "🧛",
         summary: "그림자 레이드",
-        titles: ["벨가르딘 나메", "벨가르딘 하드", "벨가르딘 노말"]
+        titles: ["벨가르딘 나메", "벨가르딘 마스터", "벨가르딘 하드"]
     },
     finale: {
         label: "종막",
@@ -996,139 +1014,86 @@ export const exRaidData = {
 export const serkaRewardData = {
     "normal_gate1": {
         clearItems: [
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/ability/ability_245.png", count:"8", name:"4티어 비상의 돌"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/acc/acc_327.png", count:"3", name:"4티어 팔찌"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_12_88.png", count:"880", name:"운명의 파괴석"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_12_89.png", count:"1,760", name:"운명의 수호석"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_12_85.png", count:"12", name:"운명의 돌파석"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_14_0.png", count:"4", name:"고통의 가시"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/tokenitem/tokenitem_88.png", count:"1,300", name:"클리어 메달"}
+            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_15_232.png", count:"20", name:"생명의 파괴석", grade:"일반"},
+            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_15_233.png", count:"60", name:"생명의 수호석", grade:"일반"},
+            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/tokenitem/tokenitem_88.png", count:"1,300", name:"클리어 메달", grade:"영웅"}
         ],
-        gold: "13,000", shard: "6,200",
+        gold: "16,500", bindGold: "12,375", shard: "",
         moreItems: [
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/ability/ability_245.png", count:"8", name:"4티어 비상의 돌"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/acc/acc_327.png", count:"3", name:"4티어 팔찌"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_12_88.png", count:"1,500", name:"운명의 파괴석"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_12_89.png", count:"3,000", name:"운명의 수호석"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_12_85.png", count:"47", name:"운명의 돌파석"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_14_0.png", count:"4", name:"고통의 가시"}
+            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_15_232.png", count:"35", name:"생명의 파괴석", grade:"일반"},
+            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_15_233.png", count:"105", name:"생명의 수호석", grade:"일반"}
         ],
-        moreGold: "", moreShard: "12,680"
+        moreGold: "-5,280", moreShard: ""
     },
     "normal_gate2": {
         clearItems: [
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/ability/ability_245.png", count:"9", name:"4티어 비상의 돌"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/acc/acc_327.png", count:"5", name:"4티어 팔찌"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_12_88.png", count:"1,100", name:"운명의 파괴석"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_12_89.png", count:"2,200", name:"운명의 수호석"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_12_85.png", count:"15", name:"운명의 돌파석"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_14_0.png", count:"6", name:"고통의 가시"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/tokenitem/tokenitem_88.png", count:"2,100", name:"클리어 메달"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_12_87.png", count:"17", name:"3티어 순환 돌파석"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_7_145.png", count:"8", name:"운명의 돌"}
+            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_15_232.png", count:"30", name:"생명의 파괴석", grade:"일반"},
+            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_15_233.png", count:"90", name:"생명의 수호석", grade:"일반"},
+            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/tokenitem/tokenitem_88.png", count:"2,100", name:"클리어 메달", grade:"영웅"}
         ],
-        gold: "19,000", shard: "7,900",
+        gold: "25,500", bindGold: "19,125", shard: "",
         moreItems: [
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/ability/ability_245.png", count:"9", name:"4티어 비상의 돌"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/acc/acc_327.png", count:"5", name:"4티어 팔찌"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_12_88.png", count:"2,250", name:"운명의 파괴석"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_12_89.png", count:"4,500", name:"운명의 수호석"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_12_85.png", count:"75", name:"운명의 돌파석"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_14_0.png", count:"6", name:"고통의 가시"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_12_87.png", count:"12", name:"3티어 순환 돌파석"}
+            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_15_232.png", count:"50", name:"생명의 파괴석", grade:"일반"},
+            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_15_233.png", count:"150", name:"생명의 수호석", grade:"일반"}
         ],
-        moreGold: "", moreShard: "18,900"
+        moreGold: "-8,160", moreShard: ""
     },
     "hard_gate1": {
         clearItems: [
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/ability/ability_245.png", count:"10", name:"4티어 비상의 돌"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/acc/acc_327.png", count:"2", name:"4티어 팔찌"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_13_249.png", count:"385", name:"운명의 파괴석 결정"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_13_250.png", count:"770", name:"운명의 수호석 결정"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_13_251.png", count:"7", name:"위대한 운명의 돌파석"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_14_0.png", count:"10", name:"고통의 가시"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/tokenitem/tokenitem_88.png", count:"1,300", name:"클리어 메달"}
+            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_15_232.png", count:"35", name:"생명의 파괴석", grade:"일반"},
+            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_15_233.png", count:"105", name:"생명의 수호석", grade:"일반"},
+            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/tokenitem/tokenitem_88.png", count:"1,300", name:"클리어 메달", grade:"영웅"}
         ],
-        gold: "17,500", shard: "8,300",
+        gold: "20,000", bindGold: "10,000", shard: "",
         moreItems: [
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/ability/ability_245.png", count:"10", name:"4티어 비상의 돌"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/acc/acc_327.png", count:"2", name:"4티어 팔찌"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_13_249.png", count:"750", name:"운명의 파괴석 결정"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_13_250.png", count:"1,500", name:"운명의 수호석 결정"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_13_251.png", count:"30", name:"위대한 운명의 돌파석"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_14_0.png", count:"10", name:"고통의 가시"}
+            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_15_232.png", count:"60", name:"생명의 파괴석", grade:"일반"},
+            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_15_233.png", count:"180", name:"생명의 수호석", grade:"일반"}
         ],
-        moreGold: "", moreShard: "17,500"
+        moreGold: "-6,400", moreShard: ""
     },
     "hard_gate2": {
         clearItems: [
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/ability/ability_245.png", count:"10", name:"4티어 비상의 돌"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/acc/acc_327.png", count:"3", name:"4티어 팔찌"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_13_249.png", count:"475", name:"운명의 파괴석 결정"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_13_250.png", count:"950", name:"운명의 수호석 결정"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_13_251.png", count:"10", name:"위대한 운명의 돌파석"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_14_0.png", count:"15", name:"고통의 가시"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/tokenitem/tokenitem_88.png", count:"2,100", name:"클리어 메달"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_13_253.png", count:"5", name:"4티어 전이 돌파석"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_7_145.png", count:"10", name:"운명의 돌"}
+            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_15_232.png", count:"50", name:"생명의 파괴석", grade:"일반"},
+            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_15_233.png", count:"150", name:"생명의 수호석", grade:"일반"},
+            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/tokenitem/tokenitem_88.png", count:"2,100", name:"클리어 메달", grade:"영웅"}
         ],
-        gold: "26,500", shard: "10,100",
+        gold: "30,000", bindGold: "15,000", shard: "",
         moreItems: [
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/ability/ability_245.png", count:"10", name:"4티어 비상의 돌"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/acc/acc_327.png", count:"3", name:"4티어 팔찌"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_13_249.png", count:"1,130", name:"운명의 파괴석 결정"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_13_250.png", count:"2,260", name:"운명의 수호석 결정"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_13_251.png", count:"45", name:"위대한 운명의 돌파석"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_14_0.png", count:"15", name:"고통의 가시"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_13_253.png", count:"4", name:"4티어 전이 돌파석"}
+            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_15_232.png", count:"80", name:"생명의 파괴석", grade:"일반"},
+            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_15_233.png", count:"240", name:"생명의 수호석", grade:"일반"}
         ],
-        moreGold: "", moreShard: "26,820"
+        moreGold: "-9,600", moreShard: ""
     },
     "nightmare_gate1": {
         clearItems: [
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/ability/ability_245.png", count:"10", name:"4티어 비상의 돌"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/acc/acc_327.png", count:"3", name:"4티어 팔찌"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_13_249.png", count:"405", name:"운명의 파괴석 결정"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_13_250.png", count:"810", name:"운명의 수호석 결정"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_13_251.png", count:"8", name:"위대한 운명의 돌파석"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_14_0.png", count:"10", name:"고통의 가시"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/tokenitem/tokenitem_88.png", count:"1,300", name:"클리어 메달"}
+            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_15_232.png", count:"40", name:"생명의 파괴석", grade:"일반"},
+            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_15_233.png", count:"120", name:"생명의 수호석", grade:"일반"},
+            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/tokenitem/tokenitem_88.png", count:"1,300", name:"클리어 메달", grade:"영웅"}
         ],
-        gold: "21,000", shard: "9,100",
+        gold: "25,600", bindGold: "6,400", shard: "",
         moreItems: [
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/ability/ability_245.png", count:"10", name:"4티어 비상의 돌"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/acc/acc_327.png", count:"3", name:"4티어 팔찌"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_13_249.png", count:"860", name:"운명의 파괴석 결정"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_13_250.png", count:"1,720", name:"운명의 수호석 결정"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_13_251.png", count:"36", name:"위대한 운명의 돌파석"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_14_0.png", count:"10", name:"고통의 가시"}
+            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_15_232.png", count:"70", name:"생명의 파괴석", grade:"일반"},
+            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_15_233.png", count:"210", name:"생명의 수호석", grade:"일반"}
         ],
-        moreGold: "", moreShard: "19,000"
+        moreGold: "-8,190", moreShard: ""
     },
     "nightmare_gate2": {
         clearItems: [
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/ability/ability_245.png", count:"10", name:"4티어 비상의 돌"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/acc/acc_327.png", count:"4", name:"4티어 팔찌"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/newvehicle/newvehicle_151.png", count:"1", name:"마녀의 빗자루"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_13_249.png", count:"500", name:"운명의 파괴석 결정"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_13_250.png", count:"1,000", name:"운명의 수호석 결정"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_13_251.png", count:"12", name:"위대한 운명의 돌파석"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_14_0.png", count:"15", name:"고통의 가시"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/tokenitem/tokenitem_88.png", count:"2,100", name:"클리어 메달"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_13_253.png", count:"6", name:"4티어 전이 돌파석"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_7_145.png", count:"10", name:"운명의 돌"}
+            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_15_232.png", count:"60", name:"생명의 파괴석", grade:"일반"},
+            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_15_233.png", count:"180", name:"생명의 수호석", grade:"일반"},
+            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/tokenitem/tokenitem_88.png", count:"2,100", name:"클리어 메달", grade:"영웅"},
+            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_15_230.png", count:"2", name:"고대 보구 조율석", grade:"고대"},
+            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_15_231.png", count:"6", name:"고대 장신구 조율석", grade:"고대"},
+            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/newvehicle/newvehicle_151.png", count:"1", name:"고통의 마녀 빗자루", grade:"전설"}
         ],
-        gold: "33,000", shard: "11,000",
+        gold: "38,400", bindGold: "9,600", shard: "",
         moreItems: [
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/ability/ability_245.png", count:"10", name:"4티어 비상의 돌"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/acc/acc_327.png", count:"4", name:"4티어 팔찌"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_13_249.png", count:"1,430", name:"운명의 파괴석 결정"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_13_250.png", count:"2,860", name:"운명의 수호석 결정"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_13_251.png", count:"60", name:"위대한 운명의 돌파석"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_14_0.png", count:"15", name:"고통의 가시"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_13_253.png", count:"4", name:"4티어 전이 돌파석"}
+            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_15_232.png", count:"90", name:"생명의 파괴석", grade:"일반"},
+            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_15_233.png", count:"270", name:"생명의 수호석", grade:"일반"},
+            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_15_230.png", count:"2", name:"고대 보구 조율석", grade:"고대"},
+            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_15_231.png", count:"6", name:"고대 장신구 조율석", grade:"고대"}
         ],
-        moreGold: "", moreShard: "32,200"
+        moreGold: "-12,290", moreShard: ""
     }
 };
 
@@ -1139,132 +1104,55 @@ export const serkaRewardData = {
 export const cathedralRewardData = {
     "normal_gate1": {
         clearItems: [
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/ability/ability_245.png", count:"7", name:"4티어 비상의 돌"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/acc/acc_327.png", count:"2", name:"4티어 팔찌"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_12_88.png", count:"820", name:"운명의 파괴석"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_12_89.png", count:"1,640", name:"운명의 수호석"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_12_85.png", count:"9", name:"운명의 돌파석"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_14_19.png", count:"4", name:"은총의 파편"}
+            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_15_232.png", count:"20", name:"생명의 파괴석", grade:"일반"},
+            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_15_233.png", count:"60", name:"생명의 수호석", grade:"일반"},
+            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/tokenitem/tokenitem_88.png", count:"1,300", name:"클리어 메달", grade:"영웅"}
         ],
-        gold: "13,500", shard: "5,400",
+        gold: "16,000", bindGold: "16,000", shard: "",
         moreItems: [
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/ability/ability_245.png", count:"7", name:"4티어 비상의 돌"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/acc/acc_327.png", count:"2", name:"4티어 팔찌"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_12_88.png", count:"1,400", name:"운명의 파괴석"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_12_89.png", count:"2,800", name:"운명의 수호석"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_12_85.png", count:"44", name:"운명의 돌파석"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_14_19.png", count:"4", name:"은총의 파편"}
+            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_15_232.png", count:"35", name:"생명의 파괴석", grade:"일반"},
+            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_15_233.png", count:"105", name:"생명의 수호석", grade:"일반"}
         ],
-        moreGold: "", moreShard: "11,880"
+        moreGold: "-5,120", moreShard: ""
     },
     "normal_gate2": {
         clearItems: [
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/ability/ability_245.png", count:"8", name:"4티어 비상의 돌"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/acc/acc_327.png", count:"4", name:"4티어 팔찌"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_12_88.png", count:"960", name:"운명의 파괴석"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_12_89.png", count:"1,920", name:"운명의 수호석"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_12_85.png", count:"12", name:"운명의 돌파석"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_14_19.png", count:"6", name:"은총의 파편"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_12_87.png", count:"15", name:"3티어 순환 돌파석"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_7_145.png", count:"8", name:"운명의 돌"}
+            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_15_232.png", count:"30", name:"생명의 파괴석", grade:"일반"},
+            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_15_233.png", count:"90", name:"생명의 수호석", grade:"일반"},
+            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/tokenitem/tokenitem_88.png", count:"2,100", name:"클리어 메달", grade:"영웅"}
         ],
-        gold: "16,500", shard: "6,800",
+        gold: "24,000", bindGold: "24,000", shard: "",
         moreItems: [
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/ability/ability_245.png", count:"8", name:"4티어 비상의 돌"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/acc/acc_327.png", count:"4", name:"4티어 팔찌"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_12_88.png", count:"2,400", name:"운명의 파괴석"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_12_89.png", count:"4,800", name:"운명의 수호석"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_12_85.png", count:"78", name:"운명의 돌파석"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_14_19.png", count:"6", name:"은총의 파편"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_12_87.png", count:"10", name:"3티어 순환 돌파석"}
+            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_15_232.png", count:"50", name:"생명의 파괴석", grade:"일반"},
+            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_15_233.png", count:"150", name:"생명의 수호석", grade:"일반"}
         ],
-        moreGold: "", moreShard: "6,800"
+        moreGold: "-7,680", moreShard: ""
     },
     "hard_gate1": {
         clearItems: [
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/ability/ability_245.png", count:"8", name:"4티어 비상의 돌"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/acc/acc_327.png", count:"1", name:"4티어 팔찌"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_12_88.png", count:"980", name:"운명의 파괴석"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_12_89.png", count:"1,960", name:"운명의 수호석"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_12_85.png", count:"11", name:"운명의 돌파석"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_14_19.png", count:"12", name:"은총의 파편"}
+            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_15_232.png", count:"35", name:"생명의 파괴석", grade:"일반"},
+            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_15_233.png", count:"105", name:"생명의 수호석", grade:"일반"},
+            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/tokenitem/tokenitem_88.png", count:"1,300", name:"클리어 메달", grade:"영웅"}
         ],
-        gold: "16,000", shard: "6,800",
+        gold: "20,000", bindGold: "20,000", shard: "",
         moreItems: [
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/ability/ability_245.png", count:"8", name:"4티어 비상의 돌"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/acc/acc_327.png", count:"1", name:"4티어 팔찌"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_12_88.png", count:"1,680", name:"운명의 파괴석"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_12_89.png", count:"3,360", name:"운명의 수호석"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_12_85.png", count:"53", name:"운명의 돌파석"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_14_19.png", count:"12", name:"은총의 파편"}
+            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_15_232.png", count:"60", name:"생명의 파괴석", grade:"일반"},
+            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_15_233.png", count:"180", name:"생명의 수호석", grade:"일반"}
         ],
-        moreGold: "", moreShard: "14,250"
+        moreGold: "-6,400", moreShard: ""
     },
     "hard_gate2": {
         clearItems: [
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/ability/ability_245.png", count:"9", name:"4티어 비상의 돌"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/acc/acc_327.png", count:"2", name:"4티어 팔찌"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_12_88.png", count:"1,150", name:"운명의 파괴석"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_12_89.png", count:"2,300", name:"운명의 수호석"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_12_85.png", count:"16", name:"운명의 돌파석"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_14_19.png", count:"18", name:"은총의 파편"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_12_87.png", count:"17", name:"3티어 순환 돌파석"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_7_145.png", count:"10", name:"운명의 돌"}
+            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_15_232.png", count:"50", name:"생명의 파괴석", grade:"일반"},
+            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_15_233.png", count:"150", name:"생명의 수호석", grade:"일반"},
+            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/tokenitem/tokenitem_88.png", count:"2,100", name:"클리어 메달", grade:"영웅"}
         ],
-        gold: "24,000", shard: "8,600",
+        gold: "30,000", bindGold: "30,000", shard: "",
         moreItems: [
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/ability/ability_245.png", count:"9", name:"4티어 비상의 돌"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/acc/acc_327.png", count:"2", name:"4티어 팔찌"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_12_88.png", count:"2,880", name:"운명의 파괴석"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_12_89.png", count:"5,760", name:"운명의 수호석"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_12_85.png", count:"94", name:"운명의 돌파석"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_14_19.png", count:"18", name:"은총의 파편"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_12_87.png", count:"13", name:"3티어 순환 돌파석"}
+            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_15_232.png", count:"80", name:"생명의 파괴석", grade:"일반"},
+            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_15_233.png", count:"240", name:"생명의 수호석", grade:"일반"}
         ],
-        moreGold: "", moreShard: "24,200"
-    },
-    "nightmare_gate1": {
-        clearItems: [
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/ability/ability_245.png", count:"10", name:"4티어 비상의 돌"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/acc/acc_327.png", count:"3", name:"4티어 팔찌"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_13_249.png", count:"405", name:"운명의 파괴석 결정"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_13_250.png", count:"810", name:"운명의 수호석 결정"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_13_251.png", count:"8", name:"위대한 운명의 돌파석"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_14_19.png", count:"24", name:"은총의 파편"}
-        ],
-        gold: "20,000", shard: "9,100",
-        moreItems: [
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/ability/ability_245.png", count:"10", name:"4티어 비상의 돌"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/acc/acc_327.png", count:"3", name:"4티어 팔찌"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_13_249.png", count:"860", name:"운명의 파괴석 결정"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_13_250.png", count:"1,720", name:"운명의 수호석 결정"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_13_251.png", count:"36", name:"위대한 운명의 돌파석"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_14_19.png", count:"24", name:"은총의 파편"}
-        ],
-        moreGold: "", moreShard: "19,000"
-    },
-    "nightmare_gate2": {
-        clearItems: [
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/ability/ability_245.png", count:"10", name:"4티어 비상의 돌"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/acc/acc_327.png", count:"4", name:"4티어 팔찌"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_13_249.png", count:"500", name:"운명의 파괴석 결정"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_13_250.png", count:"1,000", name:"운명의 수호석 결정"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_13_251.png", count:"12", name:"위대한 운명의 돌파석"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_14_19.png", count:"36", name:"은총의 파편"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_13_253.png", count:"6", name:"4티어 전이 돌파석"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_7_145.png", count:"10", name:"운명의 돌"}
-        ],
-        gold: "30,000", shard: "11,000",
-        moreItems: [
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/ability/ability_245.png", count:"10", name:"4티어 비상의 돌"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/acc/acc_327.png", count:"4", name:"4티어 팔찌"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_13_249.png", count:"1,430", name:"운명의 파괴석 결정"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_13_250.png", count:"2,860", name:"운명의 수호석 결정"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_13_251.png", count:"60", name:"위대한 운명의 돌파석"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_14_19.png", count:"36", name:"은총의 파편"},
-            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_13_253.png", count:"5", name:"4티어 전이 돌파석"}
-        ],
-        moreGold: "", moreShard: "32,200"
+        moreGold: "-9,600", moreShard: ""
     }
 };
 
@@ -1289,132 +1177,89 @@ const BG_ICON = {
 export const belgardinRewardData = {
     "normal_gate1": {
         clearItems: [
-            {src:BG_ICON.stone, count:"10", name:"4티어 비상의 돌"},
-            {src:BG_ICON.bracelet, count:"3", name:"4티어 팔찌"},
-            {src:BG_ICON.destroy, count:"405", name:"운명의 파괴석 결정"},
-            {src:BG_ICON.guard, count:"810", name:"운명의 수호석 결정"},
-            {src:BG_ICON.breakGreat, count:"8", name:"위대한 운명의 돌파석"},
-            {src:BG_ICON.shadowOfCommand, count:"12", name:"사령의 잔영"}
+            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_15_232.png", count:"35", name:"생명의 파괴석", grade:"일반"},
+            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_15_233.png", count:"105", name:"생명의 수호석", grade:"일반"},
+            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/tokenitem/tokenitem_88.png", count:"1,700", name:"클리어 메달", grade:"영웅"}
         ],
-        gold: "20,000", shard: "9,100",
+        gold: "20,000", bindGold: "10,000", shard: "",
         moreItems: [
-            {src:BG_ICON.stone, count:"10", name:"4티어 비상의 돌"},
-            {src:BG_ICON.bracelet, count:"3", name:"4티어 팔찌"},
-            {src:BG_ICON.destroy, count:"860", name:"운명의 파괴석 결정"},
-            {src:BG_ICON.guard, count:"1,720", name:"운명의 수호석 결정"},
-            {src:BG_ICON.breakGreat, count:"36", name:"위대한 운명의 돌파석"},
-            {src:BG_ICON.shadowOfCommand, count:"12", name:"사령의 잔영"}
+            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_15_232.png", count:"60", name:"생명의 파괴석", grade:"일반"},
+            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_15_233.png", count:"180", name:"생명의 수호석", grade:"일반"}
         ],
-        moreGold: "", moreShard: "19,000"
+        moreGold: "-6,400", moreShard: ""
     },
     "normal_gate2": {
         clearItems: [
-            {src:BG_ICON.stone, count:"10", name:"4티어 비상의 돌"},
-            {src:BG_ICON.bracelet, count:"4", name:"4티어 팔찌"},
-            {src:BG_ICON.destroy, count:"500", name:"운명의 파괴석 결정"},
-            {src:BG_ICON.guard, count:"1,000", name:"운명의 수호석 결정"},
-            {src:BG_ICON.breakGreat, count:"12", name:"위대한 운명의 돌파석"},
-            {src:BG_ICON.shadowOfCommand, count:"18", name:"사령의 잔영"},
-            {src:BG_ICON.transfer, count:"6", name:"4티어 전이 돌파석"},
-            {src:BG_ICON.fateStone, count:"10", name:"운명의 돌"}
+            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_15_232.png", count:"50", name:"생명의 파괴석", grade:"일반"},
+            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_15_233.png", count:"150", name:"생명의 수호석", grade:"일반"},
+            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/tokenitem/tokenitem_88.png", count:"2,700", name:"클리어 메달", grade:"영웅"}
         ],
-        gold: "30,000", shard: "11,000",
+        gold: "30,000", bindGold: "15,000", shard: "",
         moreItems: [
-            {src:BG_ICON.stone, count:"10", name:"4티어 비상의 돌"},
-            {src:BG_ICON.bracelet, count:"4", name:"4티어 팔찌"},
-            {src:BG_ICON.destroy, count:"1,430", name:"운명의 파괴석 결정"},
-            {src:BG_ICON.guard, count:"2,860", name:"운명의 수호석 결정"},
-            {src:BG_ICON.breakGreat, count:"60", name:"위대한 운명의 돌파석"},
-            {src:BG_ICON.shadowOfCommand, count:"18", name:"사령의 잔영"},
-            {src:BG_ICON.transfer, count:"5", name:"4티어 전이 돌파석"}
+            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_15_232.png", count:"80", name:"생명의 파괴석", grade:"일반"},
+            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_15_233.png", count:"240", name:"생명의 수호석", grade:"일반"}
         ],
-        moreGold: "", moreShard: "32,200"
+        moreGold: "-9,600", moreShard: ""
     },
     "hard_gate1": {
         clearItems: [
-            {src:BG_ICON.stone, count:"10", name:"4티어 비상의 돌"},
-            {src:BG_ICON.bracelet, count:"4", name:"4티어 팔찌"},
-            {src:BG_ICON.destroy, count:"490", name:"운명의 파괴석 결정"},
-            {src:BG_ICON.guard, count:"980", name:"운명의 수호석 결정"},
-            {src:BG_ICON.breakGreat, count:"10", name:"위대한 운명의 돌파석"},
-            {src:BG_ICON.handOfDeath, count:"12", name:"죽음의 손"}
+            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_15_232.png", count:"40", name:"생명의 파괴석", grade:"일반"},
+            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_15_233.png", count:"120", name:"생명의 수호석", grade:"일반"},
+            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/tokenitem/tokenitem_88.png", count:"1,700", name:"클리어 메달", grade:"영웅"}
         ],
-        gold: "25,000", shard: "10,920",
+        gold: "24,800", bindGold: "6,200", shard: "",
         moreItems: [
-            {src:BG_ICON.stone, count:"10", name:"4티어 비상의 돌"},
-            {src:BG_ICON.bracelet, count:"4", name:"4티어 팔찌"},
-            {src:BG_ICON.destroy, count:"1,130", name:"운명의 파괴석 결정"},
-            {src:BG_ICON.guard, count:"2,260", name:"운명의 수호석 결정"},
-            {src:BG_ICON.breakGreat, count:"43", name:"위대한 운명의 돌파석"},
-            {src:BG_ICON.handOfDeath, count:"12", name:"죽음의 손"}
+            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_15_232.png", count:"65", name:"생명의 파괴석", grade:"일반"},
+            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_15_233.png", count:"195", name:"생명의 수호석", grade:"일반"}
         ],
-        moreGold: "", moreShard: "22,800"
+        moreGold: "-7,940", moreShard: ""
     },
     "hard_gate2": {
         clearItems: [
-            {src:BG_ICON.stone, count:"10", name:"4티어 비상의 돌"},
-            {src:BG_ICON.bracelet, count:"5", name:"4티어 팔찌"},
-            {src:BG_ICON.destroy, count:"600", name:"운명의 파괴석 결정"},
-            {src:BG_ICON.guard, count:"1,200", name:"운명의 수호석 결정"},
-            {src:BG_ICON.breakGreat, count:"15", name:"위대한 운명의 돌파석"},
-            {src:BG_ICON.handOfDeath, count:"18", name:"죽음의 손"},
-            {src:BG_ICON.transfer, count:"9", name:"4티어 전이 돌파석"},
-            {src:BG_ICON.fateStone, count:"10", name:"운명의 돌"}
+            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_15_232.png", count:"60", name:"생명의 파괴석", grade:"일반"},
+            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_15_233.png", count:"180", name:"생명의 수호석", grade:"일반"},
+            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/tokenitem/tokenitem_88.png", count:"2,700", name:"클리어 메달", grade:"영웅"},
+            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_15_228.png", count:"1", name:"고대 무기 조율석", grade:"고대"},
+            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_15_229.png", count:"3", name:"고대 방어구 조율석", grade:"고대"}
         ],
-        gold: "37,000", shard: "13,200",
+        gold: "37,200", bindGold: "9,300", shard: "",
         moreItems: [
-            {src:BG_ICON.stone, count:"10", name:"4티어 비상의 돌"},
-            {src:BG_ICON.bracelet, count:"5", name:"4티어 팔찌"},
-            {src:BG_ICON.destroy, count:"1,720", name:"운명의 파괴석 결정"},
-            {src:BG_ICON.guard, count:"3,440", name:"운명의 수호석 결정"},
-            {src:BG_ICON.breakGreat, count:"72", name:"위대한 운명의 돌파석"},
-            {src:BG_ICON.handOfDeath, count:"18", name:"죽음의 손"},
-            {src:BG_ICON.transfer, count:"6", name:"4티어 전이 돌파석"}
+            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_15_232.png", count:"90", name:"생명의 파괴석", grade:"일반"},
+            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_15_233.png", count:"270", name:"생명의 수호석", grade:"일반"},
+            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_15_228.png", count:"1", name:"고대 무기 조율석", grade:"고대"},
+            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_15_229.png", count:"3", name:"고대 방어구 조율석", grade:"고대"}
         ],
-        moreGold: "", moreShard: "38,640"
+        moreGold: "-11,900", moreShard: ""
     },
     "nightmare_gate1": {
         clearItems: [
-            {src:BG_ICON.stone, count:"10", name:"4티어 비상의 돌"},
-            {src:BG_ICON.bracelet, count:"5", name:"4티어 팔찌"},
-            {src:BG_ICON.destroy, count:"565", name:"운명의 파괴석 결정"},
-            {src:BG_ICON.guard, count:"1,130", name:"운명의 수호석 결정"},
-            {src:BG_ICON.breakGreat, count:"12", name:"위대한 운명의 돌파석"},
-            {src:BG_ICON.handOfDeath, count:"12", name:"죽음의 손"}
+            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_15_232.png", count:"45", name:"생명의 파괴석", grade:"일반"},
+            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_15_233.png", count:"135", name:"생명의 수호석", grade:"일반"},
+            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/tokenitem/tokenitem_88.png", count:"1,700", name:"클리어 메달", grade:"영웅"}
         ],
-        gold: "30,000", shard: "12,550",
+        gold: "30,000", bindGold: "0", shard: "",
         moreItems: [
-            {src:BG_ICON.stone, count:"10", name:"4티어 비상의 돌"},
-            {src:BG_ICON.bracelet, count:"5", name:"4티어 팔찌"},
-            {src:BG_ICON.destroy, count:"1,300", name:"운명의 파괴석 결정"},
-            {src:BG_ICON.guard, count:"2,600", name:"운명의 수호석 결정"},
-            {src:BG_ICON.breakGreat, count:"49", name:"위대한 운명의 돌파석"},
-            {src:BG_ICON.handOfDeath, count:"12", name:"죽음의 손"}
+            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_15_232.png", count:"70", name:"생명의 파괴석", grade:"일반"},
+            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_15_233.png", count:"210", name:"생명의 수호석", grade:"일반"}
         ],
-        moreGold: "", moreShard: "26,220"
+        moreGold: "-9,600", moreShard: ""
     },
     "nightmare_gate2": {
         clearItems: [
-            {src:BG_ICON.stone, count:"10", name:"4티어 비상의 돌"},
-            {src:BG_ICON.bracelet, count:"6", name:"4티어 팔찌"},
-            {src:BG_ICON.destroy, count:"690", name:"운명의 파괴석 결정"},
-            {src:BG_ICON.guard, count:"1,380", name:"운명의 수호석 결정"},
-            {src:BG_ICON.breakGreat, count:"18", name:"위대한 운명의 돌파석"},
-            {src:BG_ICON.handOfDeath, count:"18", name:"죽음의 손"},
-            {src:BG_ICON.transfer, count:"10", name:"4티어 전이 돌파석"},
-            {src:BG_ICON.fateStone, count:"10", name:"운명의 돌"}
+            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_15_232.png", count:"70", name:"생명의 파괴석", grade:"일반"},
+            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_15_233.png", count:"210", name:"생명의 수호석", grade:"일반"},
+            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/tokenitem/tokenitem_88.png", count:"2,700", name:"클리어 메달", grade:"영웅"},
+            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_15_228.png", count:"2", name:"고대 무기 조율석", grade:"고대"},
+            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_15_229.png", count:"6", name:"고대 방어구 조율석", grade:"고대"}
         ],
-        gold: "45,000", shard: "15,180",
+        gold: "45,000", bindGold: "0", shard: "",
         moreItems: [
-            {src:BG_ICON.stone, count:"10", name:"4티어 비상의 돌"},
-            {src:BG_ICON.bracelet, count:"6", name:"4티어 팔찌"},
-            {src:BG_ICON.destroy, count:"1,980", name:"운명의 파괴석 결정"},
-            {src:BG_ICON.guard, count:"3,960", name:"운명의 수호석 결정"},
-            {src:BG_ICON.breakGreat, count:"83", name:"위대한 운명의 돌파석"},
-            {src:BG_ICON.handOfDeath, count:"18", name:"죽음의 손"},
-            {src:BG_ICON.transfer, count:"7", name:"4티어 전이 돌파석"}
+            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_15_232.png", count:"110", name:"생명의 파괴석", grade:"일반"},
+            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_15_233.png", count:"330", name:"생명의 수호석", grade:"일반"},
+            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_15_228.png", count:"2", name:"고대 무기 조율석", grade:"고대"},
+            {src:"https://cdn-lostark.game.onstove.com/efui_iconatlas/use/use_15_229.png", count:"6", name:"고대 방어구 조율석", grade:"고대"}
         ],
-        moreGold: "", moreShard: "44,440"
+        moreGold: "-14,400", moreShard: ""
     }
 };
 
