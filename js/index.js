@@ -1764,23 +1764,24 @@ function clampCathedralCombo() {
     }
 }
 
-// 패치 전 총딜량(1·2관 합, 억)과 입장 전투력. normal=하드, hard=마스터
+// 패치 전 총딜량([1관, 2관], 억)과 입장 전투력. normal=하드, hard=마스터
 const RAID_COMPARE = {
-    belgardin: { normal: ["하드", 58875, "3,400"], hard: ["하드", 58875, "5,700"], nightmare: ["나메", 105355, "8,800"] },
-    serka:     { normal: ["하드", 17600, "2,650"], hard: ["하드", 17600, "4,400"], nightmare: ["나메", 27325, "6,900"] },
-    cathedral: { normal: ["2단계", 14170, "2,350"], hard: ["2단계", 14170, "3,900"] }
+    belgardin: { normal: ["하드", [27615, 31260], "3,400"], hard: ["하드", [27615, 31260], "5,700"], nightmare: ["나메", [49415, 55940], "8,800"] },
+    serka:     { normal: ["하드", [7675, 9925], "2,650"], hard: ["하드", [7675, 9925], "4,400"], nightmare: ["나메", [11925, 15400], "6,900"] },
+    cathedral: { normal: ["2단계", [7205, 6965], "2,350"], hard: ["2단계", [7205, 6965], "3,900"] }
 };
 
 function raidCompareText() {
-    const diff = currentCombo.split("_")[0];
+    const [diff, gate] = currentCombo.split("_");
+    const i = gate === "gate2" ? 1 : 0;
     const info = RAID_COMPARE[currentMenu]?.[diff];
     const cfg = RAID_HP[currentMenu];
     if (!info || !cfg?.[diff]) return "";
     const [oldName, oldTotal, power] = info;
     const d = cfg[diff];
-    const total = d.hp.reduce((sum, hp, i) => sum + hp - d.sup * cfg.supports * cfg.sec[i], 0) / 1e8;
-    const rate = Math.round((total / oldTotal - 1) * 100);
-    return `<b style="color:#f7ca54">예전 ${oldName}보다 총 체력이 약 ${Math.abs(rate)}% ${rate >= 0 ? "늘었어요!!" : "줄었어요!!"}</b> · 입장 전투력 ${power}`;
+    const total = (d.hp[i] - d.sup * cfg.supports * cfg.sec[i]) / 1e8;
+    const rate = Math.round((total / oldTotal[i] - 1) * 100);
+    return `<b style="color:#f7ca54">예전 ${oldName}보다 ${i + 1}관 체력이 약 ${Math.abs(rate)}% ${rate >= 0 ? "늘었어요!!" : "줄었어요!!"}</b> · 입장 전투력 ${power}`;
 }
 
 function parseBlock(lines, startRow, target) {
