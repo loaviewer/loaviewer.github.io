@@ -1,40 +1,15 @@
-/* ============================================================
-   LOA VIEW 헤더 뱃지 관리 파일
-   파일명: menu-badges-pill.js
-
-   이 파일은 common.js 뒤에 추가해서 사용합니다.
-   기존 common.js, 광고, 조회 API, 드롭다운 기능은 수정하지 않습니다.
-
-   ※ 이 파일은 "어떤 메뉴에 어떤 뱃지를 붙일지"만 관리합니다.
-      뱃지/헤더 디자인(CSS)은 common.css 맨 아래
-      "헤더 메뉴 뱃지 (알약형)" 및 "메가 드롭다운" 영역에서 수정하세요.
-
-   표시 종류
-   1 = 없음
-   2 = New
-   3 = Hot
-   4 = Update
-
-   색상 종류
-   b = 블루
-   r = 레드
-   o = 오렌지
-   g = 그린
-   p = 퍼플
-   z = 기본/색상 없음
-   ============================================================ */
 
 (function () {
   "use strict";
 
-  
+ 
   if (window.__loaviewBadgesLoaded) return;
   window.__loaviewBadgesLoaded = true;
 
 
   const HOME_ONLY = false;
 
- 
+
   const SEEN_KEY = "loaview-menu-badge-seen";
 
   const MENU_BADGES = [
@@ -46,17 +21,17 @@
     // ----------------------------------------------------------
     // 잔혈컷 간편보기
     // ----------------------------------------------------------
-    { menu: "잔혈컷 간편보기", type: 1, color: "z" }, // 
-    { menu: "레벨별 보기", type: 1, color: "z" },
-    { menu: "레이드별 보기", type: 1, color: "z" }, // 
+    { menu: "잔혈컷 간편보기", type: 2, color: "p" }, // 
+    { menu: "레벨별 보기", type: 2, color: "r" },
+    { menu: "레이드별 보기", type: 2, color: "r" }, // 
 
     // ----------------------------------------------------------
     // 잔혈컷 정밀계산
     // ----------------------------------------------------------
-    { menu: "잔혈컷 정밀계산", type: 1, color: "z" },
-    { menu: "세르카", type: 1, color: "z" }, // Hot / 레드
-    { menu: "지평의 성당", type: 1, color: "z" },
-    { menu: "벨가르딘", type: 1, color: "z" }, // Hot / 레드
+    { menu: "잔혈컷 정밀계산", type: 2, color: "p" },
+    { menu: "세르카", type: 2, color: "r" }, // Hot / 레드
+    { menu: "지평의 성당", type: 2, color: "r" },
+    { menu: "벨가르딘", type: 2, color: "r" }, // Hot / 레드
     { menu: "가디언 토벌", type: 1, color: "z" },
     { menu: "익스트림", type: 1, color: "z" },
 
@@ -82,9 +57,9 @@
     // ----------------------------------------------------------
     // 편의 도구
     // ----------------------------------------------------------
-    { menu: "편의 도구", type: 1, color: "z" }, // Update / 오렌지
+    { menu: "편의 도구", type: 2, color: "p" }, // Update / 오렌지
     { menu: "경매 계산기", type: 1, color: "z" },
-    { menu: "시세 정보", type: 1, color: "z" }
+    { menu: "시세 정보", type: 2, color: "r" }
   ];
 
   const TYPE_TEXT = {
