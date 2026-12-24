@@ -1764,6 +1764,25 @@ function clampCathedralCombo() {
     }
 }
 
+// 패치 전 총딜량(1·2관 합, 억)과 입장 전투력. normal=하드, hard=마스터
+const RAID_COMPARE = {
+    belgardin: { normal: ["하드", 58875, "3,400"], hard: ["하드", 58875, "5,700"], nightmare: ["나메", 105355, "8,800"] },
+    serka:     { normal: ["하드", 17600, "2,650"], hard: ["하드", 17600, "4,400"], nightmare: ["나메", 27325, "6,900"] },
+    cathedral: { normal: ["2단계", 14170, "2,350"], hard: ["2단계", 14170, "3,900"] }
+};
+
+function raidCompareText() {
+    const diff = currentCombo.split("_")[0];
+    const info = RAID_COMPARE[currentMenu]?.[diff];
+    const cfg = RAID_HP[currentMenu];
+    if (!info || !cfg?.[diff]) return "";
+    const [oldName, oldTotal, power] = info;
+    const d = cfg[diff];
+    const total = d.hp.reduce((sum, hp, i) => sum + hp - d.sup * cfg.supports * cfg.sec[i], 0) / 1e8;
+    const rate = Math.round((total / oldTotal - 1) * 100);
+    return `<b style="color:#f7ca54">예전 ${oldName}보다 총 체력이 약 ${Math.abs(rate)}% ${rate >= 0 ? "늘었어요!!" : "줄었어요!!"}</b> · 입장 전투력 ${power}`;
+}
+
 function parseBlock(lines, startRow, target) {
     for (let i = startRow + 3; i < startRow + 29; i++) {
         const cols = parseCSVLine(lines[i] || "");
@@ -3217,7 +3236,7 @@ export function makeRaidMiniHero(menu, meta) {
             <span class="pb-pill pb-gate">${gateLabel}</span>
             <span class="pb-pill pb-level ${pbLevelColorCls(meta.diffKey)}">${entryLevel}</span>`,
         artBadge: memberText,
-        metaHtml: `${memberText ? `<span class="pb-member-text">${memberText}</span><i class="pb-member-text">·</i>` : ""}<span>클리어 시간을 입력하면 딜지분별 피해량·DPS가 실시간 반영됩니다</span>`,
+        metaHtml: `${memberText ? `<span class="pb-member-text">${memberText}</span><i class="pb-member-text">·</i>` : ""}<span>${raidCompareText() || "클리어 시간을 입력하면 딜지분별 피해량·DPS가 실시간 반영됩니다"}</span>`,
         loadoutHtml: miniLoadoutBlock
     });
 }
