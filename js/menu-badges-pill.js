@@ -1,1 +1,235 @@
-function _0x51f8(_0xedae88,_0x57da85){_0xedae88=_0xedae88-0x171;const _0x3db251=_0x3db2();let _0x51f8b6=_0x3db251[_0xedae88];return _0x51f8b6;}(function(_0x2c90b4,_0x4de6bb){const _0x5a247e=_0x51f8,_0x407abc=_0x2c90b4();while(!![]){try{const _0x3b5900=-parseInt(_0x5a247e(0x1a5))/0x1*(-parseInt(_0x5a247e(0x18e))/0x2)+parseInt(_0x5a247e(0x1a0))/0x3+parseInt(_0x5a247e(0x17a))/0x4*(-parseInt(_0x5a247e(0x1a6))/0x5)+-parseInt(_0x5a247e(0x175))/0x6+parseInt(_0x5a247e(0x18d))/0x7*(-parseInt(_0x5a247e(0x172))/0x8)+-parseInt(_0x5a247e(0x1af))/0x9+parseInt(_0x5a247e(0x1b3))/0xa;if(_0x3b5900===_0x4de6bb)break;else _0x407abc['push'](_0x407abc['shift']());}catch(_0x2fd83a){_0x407abc['push'](_0x407abc['shift']());}}}(_0x3db2,0xa1878),(function(){"use strict";const _0x26cc2d=_0x51f8;if(window['__loaviewBadgesLoaded'])return;window[_0x26cc2d(0x180)]=!![];const _0x49d7b2=![],_0x408dbc=_0x26cc2d(0x193),_0x5e743e=[{'menu':'홈','type':0x1,'color':'z'},{'menu':'잔혈컷\x20간편보기','type':0x4,'color':'o'},{'menu':_0x26cc2d(0x17d),'type':0x1,'color':'z'},{'menu':_0x26cc2d(0x1b8),'type':0x3,'color':'r'},{'menu':_0x26cc2d(0x182),'type':0x4,'color':'o'},{'menu':_0x26cc2d(0x1b2),'type':0x3,'color':'r'},{'menu':_0x26cc2d(0x1ad),'type':0x1,'color':'z'},{'menu':_0x26cc2d(0x1b6),'type':0x3,'color':'r'},{'menu':_0x26cc2d(0x185),'type':0x1,'color':'z'},{'menu':_0x26cc2d(0x195),'type':0x1,'color':'z'},{'menu':'직각\x20토너먼트','type':0x4,'color':'o'},{'menu':'토너먼트\x20시작','type':0x1,'color':'z'},{'menu':_0x26cc2d(0x19f),'type':0x1,'color':'z'},{'menu':_0x26cc2d(0x184),'type':0x4,'color':'o'},{'menu':_0x26cc2d(0x1a9),'type':0x4,'color':'o'},{'menu':_0x26cc2d(0x1a8),'type':0x1,'color':'z'},{'menu':_0x26cc2d(0x17b),'type':0x1,'color':'z'},{'menu':_0x26cc2d(0x178),'type':0x1,'color':'z'},{'menu':_0x26cc2d(0x18b),'type':0x1,'color':'z'},{'menu':_0x26cc2d(0x1b9),'type':0x1,'color':'z'},{'menu':_0x26cc2d(0x1b1),'type':0x1,'color':'z'},{'menu':'편의\x20도구','type':0x1,'color':'z'},{'menu':'경매\x20계산기','type':0x1,'color':'z'},{'menu':_0x26cc2d(0x18c),'type':0x1,'color':'z'}],_0x774967={0x2:'New',0x3:_0x26cc2d(0x19b),0x4:_0x26cc2d(0x194)},_0x14fb91={'b':'#3b82f6','r':_0x26cc2d(0x1b0),'o':_0x26cc2d(0x196),'g':_0x26cc2d(0x183),'p':'#a855f7','z':'#64748b'};function _0xcda525(_0x816d90){const _0x2df841=_0x26cc2d;return String(_0x816d90||'')[_0x2df841(0x188)](/[▼▾]/g,'')['replace'](/👑/g,'')[_0x2df841(0x188)](/\s+/g,'\x20')[_0x2df841(0x18a)]();}function _0x1b65e8(_0x2b1b6e){const _0x801fd7=_0x26cc2d,_0x5e34e5=_0xcda525(_0x2b1b6e);return _0x5e743e['find'](_0x24f6ba=>_0xcda525(_0x24f6ba[_0x801fd7(0x17c)])===_0x5e34e5)||null;}function _0x4306fd(_0x29abe4){const _0x14e671=_0x26cc2d,_0x1d23f2=_0x29abe4['cloneNode'](!![]);return _0x1d23f2[_0x14e671(0x1ac)]('.loaview-menu-badge,.gnb-caret')[_0x14e671(0x1a3)](_0x563f0a=>_0x563f0a[_0x14e671(0x176)]()),_0xcda525(_0x1d23f2['textContent']);}function _0xe47b74(){const _0xf0815e=_0x26cc2d;try{return JSON[_0xf0815e(0x197)](localStorage['getItem'](_0x408dbc)||'{}')||{};}catch(_0x444df3){return{};}}function _0x2f0049(_0x4d376a){const _0x2d69da=_0x26cc2d;try{localStorage['setItem'](_0x408dbc,JSON[_0x2d69da(0x181)](_0x4d376a));}catch(_0xb9c905){}}function _0x4102e5(_0x4e5308){const _0x5804a7=_0x26cc2d,_0x763a86=_0x1b65e8(_0x4e5308);return _0x763a86&&_0x763a86[_0x5804a7(0x1a4)]||0x1;}function _0x3d83cf(_0x199da8,_0x1ed53e){return _0x1ed53e[_0x199da8]===_0x4102e5(_0x199da8);}function _0x58e353(_0x38c061,_0x3a0169){const _0x2e87c2=_0x26cc2d;if(!_0x38c061||!_0x3a0169||!_0x774967[_0x3a0169[_0x2e87c2(0x1b4)]])return;const _0x241cbe=_0x774967[_0x3a0169[_0x2e87c2(0x1b4)]],_0xde6c7=_0x14fb91[_0x3a0169[_0x2e87c2(0x19d)]]||_0x14fb91['z'],_0x55c97b=_0x241cbe+'|'+_0xde6c7;let _0x4c8d73=_0x38c061['querySelector'](_0x2e87c2(0x189));!_0x4c8d73&&(_0x4c8d73=document[_0x2e87c2(0x17f)](_0x2e87c2(0x1a1)),_0x4c8d73[_0x2e87c2(0x1b7)]=_0x2e87c2(0x179),_0x38c061[_0x2e87c2(0x1a7)](_0x4c8d73)),_0x4c8d73[_0x2e87c2(0x1ab)]['badgeKey']!==_0x55c97b&&(_0x4c8d73['dataset'][_0x2e87c2(0x199)]=_0x55c97b,_0x4c8d73[_0x2e87c2(0x186)]=_0x241cbe,_0x4c8d73[_0x2e87c2(0x190)][_0x2e87c2(0x187)]=_0xde6c7,_0x4c8d73['setAttribute']('aria-label',_0x241cbe));}function _0x30938e(_0x39d97d){const _0x2caad1=_0x26cc2d,_0xae9941=_0x39d97d['querySelector'](':scope\x20>\x20.loaview-menu-badge');if(_0xae9941)_0xae9941[_0x2caad1(0x176)]();}function _0x3b0b9b(_0x3c7df4,_0x38923a,_0x5812c9){const _0x327aa7=_0x26cc2d;if(_0x3c7df4[_0x327aa7(0x192)](_0x327aa7(0x198)))return!_0x3d83cf(_0x38923a,_0x5812c9);const _0x34c093=_0x3c7df4[_0x327aa7(0x173)](_0x327aa7(0x171)),_0x4080b0=_0x34c093?Array[_0x327aa7(0x1a2)](_0x34c093[_0x327aa7(0x1ac)]('.gnb-dropdown-link')):[];if(!_0x4080b0[_0x327aa7(0x19c)])return!![];const _0x45e517=_0x4080b0[_0x327aa7(0x177)](_0x49256c=>{const _0x116d9e=_0x327aa7,_0x3bdcf7=_0x1b65e8(_0x4306fd(_0x49256c));return _0x3bdcf7&&_0x3bdcf7[_0x116d9e(0x1b4)]>0x1;});if(_0x45e517[_0x327aa7(0x19c)])return _0x45e517[_0x327aa7(0x17e)](_0x19b543=>!_0x3d83cf(_0x4306fd(_0x19b543),_0x5812c9));return!_0x4080b0[_0x327aa7(0x17e)](_0x35efa3=>_0x3d83cf(_0x4306fd(_0x35efa3),_0x5812c9));}function _0x540f73(){const _0x2ac29f=_0x26cc2d,_0x121185=_0x2ac29f(0x1b5),_0x4d7beb=Array[_0x2ac29f(0x1a2)](document['querySelectorAll'](_0x121185)),_0x3fa0db=_0xe47b74();let _0x59f7eb=![];_0x4d7beb[_0x2ac29f(0x1a3)](_0x1cf4b4=>{const _0x250f57=_0x2ac29f;if(!_0x1cf4b4[_0x250f57(0x174)][_0x250f57(0x19e)]('active'))return;if(!_0x1cf4b4[_0x250f57(0x192)](_0x250f57(0x198)))return;const _0x36904f=_0x4306fd(_0x1cf4b4);if(!_0x36904f)return;const _0x2466a8=_0x4102e5(_0x36904f);_0x3fa0db[_0x36904f]!==_0x2466a8&&(_0x3fa0db[_0x36904f]=_0x2466a8,_0x59f7eb=!![]);});if(_0x59f7eb)_0x2f0049(_0x3fa0db);if(_0x49d7b2&&!_0x1975a6())return;_0x4d7beb[_0x2ac29f(0x1a3)](_0x4b41fe=>{const _0x1e6b33=_0x2ac29f,_0x224e09=_0x4306fd(_0x4b41fe),_0x1cda48=_0x1b65e8(_0x224e09);if(!_0x1cda48||_0x1cda48[_0x1e6b33(0x1b4)]<=0x1)return;if(_0x3b0b9b(_0x4b41fe,_0x224e09,_0x3fa0db))_0x58e353(_0x4b41fe,_0x1cda48);else _0x30938e(_0x4b41fe);});}let _0x3477e6=![];function _0x412648(){if(_0x3477e6)return;_0x3477e6=!![],requestAnimationFrame(function(){_0x3477e6=![],_0x540f73();});}function _0x1975a6(){const _0x4869c1=_0x26cc2d,_0x4a31ef=(location[_0x4869c1(0x1ae)]||'/')[_0x4869c1(0x188)](/\/index(\.html)?$/i,'/');return _0x4a31ef==='/'||_0x4a31ef==='';}function _0x2c7881(){const _0x44510f=_0x26cc2d;_0x540f73();try{const _0x5e3cc4=new MutationObserver(_0x412648);_0x5e3cc4[_0x44510f(0x19a)](document[_0x44510f(0x191)],{'childList':!![],'subtree':!![]});}catch(_0x21c090){}}document['readyState']===_0x26cc2d(0x18f)?document[_0x26cc2d(0x1aa)]('DOMContentLoaded',_0x2c7881,{'once':!![]}):_0x2c7881();}()));function _0x3db2(){const _0x17fe34=['from','forEach','ver','1916mpGkXf','30850WeTGRU','appendChild','우승자\x20분석','직각\x20OP승률표','addEventListener','dataset','querySelectorAll','지평의\x20성당','pathname','9464877VGpRYA','#ef4444','아크패시브','세르카','42518570pfvVFE','type','.gnb-link,.gnb-trigger,.gnb-dropdown-link,.gnb-drawer-link','벨가르딘','className','레이드별\x20보기','아크그리드','.gnb-nav-item','8190216lthjMF','closest','classList','4891782hKVAfA','remove','filter','클래스\x20정보','loaview-menu-badge','692NGbOnW','승률\x20변화표','menu','레벨별\x20보기','some','createElement','__loaviewBadgesLoaded','stringify','잔혈컷\x20정밀계산','#22c55e','직각\x20랭킹보드','가디언\x20토벌','textContent','backgroundColor','replace',':scope\x20>\x20.loaview-menu-badge','trim','시너지표','시세\x20정보','7UuKZQd','252gfztfX','loading','style','body','matches','loaview-menu-badge-seen','Update','익스트림','#f59e0b','parse','.gnb-dropdown-link,.gnb-drawer-link','badgeKey','observe','Hot','length','color','contains','티어표\x20(최근)','379464hNHSXH','span'];_0x3db2=function(){return _0x17fe34;};return _0x3db2();}
+/* ============================================================
+   LOA VIEW 헤더 뱃지 관리 파일
+   파일명: menu-badges-pill.js
+
+   이 파일은 common.js 뒤에 추가해서 사용합니다.
+   기존 common.js, 광고, 조회 API, 드롭다운 기능은 수정하지 않습니다.
+
+   ※ 이 파일은 "어떤 메뉴에 어떤 뱃지를 붙일지"만 관리합니다.
+      뱃지/헤더 디자인(CSS)은 common.css 맨 아래
+      "헤더 메뉴 뱃지 (알약형)" 및 "메가 드롭다운" 영역에서 수정하세요.
+
+   표시 종류
+   1 = 없음
+   2 = New
+   3 = Hot
+   4 = Update
+
+   색상 종류
+   b = 블루
+   r = 레드
+   o = 오렌지
+   g = 그린
+   p = 퍼플
+   z = 기본/색상 없음
+   ============================================================ */
+
+(function () {
+  "use strict";
+
+  
+  if (window.__loaviewBadgesLoaded) return;
+  window.__loaviewBadgesLoaded = true;
+
+
+  const HOME_ONLY = false;
+
+ 
+  const SEEN_KEY = "loaview-menu-badge-seen";
+
+  const MENU_BADGES = [
+    // ----------------------------------------------------------
+    // 홈
+    // ----------------------------------------------------------
+    { menu: "홈", type: 1, color: "z" },
+
+    // ----------------------------------------------------------
+    // 잔혈컷 간편보기
+    // ----------------------------------------------------------
+    { menu: "잔혈컷 간편보기", type: 1, color: "z" }, // 
+    { menu: "레벨별 보기", type: 1, color: "z" },
+    { menu: "레이드별 보기", type: 1, color: "z" }, // 
+
+    // ----------------------------------------------------------
+    // 잔혈컷 정밀계산
+    // ----------------------------------------------------------
+    { menu: "잔혈컷 정밀계산", type: 1, color: "z" },
+    { menu: "세르카", type: 1, color: "z" }, // Hot / 레드
+    { menu: "지평의 성당", type: 1, color: "z" },
+    { menu: "벨가르딘", type: 1, color: "z" }, // Hot / 레드
+    { menu: "가디언 토벌", type: 1, color: "z" },
+    { menu: "익스트림", type: 1, color: "z" },
+
+    // ----------------------------------------------------------
+    // 직각 토너먼트
+    // ----------------------------------------------------------
+    { menu: "직각 토너먼트", type: 1, color: "z" }, // Update / 오렌지
+    { menu: "토너먼트 시작", type: 1, color: "z" },
+    { menu: "티어표 (최근)", type: 1, color: "z" },
+    { menu: "직각 랭킹보드", type: 1, color: "z" }, // Update / 오렌지
+    { menu: "직각 OP승률표", type: 1, color: "z" }, // Update / 오렌지
+    { menu: "우승자 분석", type: 1, color: "z" },
+    { menu: "승률 변화표", type: 1, color: "z" },
+
+    // ----------------------------------------------------------
+    // 클래스 정보
+    // ----------------------------------------------------------
+    { menu: "클래스 정보", type: 1, color: "z" },
+    { menu: "시너지표", type: 1, color: "z" },
+    { menu: "아크그리드", type: 1, color: "z" },
+    { menu: "아크패시브", type: 1, color: "z" },
+
+    // ----------------------------------------------------------
+    // 편의 도구
+    // ----------------------------------------------------------
+    { menu: "편의 도구", type: 1, color: "z" }, // Update / 오렌지
+    { menu: "경매 계산기", type: 1, color: "z" },
+    { menu: "시세 정보", type: 1, color: "z" }
+  ];
+
+  const TYPE_TEXT = {
+    2: "New",
+    3: "Hot",
+    4: "Update"
+  };
+
+  const COLOR_VALUE = {
+    b: "#3b82f6", // 블루
+    r: "#ef4444", // 레드
+    o: "#f59e0b", // 오렌지
+    g: "#22c55e", // 그린
+    p: "#a855f7", // 퍼플
+    z: "#64748b"  // 기본색
+  };
+
+  function normalize(text) {
+    return String(text || "")
+      .replace(/[▼▾]/g, "")
+      .replace(/👑/g, "")
+      .replace(/\s+/g, " ")
+      .trim();
+  }
+
+  function getSetting(label) {
+    const wanted = normalize(label);
+    return MENU_BADGES.find((item) => normalize(item.menu) === wanted) || null;
+  }
+
+  function getLabel(element) {
+    const clone = element.cloneNode(true);
+    clone.querySelectorAll(".loaview-menu-badge,.gnb-caret").forEach((node) => node.remove());
+    return normalize(clone.textContent);
+  }
+
+  function loadSeen() {
+    try { return JSON.parse(localStorage.getItem(SEEN_KEY) || "{}") || {}; } catch (e) { return {}; }
+  }
+  function saveSeen(seen) {
+    try { localStorage.setItem(SEEN_KEY, JSON.stringify(seen)); } catch (e) {}
+  }
+  function versionOf(label) {
+    const setting = getSetting(label);
+    return (setting && setting.ver) || 1;
+  }
+  function isSeen(label, seen) {
+    return seen[label] === versionOf(label);
+  }
+
+  function addBadge(element, setting) {
+    if (!element || !setting || !TYPE_TEXT[setting.type]) return;
+    const text = TYPE_TEXT[setting.type];
+    const color = COLOR_VALUE[setting.color] || COLOR_VALUE.z;
+    const key = text + "|" + color;
+    let badge = element.querySelector(":scope > .loaview-menu-badge");
+    if (!badge) {
+      badge = document.createElement("span");
+      badge.className = "loaview-menu-badge";
+      element.appendChild(badge);
+    }
+    /* 값이 바뀐 경우에만 수정 → DOM 변경이 반복되어 무한 루프에 빠지는 것을 방지 */
+    if (badge.dataset.badgeKey !== key) {
+      badge.dataset.badgeKey = key;
+      badge.textContent = text;
+      badge.style.backgroundColor = color;
+      badge.setAttribute("aria-label", text);
+    }
+  }
+
+  function removeBadge(element) {
+    const badge = element.querySelector(":scope > .loaview-menu-badge");
+    if (badge) badge.remove();
+  }
+
+  function shouldShow(element, label, seen) {
+    /* 하위 메뉴 / 모바일 메뉴 링크: 그 페이지를 방문했으면 숨김 */
+    if (element.matches(".gnb-dropdown-link,.gnb-drawer-link")) return !isSeen(label, seen);
+
+    /* 상단 메뉴: 하위 메뉴 상태를 따라감 */
+    const item = element.closest(".gnb-nav-item");
+    const kids = item ? Array.from(item.querySelectorAll(".gnb-dropdown-link")) : [];
+    if (!kids.length) return true;
+    const badged = kids.filter((kid) => {
+      const setting = getSetting(getLabel(kid));
+      return setting && setting.type > 1;
+    });
+    if (badged.length) return badged.some((kid) => !isSeen(getLabel(kid), seen));
+    return !kids.some((kid) => isSeen(getLabel(kid), seen));
+  }
+
+  function applyBadges() {
+    const selector = ".gnb-link,.gnb-trigger,.gnb-dropdown-link,.gnb-drawer-link";
+    const elements = Array.from(document.querySelectorAll(selector));
+    const seen = loadSeen();
+
+    /* 1) 지금 보고 있는 페이지를 '방문함'으로 기록 (모든 페이지에서 실행) */
+    let changed = false;
+    elements.forEach((element) => {
+      if (!element.classList.contains("active")) return;
+      if (!element.matches(".gnb-dropdown-link,.gnb-drawer-link")) return;
+      const label = getLabel(element);
+      if (!label) return;
+      const ver = versionOf(label);
+      if (seen[label] !== ver) { seen[label] = ver; changed = true; }
+    });
+    if (changed) saveSeen(seen);
+
+    /* 2) 뱃지 표시는 메인(홈)에서만 */
+    if (HOME_ONLY && !isHomePage()) return;
+    elements.forEach((element) => {
+      const label = getLabel(element);
+      const setting = getSetting(label);
+      if (!setting || setting.type <= 1) return;
+      if (shouldShow(element, label, seen)) addBadge(element, setting);
+      else removeBadge(element);
+    });
+  }
+
+  let queued = false;
+  function scheduleApply() {
+    if (queued) return;
+    queued = true;
+    requestAnimationFrame(function () {
+      queued = false;
+      applyBadges();
+    });
+  }
+
+  function isHomePage() {
+    const path = (location.pathname || "/").replace(/\/index(\.html)?$/i, "/");
+    return path === "/" || path === "";
+  }
+
+  function boot() {
+    applyBadges();
+    try {
+      const observer = new MutationObserver(scheduleApply);
+      observer.observe(document.body, { childList: true, subtree: true });
+    } catch (e) {}
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", boot, { once: true });
+  } else {
+    boot();
+  }
+})();
