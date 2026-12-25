@@ -1626,3 +1626,8 @@ body.standalone-dps-page:not(.lvs-ready):not([data-no-subhero]) #common-shell { 
     font-size:12px;font-weight:900;color:#1a1300;background:linear-gradient(135deg,var(--gold),#c99527);box-shadow:0 6px 16px rgba(232,184,75,.18);transition:transform .15s ease,opacity .15s ease}
   .gmc-btn:hover{transform:translateY(-1px);opacity:.94}
 }
+
+/* 캐릭터 조회 차단 상태 표시 (common.js 의 LV_SEARCH_OFF) */
+.lvs-search input:disabled,.lvs-search button:disabled,.lvr-btn:disabled,.recent-btn:disabled{cursor:not-allowed;}
+.lvs-search button:disabled,.lvr-btn:disabled,.recent-btn:disabled{filter:grayscale(1);opacity:.45;}
+.lvs-search:has(input:disabled) .lvs-kbd{display:none;}
