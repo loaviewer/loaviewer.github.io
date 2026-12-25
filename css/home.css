@@ -1266,7 +1266,7 @@ html{scrollbar-gutter:stable}                 /* 스크롤바가 나중에 생�
   backdrop-filter:blur(6px);
 }
 .sched-card-status.is-live{
-  color:#1a1300;background:linear-gradient(135deg,#f0c75e,#d7a53a);
+  color:#fff;background:linear-gradient(135deg,#f43f5e,#be123c);
   border-color:transparent;
 }
 .sched-card-status.is-soon{
@@ -1464,8 +1464,352 @@ body.popup-open{overflow:hidden;}
 .sched-reward-img{width:44px;height:44px;border-radius:6px;display:block;}
 
 /* 섬 아이콘을 카드/상세 박스에 가득 채우기 */
-.sched-card-art{inset:0;width:100%;height:100%;transform:none;background-size:cover;background-position:center;opacity:.85;filter:none;}
+.sched-card-art{inset:0;width:100%;height:100%;transform:none;background-size:cover;background-position:center;opacity:1;filter:none;}
 .sched-detail-media{aspect-ratio:1/1;background-size:cover;}
 /* 오늘 일정이 아닌 카드 */
 .sched-card.is-off .sched-card-bg,
 .sched-card.is-off .sched-card-art{filter:grayscale(1) brightness(.45);}
+
+/* home.css 하단에 추가 — 월드보스 2칸 */
+.sched-card.is-span2{
+  grid-column: span 2;
+}
+@media (max-width:720px){
+  .sched-card.is-span2{
+    grid-column: span 1; /* 모바일에서는 1칸 유지 (가로 스크롤 그리드) */
+  }
+}
+
+
+/* ===== schedule UI polish (v5) ===== */
+
+.sched-card-art{
+  opacity:1 !important;
+  filter:none !important;
+  background-size:cover !important;
+  background-position:center !important;
+}
+.sched-card-shade{
+  background:linear-gradient(180deg, rgba(0,0,0,.06) 0%, rgba(0,0,0,.22) 40%, rgba(0,0,0,.72) 100%) !important;
+  pointer-events:none;
+}
+.sched-card:not(.is-off) .sched-card-art{
+  filter:brightness(1.1) contrast(1.05) !important;
+}
+.sched-card:not(.is-off) .sched-card-shade{
+  background:linear-gradient(180deg, rgba(0,0,0,.04) 0%, rgba(0,0,0,.2) 45%, rgba(0,0,0,.68) 100%) !important;
+}
+/* 비활성 카드: 이미지만 살짝 어둡게 */
+.sched-card.is-off .sched-card-art{
+  filter:grayscale(.15) brightness(.82) !important;
+  opacity:1 !important;
+}
+.sched-card.is-off .sched-card-shade{
+  background:linear-gradient(180deg, rgba(0,0,0,.2) 0%, rgba(0,0,0,.55) 100%) !important;
+}
+
+.sched-card-body{
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+  gap:8px;
+  z-index:2;
+  height:100%;
+  box-sizing:border-box;
+  padding:10px 12px 12px !important;
+}
+.sched-card-top{
+  display:flex;
+  align-items:flex-start;
+  justify-content:space-between;
+  gap:8px;
+  width:100%;
+}
+.sched-card-name{
+  margin:0 !important;
+  flex:1 1 auto;
+  min-width:0;
+  font-size:15px;
+  font-weight:900;
+  color:#fff;
+  letter-spacing:-.2px;
+  text-shadow:0 2px 10px rgba(0,0,0,.55);
+  line-height:1.25;
+  text-align:left;
+}
+/* 오늘 아닌 섬 이름만 살짝 흐리게 (~50%) */
+.sched-card-name.is-muted{
+  opacity:.55;
+  color:rgba(255,255,255,.85);
+}
+.sched-card-badges{
+  position:static !important;
+  top:auto !important;
+  left:auto !important;
+  right:auto !important;
+  flex:0 0 auto;
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:flex-end;
+  gap:4px;
+  margin:0;
+}
+.sched-card-foot{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:8px;
+  width:100%;
+  margin-top:auto;
+}
+.sched-card-status{
+  display:inline-flex !important;
+  align-items:center;
+  gap:4px;
+  flex:1 1 auto;
+  min-width:0;
+  max-width:none !important;
+  width:auto !important;
+  box-sizing:border-box;
+  padding:4px 10px;
+  border-radius:999px;
+  font-size:11px;
+  font-weight:800;
+  font-variant-numeric:tabular-nums;
+  font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  white-space:nowrap;
+  overflow:hidden;
+  text-overflow:ellipsis;
+}
+.sched-card-more{
+  flex:0 0 auto;
+  margin-left:auto;
+  font-size:11px;
+  font-weight:800;
+  color:rgba(255,255,255,.85);
+  letter-spacing:-.1px;
+  display:inline-flex;
+  align-items:center;
+  padding:4px 10px;
+  border-radius:999px;
+  background:rgba(0,0,0,.35);
+  border:1px solid rgba(255,255,255,.14);
+  backdrop-filter:blur(4px);
+  transition:color .15s, background .15s, border-color .15s;
+  white-space:nowrap;
+}
+.sched-card:hover .sched-card-more,
+.sched-card.is-active .sched-card-more{
+  color:#fff;
+  background:rgba(99,102,241,.4);
+  border-color:rgba(165,180,252,.5);
+}
+
+/* 상세 패널 */
+.sched-detail{ margin-top:14px; }
+.sched-detail-inner{
+  position:relative;
+  display:grid;
+  grid-template-columns:168px 1fr;
+  gap:18px 20px;
+  align-items:stretch;
+  padding:18px 48px 18px 18px;
+  border-radius:18px;
+  background:linear-gradient(165deg, rgba(18,22,32,.98) 0%, rgba(10,12,18,.99) 100%);
+  border:1px solid rgba(255,255,255,.06);
+  box-shadow:
+    inset 0 1px 0 rgba(255,255,255,.06),
+    inset 0 -1px 0 rgba(0,0,0,.35),
+    inset 0 12px 28px rgba(0,0,0,.45),
+    inset 0 -8px 16px rgba(255,255,255,.02),
+    0 1px 0 rgba(255,255,255,.04);
+}
+@media (max-width:720px){
+  .sched-detail-inner{
+    grid-template-columns:1fr;
+    padding:14px 44px 14px 14px;
+  }
+}
+.sched-detail-media{
+  width:100%;
+  height:100%;
+  min-height:168px;
+  max-width:none;
+  aspect-ratio:1 / 1;
+  border-radius:14px;
+  background-size:cover !important;
+  background-position:center !important;
+  background-repeat:no-repeat !important;
+  border:1px solid rgba(255,255,255,.1);
+  box-shadow:inset 0 0 0 1px rgba(0,0,0,.3), 0 6px 16px rgba(0,0,0,.35);
+  align-self:stretch;
+}
+@media (max-width:720px){
+  .sched-detail-media{ min-height:150px; aspect-ratio:16 / 9; }
+}
+.sched-detail-body{ min-width:0; }
+.sched-detail-name{
+  font-size:17px; font-weight:900; color:#fff; margin:0 0 8px; letter-spacing:-.2px;
+}
+.sched-detail-meta{
+  font-size:12px; color:#9fb0cc; font-weight:700; margin:0 0 8px;
+}
+.sched-detail-meta[hidden]{ display:none !important; }
+.sched-note-text{ font-size:13px; color:#c9d4e8; line-height:1.55; margin-bottom:6px; }
+.sched-note-warn{ font-size:12px; color:#e9b4ff; line-height:1.45; margin-bottom:10px; opacity:.95; }
+.sched-note-tags{ display:flex; flex-wrap:wrap; gap:6px; margin-bottom:4px; }
+.sched-tag{
+  display:inline-flex; align-items:center; padding:4px 9px; border-radius:999px;
+  font-size:11px; font-weight:800; border:1px solid transparent;
+}
+.sched-tag:nth-child(1){ color:#fde68a; background:rgba(234,179,8,.14); border-color:rgba(234,179,8,.28); }
+.sched-tag:nth-child(2){ color:#bbf7d0; background:rgba(34,197,94,.14); border-color:rgba(34,197,94,.28); }
+.sched-tag:nth-child(3){ color:#bae6fd; background:rgba(14,165,233,.14); border-color:rgba(14,165,233,.28); }
+.sched-tag:nth-child(n+4){ color:#c4b5fd; background:rgba(139,92,246,.14); border-color:rgba(139,92,246,.28); }
+.sched-detail-rewards{ margin-top:12px; }
+.sched-rewards-label{ font-size:11px; font-weight:800; color:#8fa0bc; letter-spacing:.4px; margin-bottom:8px; }
+.sched-rewards-list{ display:flex; flex-wrap:wrap; gap:6px; }
+.sched-reward-img{
+  width:28px; height:28px; border-radius:6px; object-fit:cover;
+  background:rgba(0,0,0,.25); border:1px solid rgba(255,255,255,.08);
+}
+.sched-detail-close{
+  position:absolute; top:12px; right:12px; width:32px; height:32px; border-radius:10px;
+  border:1px solid rgba(255,255,255,.1); background:rgba(255,255,255,.05); color:#9aa8c0;
+  font-size:20px; line-height:1; display:flex; align-items:center; justify-content:center;
+  cursor:pointer; padding:0; transition:background .15s, color .15s;
+}
+.sched-detail-close:hover{ background:rgba(255,255,255,.1); color:#fff; }
+.sched-entry-box{
+  margin-top:10px; padding:10px 12px; border-radius:12px;
+  background:rgba(0,0,0,.28); border:1px solid rgba(255,255,255,.06);
+  box-shadow:inset 0 2px 8px rgba(0,0,0,.35);
+}
+.sched-entry-title{ font-size:11px; font-weight:800; color:#8fa0bc; margin-bottom:6px; }
+.sched-entry-list{ margin:0; padding-left:18px; font-size:12px; color:#b7c3d9; line-height:1.55; }
+
+
+/* ===== schedule badge/status fix (v5.1) ===== */
+.sched-week-tag,
+.sched-kind-tag{
+  display:inline-flex !important;
+  align-items:center;
+  padding:3px 8px !important;
+  border-radius:999px !important;
+  font-size:10px !important;
+  font-weight:900 !important;
+  letter-spacing:-.1px;
+  line-height:1.2;
+  border:none !important;
+  color:#fff !important;
+  text-shadow:none !important;
+  opacity:1 !important;
+  visibility:visible !important;
+}
+/* 오늘 — 솔리드 */
+.sched-week-tag{
+  background:#6366f1 !important; /* solid indigo */
+  box-shadow:0 2px 8px rgba(99,102,241,.35);
+}
+/* 월드보스 쪽 주간 1회도 솔리드 톤 */
+.sched-card.is-boss .sched-week-tag{
+  background:#b45309 !important;
+  box-shadow:0 2px 8px rgba(180,83,9,.35);
+}
+.sched-kind-tag{
+  background:#7c3aed !important;
+  box-shadow:0 2px 8px rgba(124,58,237,.35);
+}
+
+/* 상태 라벨: 기존 크기 유지, 내용만큼만 너비 */
+.sched-card-status{
+  flex:0 1 auto !important;
+  width:fit-content !important;
+  max-width:calc(100% - 56px) !important;
+  font-size:12px !important;
+  font-weight:800 !important;
+  padding:4px 10px !important;
+  white-space:nowrap;
+  overflow:hidden;
+  text-overflow:ellipsis;
+}
+.sched-card.is-boss .sched-card-status{
+  max-width:fit-content !important;
+}
+.sched-card-foot{
+  gap:6px !important;
+}
+.sched-card-more{
+  flex:0 0 auto !important;
+  margin-left:auto !important;
+}
+
+/* ===== 기대 보상 등급 색상 ===== */
+.sched-reward-img.grade-common{background:linear-gradient(135deg,#232527,#575b60);border:1px solid #7d828a;}
+.sched-reward-img.grade-rare{background:linear-gradient(135deg,#111f2c,#113d5d);border:1px solid #2a86c4;}
+.sched-reward-img.grade-epic{background:linear-gradient(135deg,#261331,#480d5d);border:1px solid #9b3fc0;}
+.sched-reward-img.grade-legendary{background:linear-gradient(135deg,#362003,#9e5f04);border:1px solid #e08b10;}
+.sched-reward-img.grade-relic{background:linear-gradient(135deg,#341a09,#a24006);border:1px solid #e05a14;}
+.sched-reward-img.grade-ancient{background:linear-gradient(135deg,#3d3325,#dcc999);border:1px solid #e6d6a8;}
+
+/* ===== 상세 패널: 이미지 정사각형 · 안내 버튼 ===== */
+@media (min-width:721px){
+  .sched-detail-media{ height:auto; align-self:start; }
+}
+.sched-guide-btn{cursor:pointer;font-family:inherit;text-decoration:underline;text-underline-offset:3px;}
+.sched-guide-btn:hover{filter:brightness(1.3);}
+.sched-guide-btn:focus-visible{outline:2px solid #9b7ef0;}
+.aeon-guide-list{margin:0;padding-left:18px;}
+.aeon-guide-list b{color:#e8eef8;}
+
+/* 상태 배지 글자 잘림 방지: 고정폭 글꼴 대신 본문 글꼴 사용 */
+.sched-card-status{
+  font-family:inherit !important;
+  font-size:11px !important;
+  letter-spacing:-.2px;
+  padding:4px 9px !important;
+}
+@media (max-width:900px){
+  /* 좁은 카드: 열기/닫기 표시는 숨기고(카드 전체가 버튼) 상태 배지에 폭을 모두 사용 */
+  .sched-card-more{display:none !important;}
+  .sched-card-status{max-width:100% !important;}
+}
+
+/* 캐릭터 조회 비활성화 (index.html 의 disabled 를 지우면 원래대로) */
+.lv-search input:disabled,.lv-search button:disabled{cursor:not-allowed;}
+.lv-search button:disabled{filter:grayscale(1);opacity:.45;}
+.lv-search:has(input:disabled) .lv-kbd{display:none;}
+
+/* 월드보스 안내: 보상 단계 표 */
+.aeon-tier-list{list-style:none;margin:0 0 8px;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:6px;}
+.aeon-tier-list li{display:flex;flex-direction:column;align-items:center;padding:6px 4px;border-radius:8px;background:rgba(255,255,255,.04);line-height:1.5;}
+.aeon-tier-list b{color:#e8eef8;}
+
+/* ===== 상세 패널 닫기: PC 는 × · 모바일은 하단 접기 ===== */
+.sched-detail-fold{
+  display:none;width:100%;margin-top:14px;padding:9px 0;border-radius:10px;
+  border:1px solid rgba(255,255,255,.1);background:rgba(255,255,255,.04);color:#9aa8c0;
+  font:800 12px inherit;font-family:inherit;cursor:pointer;
+}
+.sched-detail-fold:hover{background:rgba(255,255,255,.09);color:#fff;}
+.sched-detail-fold:focus-visible{outline:2px solid #9b7ef0;}
+
+/* ===== 모바일: 섬 3개 한 줄 + 월드보스 한 줄 ===== */
+@media (max-width:720px){
+  .sched-grid{grid-template-columns:repeat(3, minmax(0, 1fr));overflow:visible;gap:6px;}
+  .sched-card.is-span2{grid-column:1 / -1;}
+  .sched-card-body{padding:8px !important;}
+  .sched-card:not(.is-boss) .sched-card-top{flex-direction:column-reverse;align-items:flex-start;justify-content:flex-end;gap:4px;}
+  .sched-card-name{font-size:13px;white-space:normal !important;overflow:visible !important;word-break:keep-all;}
+  .sched-card:not(.is-boss) .sched-card-name{flex:0 0 auto;width:100%;}
+  .sched-card-status{padding:4px 7px !important;letter-spacing:-.4px !important;}
+}
+@media (max-width:400px){
+  .sched-card-body{padding:7px 5px !important;}
+  .sched-card-status{font-size:10px !important;padding:4px 6px !important;}
+}
+@media (max-width:720px){
+  .sched-detail-close{display:none !important;}
+  .sched-detail-inner{padding-right:14px !important;}
+  .sched-detail-fold{display:block;}
+}
