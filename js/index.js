@@ -1348,7 +1348,7 @@ function simpleHeroHtml() {
                     <div class="simple-hero-stat">
                         <div class="simple-hero-stat-label">현재 선택</div>
                         <div class="simple-hero-stat-value" id="simpleHeroCurrentLevel">${currentSimpleLevel}</div>
-                        <div class="simple-hero-stat-sub">골드 획득 우선 3개</div>
+                        <div class="simple-hero-stat-sub">골드 획득 우선 2개</div>
                     </div>
 
                     <div class="simple-hero-stat">
@@ -1463,8 +1463,8 @@ function getSimpleLevelCardSections(level) {
     const cards = getSimpleLevelCardsByAccess(level);
 
     return {
-        goldCards: cards.slice(0, 3),
-        extraCards: cards.slice(3)
+        goldCards: cards.slice(0, 2),
+        extraCards: cards.slice(2)
     };
 }
 
@@ -1983,7 +1983,7 @@ function simpleHubHtml(mode, keys) {
            <span>인원 <b class="sh-c-gold" id="simpleMiniHeroRaidSub">${meta.sub}</b></span><i>·</i>
            <span>강투 · 1인분 · 잔혈 컷 비교</span>`
         : `<span>레벨 범위 <b class="sh-c-blue">1710~1790</b></span><i>·</i>
-           <span>우선순위 <b class="sh-c-gold">골드 3개</b></span><i>·</i>
+           <span>우선순위 <b class="sh-c-gold">골드 2개</b></span><i>·</i>
            <span>강투 · 1인분 · 잔혈 컷 비교</span>`;
 
     const tabs = keys.map(k => {
@@ -4120,7 +4120,7 @@ if (currentMenu === "simple") {
     if (currentSimpleLevel === "egir-ex" || currentSimpleLevel === "abr-ex") {
         return "에스더가 포함된 추정 기준표입니다. 실전 오차가 있을 수 있습니다.";
     }
-    return "해당 레벨에서 골드 획득 우선순위 3개를 먼저 보여주고, 나머지 입장 가능 레이드는 아래에서 펼쳐 볼 수 있습니다.";
+    return "해당 레벨에서 골드 획득 우선순위 2개를 먼저 보여주고, 나머지 입장 가능 레이드는 아래에서 펼쳐 볼 수 있습니다.";
 }
 
 
